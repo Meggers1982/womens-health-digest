@@ -1,33 +1,885 @@
 {
-  "last_updated": "2026-12-10T00:46:14.181858+00:00",
-  "total_studies": 1475,
-  "new_this_run": 20,
+  "last_updated": "2026-12-11T03:13:36.726519+00:00",
+  "total_studies": 1492,
+  "new_this_run": 17,
   "studies": [
     {
-      "pmid": "43158141",
-      "headline": "Hiring a Lawyer to Fight Domestic Violence Actually Makes It Harder to Get a Restraining Order in China \u2014 Especially Before Female Judges",
-      "journal": "Violence Against Women",
-      "pubdate": "2026 Dec 9 (online ahead of print)",
-      "doi": "10.1177/10778012261513129",
-      "groundbreaking": "Counterintuitive finding / Overturns prior research",
+      "pmid": "43154831",
+      "headline": "A Normal NIPT Result Doesn't Mean You're in the Clear If Your Baby's Neck Measurement Is High, Study Suggests",
+      "journal": "The Journal of Maternal-Fetal & Neonatal Medicine",
+      "pubdate": "2027 Dec",
+      "doi": "10.1080/14767058.2026.2772719",
+      "groundbreaking": "Relevant women's health finding / Counterintuitive finding",
       "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers analyzed 2,095 civil protection order (PO) cases in China filed between 2016 and 2023 to examine whether having private attorney representation helped domestic violence survivors obtain protection orders. Counterintuitively, applicants with private attorneys were significantly less likely to be granted a PO and received shorter protection durations when POs were issued. The paradox was especially pronounced in cases adjudicated by female judges, suggesting that 'ideal victim' stereotypes may penalize survivors who appear legally sophisticated.",
-      "why_it_matters": "For women in China navigating the civil legal system after domestic violence, legal representation may paradoxically reduce rather than improve their chances of court protection \u2014 a pattern that challenges assumptions about access to legal advocacy.",
-      "caveats": "observational design, single-country (China) legal system, findings may not generalize to other legal contexts",
+      "summary": "In this retrospective cohort study, researchers at UC Irvine examined outcomes in 96 continuing pregnancies where first-trimester nuchal translucency (NT) ultrasound measured at or above the 95th percentile but noninvasive prenatal testing (NIPT) returned low-risk results. Despite reassuring NIPT results, 26% of pregnancies showed at least one abnormal finding on fetal anatomic ultrasound, 7.3% had an abnormal fetal echocardiogram, 17.6% delivered preterm, and 13.5% of neonates had structural abnormalities. The findings suggest that an elevated NT measurement warrants continued monitoring even when NIPT is negative.",
+      "why_it_matters": "For pregnant women who receive a reassuring NIPT result, this study suggests an elevated nuchal translucency measurement should still prompt closer ultrasound follow-up \u2014 a nuance that may not be clearly communicated during prenatal counseling.",
+      "caveats": "small sample (N<100), retrospective design, single-center",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Counterintuitive reproductive health finding; limited by small sample and single center.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention",
+          "headline": "Your Prenatal Genetic Test Came Back Normal \u2014 But This Ultrasound Measurement Still Matters",
+          "hook": "A new study found that more than 1 in 4 pregnancies with an elevated neck-fold measurement \u2014 even with a clean NIPT result \u2014 showed structural abnormalities on later ultrasound.",
+          "pitch_angle": "The research highlights a gap in prenatal counseling: a low-risk NIPT doesn't cancel out a high nuchal translucency reading, and women may not be told to expect additional monitoring."
+        },
+        {
+          "publication_type": "Health.com",
+          "headline": "What OBs Want You to Know If Your Baby's NT Measurement Is High But Your NIPT Is Normal",
+          "hook": "Reassuring genetic screening results may give pregnant women a false sense of security if a first-trimester ultrasound flagged a high nuchal translucency.",
+          "pitch_angle": "Early evidence suggests these two screenings measure different risks, and a normal NIPT may not fully offset an elevated NT \u2014 making follow-up ultrasounds especially important."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Womens Health & Reproduction",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43158141",
+      "headline": "Hiring a Lawyer to Fight for a Domestic Violence Protection Order in China May Actually Backfire, Study Finds",
+      "journal": "Violence Against Women",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1177/10778012261513129",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers analyzed 2,095 civil protection order cases filed in China between 2016 and 2023 to examine whether private attorney representation helped domestic violence survivors secure orders. Counterintuitively, applicants with private attorneys were significantly less likely to be granted a protection order and received shorter protection durations when orders were granted. The effect was particularly pronounced in cases adjudicated by female judges, suggesting that 'ideal victim' stereotypes may penalize survivors who appear to have resources or legal sophistication.",
+      "why_it_matters": "The finding suggests that in some legal systems, the very act of seeking formal legal help may undermine a domestic violence survivor's credibility with judges \u2014 a dynamic women's advocates and legal reformers need to understand.",
+      "caveats": "observational design, single-country (China) legal system context limits direct generalizability to US/Western audiences",
       "fact_check_note": "",
       "relevance_score": 6,
-      "relevance_score_reason": "Counterintuitive women's safety finding; strong N; relevance limited by China-specific legal system context.",
+      "relevance_score_reason": "Counterintuitive and women-specific, but limited generalizability outside China's legal system.",
       "pitch_angles": [
         {
           "publication_type": "The Cut",
-          "headline": "Getting a Lawyer to Fight Domestic Violence Can Actually Backfire in Court \u2014 New Data Shows Why",
-          "hook": "In thousands of Chinese domestic violence cases, survivors who hired attorneys were less likely to receive a restraining order \u2014 and female judges were the most likely to deny them.",
-          "pitch_angle": "A large analysis of over 2,000 protection order cases found that legal representation was associated with worse outcomes for domestic violence survivors, suggesting that 'ideal victim' stereotypes \u2014 the expectation that a 'real' victim should seem helpless and unlawyered-up \u2014 may be shaping judicial decisions in ways that undermine survivor safety."
+          "headline": "Getting a Lawyer to Help With a Restraining Order Can Hurt Your Case \u2014 At Least in China",
+          "hook": "A large analysis of thousands of domestic violence cases found that women who hired private attorneys were actually less likely to win protection orders.",
+          "pitch_angle": "The study exposes how 'ideal victim' stereotypes shape judicial decisions against women who appear too organized or legally resourced to be believed \u2014 a troubling dynamic that resonates far beyond China's courts."
+        },
+        {
+          "publication_type": "General health",
+          "headline": "Why the Legal System Can Work Against Domestic Violence Survivors \u2014 Even When They Do Everything Right",
+          "hook": "New research from China found that survivors with legal representation were less likely to receive civil protection orders, flipping assumptions about how justice works.",
+          "pitch_angle": "The findings highlight how systemic bias and victim-stereotyping can undermine women's safety even within formal legal protections designed to help them."
         }
       ],
-      "run_date": "2026-12-10",
+      "run_date": "2026-12-11",
       "category": "Womens Health & Reproduction",
       "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43160440",
+      "headline": "Type 2 diabetes remission in everyday clinical care is rare but real \u2014 a new meta-analysis puts a number on it",
+      "journal": "Diabetes Research and Clinical Practice",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1016/j.diabres.2026.113712",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a systematic review and meta-analysis of 17 studies from five databases to quantify how often type 2 diabetes remission actually occurs in routine clinical practice \u2014 outside of clinical trials. Pooling data from four independent studies, they estimated a remission incidence of about 7 events per 1,000 person-years, rising to roughly 9.3 per 1,000 when stricter contemporary definitions were applied; period prevalence of remission was about 5.7%. The authors rated evidence certainty as low to very low, and the analysis did not report sex-disaggregated data.",
+      "why_it_matters": "Women with type 2 diabetes \u2014 who face distinct risks including heart disease and pregnancy complications \u2014 deserve clear, realistic expectations about whether remission is achievable outside of research settings.",
+      "caveats": "observational design, no sex-disaggregated data, low to very low evidence certainty by GRADE, heterogeneous study definitions across pooled studies",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Clinically meaningful finding, systematic review design, but no sex-disaggregated data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention",
+          "headline": "Can You Actually Reverse Type 2 Diabetes? Here's What Happens in the Real World",
+          "hook": "A new meta-analysis finds that type 2 diabetes remission does happen in routine clinical care \u2014 but it's far less common than headlines about 'reversing diabetes' might suggest.",
+          "pitch_angle": "Researchers pooled real-world data and found remission occurs in roughly 5\u20137% of patients, a sobering contrast to the high remission rates seen in intensive clinical trials. For the millions of women living with type 2 diabetes, understanding realistic expectations \u2014 not just trial results \u2014 is essential for planning care and setting goals."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43155885",
+      "headline": "Krill oil is being studied as a tool to preserve muscle as women age \u2014 but the evidence isn't there yet",
+      "journal": "British Journal of Nutrition",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1017/S0007114526109751",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This narrative review critically evaluated preclinical, experimental, and human evidence on krill oil \u2014 a marine-derived omega-3 source in a phospholipid-rich matrix containing astaxanthin \u2014 and its potential role in preserving skeletal muscle mass, strength, and function in older adults and those with long-term conditions. Researchers from the University of Glasgow found preliminary biologically plausible evidence for muscle preservation effects, but noted the evidence is limited by small sample sizes, heterogeneous study designs, and scarce data in people with chronic conditions or multimorbidity. The authors concluded that adequately powered clinical trials are needed before any clinical efficacy claims can be made.",
+      "why_it_matters": "Because muscle loss accelerates after menopause and is a leading driver of frailty and loss of independence in older women, early research on novel nutritional strategies like krill oil is worth monitoring \u2014 even though the current evidence does not yet support recommendations.",
+      "caveats": "narrative review, small sample (N<100 in underlying trials), no sex-disaggregated data, animal or cell study evidence included, heterogeneous populations",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Aging/muscle health relevant to postmenopausal women; narrative review with weak underlying evidence base.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention / First for Women",
+          "headline": "Could Krill Oil Help Women Hold On to Muscle as They Age? Here's Where the Science Actually Stands",
+          "hook": "Krill oil is being studied as a potential way to slow age-related muscle loss \u2014 but a new review finds the evidence is still too limited to make any recommendations.",
+          "pitch_angle": "A University of Glasgow narrative review found biologically plausible reasons why krill oil's unique combination of omega-3s and antioxidants might help preserve muscle in older adults \u2014 but existing human studies are too small and inconsistent to draw firm conclusions. For women navigating muscle loss after menopause, it's a supplement worth watching, not yet worth banking on."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43160424",
+      "headline": "Framing Prison Food Reform as a Cost-Saver \u2014 Not a Human Right \u2014 Wins More Public Support, Study Finds",
+      "journal": "Journal of the Academy of Nutrition and Dietetics",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1016/j.jand.2026.156953",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a 4-arm online randomized experiment with 1,192 US adults (convenience sample, May\u2013June 2025) to test whether different policy rationales \u2014 cost-saving, right-to-health, or public-safety \u2014 influenced support for requiring nutrition standards in US prisons. Only the cost-saving framing significantly increased support compared to no rationale (85% vs. 75% supporting, p=0.003), while the right-to-health and public-safety framings had no measurable effect. Support was also higher among Black participants, college-educated participants, and those with lower bias toward incarcerated people.",
+      "why_it_matters": "Because women are the fastest-growing incarcerated population and face distinct nutritional vulnerabilities, understanding what messaging moves public opinion on prison food policy has real implications for advocates seeking reform.",
+      "caveats": "observational design, self-reported outcomes, convenience sample, single time-point survey, no sex-disaggregated data reported",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Policy-public health fit; no sex-disaggregated data limits direct women's health application.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Cut",
+          "headline": "The Only Argument That Actually Gets People to Care About Prison Food",
+          "hook": "Telling people prison nutrition reform would save money was the only framing that moved public opinion \u2014 'it's a human right' fell flat.",
+          "pitch_angle": "A new randomized study found that framing nutrition standards in US prisons as a cost-saving measure boosted public support by 10 percentage points, while rights-based and public-safety arguments had no effect \u2014 a counterintuitive finding with implications for advocates pushing for better food conditions in facilities where women are the fastest-growing population."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43158680",
+      "headline": "Doctors Are Calling for Recognition of a Distinct \u2014 and Potentially Dangerous \u2014 Pattern of Umbilical Cord Tangling Detectable by Ultrasound",
+      "journal": "Ultrasound in Obstetrics & Gynecology",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1002/uog.70400",
+      "groundbreaking": "First-in-class human study / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers from SUNY Downstate Health Sciences University describe what they characterize as 'complex umbilical cord entanglement' as a potentially distinct sonographic entity that has not yet received formal clinical recognition. No abstract data beyond the description of this entity is available; the paper appears to be a commentary or case-based identification piece calling for clinical acknowledgment of this pattern. The authors argue that recognizing this finding on ultrasound could have implications for prenatal management.",
+      "why_it_matters": "If complex cord entanglement can be reliably identified by ultrasound before birth, it could give clinicians an earlier opportunity to monitor or intervene in high-risk pregnancies.",
+      "caveats": "abstract unavailable \u2014 full methodology, sample size, and study design cannot be verified; likely case series or commentary",
+      "fact_check_note": "The abstract provided contains only the title and author affiliations with no data. Summary reflects what can be reasonably inferred from the title and journal context; journalists should obtain the full text before reporting.",
+      "relevance_score": 4,
+      "relevance_score_reason": "Potentially relevant pregnancy finding, but no abstract data available to verify claims.",
+      "pitch_angles": [
+        {
+          "publication_type": "General health",
+          "headline": "Doctors Want to Officially Name a Dangerous Cord Complication They're Seeing on Ultrasound",
+          "hook": "Maternal-fetal medicine specialists say a complex pattern of umbilical cord tangling may be its own clinical entity \u2014 but medicine hasn't officially recognized it yet.",
+          "pitch_angle": "The push to formalize this sonographic finding reflects a broader effort to improve how prenatal ultrasounds flag cord-related risks before delivery; journalists should request the full study for details before pitching."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Womens Health & Reproduction",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43057317",
+      "headline": "Most OBs and Midwives Are Open to Wearable Fetal Movement Monitors \u2014 But Have Real Safety Concerns",
+      "journal": "American Journal of Perinatology",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1055/a-3008-4469",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers in Ireland and the UK surveyed 101 clinicians \u2014 including obstetrician-gynecologists and midwives \u2014 about their views on wearable home fetal movement monitoring devices. While 68% said they would consider using such a device in their practice, nearly half flagged concerns about inaccurate information and 38% worried that devices could increase patient anxiety rather than reduce it. Clinicians prioritized accuracy, ease of use, and clear data governance as prerequisites for adoption.",
+      "why_it_matters": "As wearable pregnancy tech becomes more widely marketed to expectant women, this survey suggests that clinicians see real potential \u2014 but want evidence of safety and accuracy before recommending these devices to patients.",
+      "caveats": "small sample (N<100 for most sub-analyses), self-reported outcomes, survey design, single-region (Ireland/UK), industry conflict of interest (two authors affiliated with Maternitec, a fetal monitoring startup)",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Timely pregnancy tech topic with clear wellness hook; weakened by small sample and COI.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good",
+          "headline": "Wearable Baby Kick Trackers Are Trending \u2014 Here's What Your OB Actually Thinks About Them",
+          "hook": "A new survey found that two-thirds of OBs and midwives would consider recommending a home fetal movement monitor \u2014 but they have serious caveats.",
+          "pitch_angle": "While the devices promise reassurance for anxious pregnant women, clinicians worry they could do the opposite by providing inaccurate data or encouraging over-reliance on a gadget instead of professional guidance."
+        },
+        {
+          "publication_type": "Prevention",
+          "headline": "Should You Use a Wearable Baby Monitor During Pregnancy? Doctors Are Split",
+          "hook": "Most OBs and midwives surveyed said they'd consider recommending at-home fetal movement trackers \u2014 but nearly half worry the devices could give expectant moms inaccurate information.",
+          "pitch_angle": "The survey highlights a gap between consumer demand for pregnancy wearables and the clinical evidence needed to support their safe use \u2014 especially for women already prone to prenatal anxiety."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Womens Health & Reproduction",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43152454",
+      "headline": "Your breast milk's nutritional profile shifts dramatically between morning and evening \u2014 and it changes over the first month too",
+      "journal": "Breastfeeding Medicine",
+      "pubdate": "2026 Dec 8",
+      "doi": "10.1177/15568253261513653",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a prospective cohort study tracking macronutrient composition of expressed milk from 27 mothers of preterm infants (median gestational age 30 weeks) in a Bangkok NICU, collecting paired morning and evening samples at five timepoints over 28 days. Carbohydrate content was significantly higher in evening samples than morning samples, while protein declined steadily over the first month; fat remained relatively stable after the colostrum phase. The study also found that pump type (manual or electric vs. hand expression) was associated with differences in carbohydrate, protein, and fat content.",
+      "why_it_matters": "For mothers of preterm infants, understanding that breast milk composition varies by time of day and lactation stage suggests that point-of-care milk analysis could help optimize feeding and fortification strategies for the most vulnerable newborns.",
+      "caveats": "small sample (N<100), single-center, Thailand-specific NICU population",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Postpartum/lactation focus, clear women's health finding, limited by very small N.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good",
+          "headline": "Your Breast Milk at Night Is Nutritionally Different From Your Morning Milk \u2014 Here's What That Means for Preemie Moms",
+          "hook": "The carbohydrate content of breast milk is measurably higher in the evening than the morning, according to new research on preterm milk \u2014 and that's just one of several shifts happening over the first month.",
+          "pitch_angle": "A new study found that preterm breast milk undergoes significant changes both across the day and over the first four weeks of lactation, with protein declining and carbohydrates rising. For mothers pumping for NICU babies, the findings suggest that when and how you pump could matter more than previously understood."
+        },
+        {
+          "publication_type": "First for Women / Woman's World",
+          "headline": "New Research Shows Breast Milk Changes Every Day \u2014 What Moms of Preemies Need to Know",
+          "hook": "A new study found that the nutritional makeup of breast milk for premature babies shifts significantly between morning and evening \u2014 and continues changing across the first month.",
+          "pitch_angle": "Researchers tracked the milk of 27 mothers with preterm infants and discovered that carbohydrates are higher in evening milk while protein declines over time, raising questions about how hospitals fortify milk for the tiniest patients. The findings are early but highlight how dynamic and responsive breast milk truly is."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43153008",
+      "headline": "After a hip fracture, the sickest patients are least likely to get the bone-protecting drugs they need most",
+      "journal": "Osteoporosis International",
+      "pubdate": "2026 Dec 8",
+      "doi": "10.1007/s00198-026-08361-3",
+      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Using Danish national health registries, researchers tracked 57,887 hip fracture patients aged 65 and older between 2010 and 2020 to examine whether cardiovascular disease (CVD) affected their likelihood of starting anti-osteoporosis medication (AOM) after fracture. Among patients without CVD, 21% started AOM within 12 months \u2014 but that figure dropped to just 12.2% among patients with heart failure, the highest-risk group. Despite increases in AOM initiation over the study period, the treatment gap for CVD patients persisted, representing a risk-treatment paradox.",
+      "why_it_matters": "Because women account for the majority of hip fracture patients and are more likely to survive long enough to face the risk-treatment gap, this finding is especially urgent for women managing both heart disease and osteoporosis in older age.",
+      "caveats": "observational design, no sex-disaggregated data",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Large cohort (N=57,887), counterintuitive finding, bone health in older women; no sex-disaggregated data reported.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention / Good Housekeeping",
+          "headline": "The Patients Most Likely to Break a Hip Again Are the Least Likely to Get Treatment to Prevent It",
+          "hook": "A massive study of nearly 58,000 hip fracture patients found that those with heart disease \u2014 who are already at highest risk of another fracture \u2014 were the least likely to receive bone-protecting medication afterward.",
+          "pitch_angle": "Danish researchers identified a troubling treatment paradox: the more cardiovascular disease a patient had after a hip fracture, the less likely their doctors were to prescribe drugs that protect against future breaks. For older women, who make up the majority of hip fracture survivors, this gap between risk and treatment could have serious consequences for long-term independence and quality of life."
+        },
+        {
+          "publication_type": "The Cut / Well+Good",
+          "headline": "Why Are Doctors Undertreating the Women Who Need Bone Protection Most?",
+          "hook": "A new study finds that the sicker you are after a hip fracture, the less likely you are to get drugs that could prevent the next one \u2014 a gap that falls hardest on older women.",
+          "pitch_angle": "Research tracking nearly 58,000 patients after hip fracture found that cardiovascular disease \u2014 especially heart failure \u2014 was a major barrier to receiving bone-protecting therapy, even though these patients face the greatest risk of re-fracture. The finding raises broader questions about how competing health conditions lead doctors to deprioritize osteoporosis care in older women, who are disproportionately affected by both hip fractures and heart disease."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43155239",
+      "headline": "Bone density scans alone are missing women at fracture risk \u2014 AI and new tools may change that",
+      "journal": "Osteoporosis International",
+      "pubdate": "2026 Dec 8",
+      "doi": "10.1007/s00198-026-08342-6",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a scoping review of 57 studies published between 2016 and 2025 to map emerging tools and predictors for fracture risk beyond standard bone mineral density (BMD) and FRAX scoring. The review identified a range of approaches \u2014 including machine learning, deep learning, genetic information, biochemical markers, advanced imaging, and functional measures \u2014 that expand what can be assessed for fracture risk. However, the authors found that most newly developed models relied only on internal validation and lacked external testing, limiting their readiness for clinical use.",
+      "why_it_matters": "Since osteoporotic fractures disproportionately affect postmenopausal women, the development of more accurate, multidomain fracture prediction tools could meaningfully improve early identification of women at risk before a fracture occurs.",
+      "caveats": "secondary analysis, observational design",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Bone health scoping review relevant to postmenopausal women; no primary data or sex-disaggregated analysis.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention / Health.com",
+          "headline": "Your Bone Density Scan Might Not Tell the Whole Story \u2014 New Research Points to Better Fracture Tests",
+          "hook": "A sweeping review of fracture-prediction science finds that BMD scans miss important risk signals that AI and advanced imaging could catch.",
+          "pitch_angle": "A new scoping review of 57 studies found that emerging tools \u2014 from machine learning models to genetic markers to functional movement assessments \u2014 may predict fracture risk more accurately than the bone density tests women currently rely on. The catch: most of these tools haven't been validated outside the labs that created them, meaning wider clinical use is still years away."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43153963",
+      "headline": "Only 1 in 10 Hospital Staff Feel Equipped to Communicate With Kids Who Can't Speak \u2014 Parents Are Filling the Gap",
+      "journal": "Research in Developmental Disabilities",
+      "pubdate": "2026 Dec 8",
+      "doi": "10.1016/j.ridd.2026.105448",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers in Croatia surveyed 155 healthcare professionals and 92 parents/caregivers and conducted five focus groups (N=41) to examine how hospitals communicate with children who have complex communication needs and whether augmentative and alternative communication (AAC) tools were used. The mixed-methods study focused on pediatric hospital settings across Croatia. Only 9.7% of healthcare professionals felt well-acquainted with AAC methods, and half had never used any such method, while parents reported inconsistent information clarity and limited AAC availability.",
+      "why_it_matters": "Because parents \u2014 most often mothers \u2014 are frequently relied upon to bridge communication gaps for children with disabilities in medical settings, gaps in hospital AAC support place an unequal burden on caregiving women.",
+      "caveats": "small sample (N<100 for parent group), observational design, single-center, single-region (Croatia), self-reported outcomes",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Pediatric/caregiver topic, no women-specific or reproductive health data, narrow regional sample.",
+      "pitch_angles": [
+        {
+          "publication_type": "Good Housekeeping",
+          "headline": "If Your Child Has a Communication Disability, Hospitals May Not Be Prepared to Help Them",
+          "hook": "A new study found that only 1 in 10 hospital staff feel equipped to communicate with children who can't speak \u2014 and parents are left to compensate.",
+          "pitch_angle": "Research from Croatia found that most healthcare professionals have never used any alternative communication tools with children who have complex communication needs, leaving parents \u2014 often mothers \u2014 to manage critical medical conversations on their child's behalf."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Psychiatry",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43154113",
+      "headline": "Even with low-dose aspirin, 1 in 8 high-risk pregnant women still develops preeclampsia \u2014 these three factors explain why",
+      "journal": "Pregnancy Hypertension",
+      "pubdate": "2026 Dec 8",
+      "doi": "10.1016/j.preghy.2026.101560",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a retrospective cohort study at a large obstetric hospital in Mexico City, researchers analyzed 532 pregnant women who were identified as high-risk for preeclampsia and started on low-dose aspirin after first-trimester screening. Despite prophylaxis, 67 women (12.6%) developed preeclampsia. After multivariable adjustment, three factors remained independently associated with preeclampsia despite aspirin use: elevated mean arterial pressure, a personal history of preeclampsia, and chronic hypertension.",
+      "why_it_matters": "The finding suggests that high-risk pregnant women with chronic hypertension or a prior preeclampsia history may need closer monitoring even after aspirin prophylaxis begins, which could help care teams personalize prenatal surveillance.",
+      "caveats": "observational design, retrospective cohort, single-center, screening performed without biochemical biomarkers, Mexico City population may not generalize globally",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Clinically relevant reproductive health finding, solid N, clear women's health hook; retrospective single-center design limits score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention / Good Housekeeping",
+          "headline": "Taking Aspirin During Pregnancy Doesn't Always Prevent Preeclampsia \u2014 Here's Who's Still at Risk",
+          "hook": "A new study found that one in eight high-risk pregnant women developed preeclampsia even after starting the low-dose aspirin recommended to prevent it.",
+          "pitch_angle": "Researchers identified three risk factors \u2014 high blood pressure readings, a previous preeclampsia diagnosis, and chronic hypertension \u2014 that made preeclampsia more likely despite aspirin use, underscoring the need for individualized prenatal care beyond a one-size-fits-all approach."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Womens Health & Reproduction",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43152884",
+      "headline": "'Screen Addiction' May Be the Wrong Label \u2014 Experts Say the Real Problem Is Being Missed",
+      "journal": "Journal of Behavioral Addictions",
+      "pubdate": "2026 Dec 8",
+      "doi": "10.1556/2006.2026.00364",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a commentary responding to two recent articles in the same journal, an international team of researchers argued that broad umbrella terms like 'internet addiction' and 'smartphone addiction' oversimplify problematic digital behaviors and may obscure their underlying clinical causes. The authors \u2014 not an empirical study with participants \u2014 proposed a level-sensitive framework requiring clinicians to assess the specific activity, motive, impairment, and function a behavior serves before applying a diagnosis. They concluded that terminological convergence in this field has limited clinical value without understanding the personal meaning behind the behavior.",
+      "why_it_matters": "Women and girls are disproportionately affected by certain problematic digital behaviors, including social media compulsion, and misclassification under broad labels may delay appropriate mental health support.",
+      "caveats": "observational design, no sex-disaggregated data, no original empirical data (commentary/opinion), no participant sample",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Commentary only, no empirical data, indirect relevance to women's digital mental health.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Cut",
+          "headline": "Calling It 'Phone Addiction' Might Actually Be Making Things Worse",
+          "hook": "Experts say that labeling problematic digital behaviors as 'screen addiction' or 'internet addiction' can obscure what's really going on \u2014 and prevent people from getting the right help.",
+          "pitch_angle": "A new commentary in the Journal of Behavioral Addictions argues that blanket terms for tech overuse flatten complex, person-specific struggles into a single category \u2014 a problem that may particularly affect women and girls whose digital behaviors don't fit the classic 'addiction' mold."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Psychiatry",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43155912",
+      "headline": "A simple math formula using two blood test numbers may predict diabetes risk years in advance",
+      "journal": "Current Diabetes Reviews",
+      "pubdate": "2026 Dec 7",
+      "doi": "10.2174/0115733998524086261130132057",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers analyzed data from 4,762 diabetes-free middle-aged and older adults in China's nationwide CHARLS cohort, following participants for up to 9 years. They calculated the Triglyceride-Glucose (TyG) index \u2014 derived from two routine blood test values \u2014 and several waist-circumference-combined variants to see which best predicted who developed type 2 diabetes (1,171 participants did). The basic TyG index predicted diabetes risk nearly as well as more complex composite measures, and subgroup analyses found that sex modified the association.",
+      "why_it_matters": "Women's diabetes risk is often underestimated, and a low-cost screening index calculable from routine bloodwork could help identify at-risk women before costly complications develop.",
+      "caveats": "observational design, single-center, no sex-disaggregated data reported in full detail, narrow to Chinese adult population with limited generalizability to Western populations",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Large prospective cohort, women's health relevance, but China-specific and observational.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention",
+          "headline": "Two Numbers From Your Routine Blood Test Could Flag Diabetes Risk Years Early",
+          "hook": "A 9-year study of nearly 5,000 people found that a simple formula combining your triglyceride and blood sugar levels predicts type 2 diabetes almost as well as more complicated tests.",
+          "pitch_angle": "The TyG index requires no special testing \u2014 just numbers your doctor likely already has \u2014 and could make early diabetes screening accessible to more women. The study found sex differences in how well the index worked, suggesting tailored screening tools may be on the horizon."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43148796",
+      "headline": "How you measure calorie reduction in a weight-loss study completely changes what you find \u2014 and self-reporting may be the least reliable method",
+      "journal": "The Journal of Nutrition",
+      "pubdate": "2026 Dec 7",
+      "doi": "10.1016/j.tjnut.2026.101977",
+      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a secondary analysis of a 12-week randomized controlled trial comparing time-restricted eating, caloric restriction, and unrestricted eating in 61 adults with obesity (N=21 control, 19 CR, 21 TRE), assessing calorie reduction using three methods: self-reported 24-hour recall, an accelerometer-based intake-balance method, and a body weight planner. Self-report indicated significant calorie differences between time-restricted eating and control groups, while both objective methods found no significant differences between any groups. Self-report also showed dramatically higher variability \u2014 a residual SD of 24.6% versus 3.7% and 2.7% for the two objective methods.",
+      "why_it_matters": "Because women are disproportionately enrolled in diet and weight-loss research and often relied upon for self-reported food intake, this finding suggests that popular nutrition studies may be drawing misleading conclusions based on a flawed measurement tool.",
+      "caveats": "small sample (N<100), secondary analysis, short follow-up, no sex-disaggregated data",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Counterintuitive methodological finding with clear women's health/diet research implications; small N, secondary analysis.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Health.com",
+          "headline": "Calorie Counting Studies May Be Getting It Wrong \u2014 And It's Changing What We Think We Know About Diets",
+          "hook": "A new study found that when researchers used objective tools instead of self-reported food diaries to measure calorie reduction, the results of a popular diet comparison flipped entirely.",
+          "pitch_angle": "In a head-to-head comparison of measurement methods in a weight-loss trial, self-reported calorie intake showed dramatic variability and suggested time-restricted eating worked better than control \u2014 but two objective methods found no significant difference between any groups. The finding raises serious questions about how much of nutrition science rests on a measurement tool that may not be reliable."
+        },
+        {
+          "publication_type": "Prevention / Good Housekeeping",
+          "headline": "Why Your Food Diary Might Be Lying to You \u2014 and What That Means for Diet Research",
+          "hook": "New research suggests that the way most diet studies measure what people eat \u2014 asking them to recall it themselves \u2014 may be producing wildly inaccurate results.",
+          "pitch_angle": "A secondary analysis of a weight-loss trial found that self-reported calorie estimates were far more variable and led to different conclusions than two objective measurement methods, potentially skewing the results of decades of nutrition research. For women who've tried diets backed by self-report studies, it's a signal to view those findings with fresh skepticism."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43148588",
+      "headline": "Teens With Serious Mental Illness Can't Make Advance Care Plans \u2014 Experts Say That Needs to Change",
+      "journal": "The Lancet Psychiatry",
+      "pubdate": "2026 Dec 7",
+      "doi": "10.1016/S2215-0366(26)00306-8",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "A researcher from King's College London published a Personal View in The Lancet Psychiatry arguing that legal restrictions limiting psychiatric advance directives to adults (age 18+) leave adolescents \u2014 a group with high rates of mental health disorders and detention \u2014 without tools to plan for mental health crises. This is an opinion/policy piece, not an empirical study with participants, drawing on existing meta-analyses and prevalence data. The author proposes a developmental, capacity-based pathway that would allow adolescents to build toward adult-level psychiatric advance directives, with family support and safeguards.",
+      "why_it_matters": "Adolescent girls and young women are among those most likely to experience their first psychiatric crisis during the teen years, and lack of advance planning tools may leave them more vulnerable to involuntary treatment.",
+      "caveats": "no sex-disaggregated data, no original empirical data (opinion/Personal View), no participant sample",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Policy opinion piece, no female-specific data, indirect adolescent mental health relevance.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention",
+          "headline": "Teens in Mental Health Crises Have No Legal Right to Plan Their Own Care. One Expert Wants That to Change.",
+          "hook": "A psychiatry researcher argues that waiting until age 18 to allow mental health advance planning is a policy choice \u2014 not a medical necessity \u2014 and it's putting young people at risk.",
+          "pitch_angle": "A new Lancet Psychiatry commentary highlights that adolescents experiencing their first psychiatric crisis have no legal tools to record their treatment preferences, leaving families and clinicians to make decisions without guidance \u2014 a gap that disproportionately affects young women at a critical developmental stage."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Psychiatry",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43144733",
+      "headline": "AI can hear signs of self-harm in someone's voice \u2014 but predicting suicidal thinking is still out of reach",
+      "journal": "Journal of Affective Disorders",
+      "pubdate": "2026 Dec 6",
+      "doi": "10.1016/j.jad.2026.122846",
+      "groundbreaking": "Relevant women's health finding / First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers analyzed speech recordings from 417 college students with non-suicidal self-injury (NSSI) and 209 healthy controls in China, using machine learning to identify acoustic features that could distinguish the groups or screen for suicidal ideation. A random forest model achieved moderate accuracy in identifying NSSI status (AUC 0.709), but acoustic features could not reliably screen for suicidal ideation and did not generalize to a psychiatric inpatient sample. Longitudinal follow-up at one year found no significant acoustic changes associated with NSSI remission or shifts in suicidal ideation.",
+      "why_it_matters": "Because young women are among those most likely to engage in non-suicidal self-injury, non-invasive voice-based screening tools \u2014 if validated \u2014 could offer a low-barrier early-detection option in college and clinical settings.",
+      "caveats": "observational design, single-center, no sex-disaggregated data, exploratory machine learning, limited generalizability (college student sample, China), moderate model accuracy only",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Novel tech angle; relevant to young women; exploratory ML, no sex-disaggregated data, limited generalizability.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Health.com",
+          "headline": "Could an AI Detect Self-Harm Risk Just by Listening to Your Voice?",
+          "hook": "A new study found that machine learning could identify acoustic patterns in speech associated with non-suicidal self-injury \u2014 though predicting suicidal thinking from voice alone remains elusive.",
+          "pitch_angle": "Researchers trained AI models on speech recordings from hundreds of college students and found moderate accuracy in flagging self-injury behavior based on vocal features alone \u2014 no questionnaire needed. The findings are early and far from clinical application, but they suggest voice analysis could one day serve as a low-barrier mental health screening tool, particularly for young people reluctant to self-disclose."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Psychiatry",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43162236",
+      "headline": "Three girls misdiagnosed with Graves' disease actually had a rarer thyroid condition \u2014 here's what doctors missed",
+      "journal": "Journal of Clinical Research in Pediatric Endocrinology",
+      "pubdate": "2026 Dec 5",
+      "doi": "10.4274/jcrpe.galenos.2026.2026-8-17",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers in Turkey describe three female pediatric patients aged 9\u201319 years who were initially treated for presumed Graves' disease but did not respond to antithyroid medication; all were eventually found to have destructive thyroiditis instead. Key distinguishing features included negative thyrotropin receptor antibodies (TRAb), low radioactive iodine uptake, and normal thyroid vascularity. All three patients subsequently developed hypothyroidism requiring levothyroxine, underscoring the clinical cost of delayed correct diagnosis.",
+      "why_it_matters": "Thyroid conditions are significantly more common in girls and women, and this case series suggests that a rare but clinically important thyroid disorder may be more frequently misdiagnosed as Graves' disease than currently recognized.",
+      "caveats": "small sample (N<100), single-center, observational design",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "All-female pediatric sample; thyroid condition relevant to women but N=3 case series.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com / General health",
+          "headline": "Three Teen Girls Were Treated for the Wrong Thyroid Condition \u2014 What Their Cases Reveal",
+          "hook": "All three patients received the standard treatment for Graves' disease \u2014 and none of them responded, because they had something else entirely.",
+          "pitch_angle": "A new case series from Turkey highlights how destructive thyroiditis, a rarer cause of an overactive thyroid, can closely mimic Graves' disease and lead to months of ineffective treatment. Because thyroid disorders affect women at dramatically higher rates than men, cases like these point to important diagnostic blind spots in girls and young women experiencing thyroid symptoms."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43137030",
+      "headline": "Buprenorphine may not protect against opioid overdose death the way experts hoped",
+      "journal": "Addiction",
+      "pubdate": "2026 Dec 4",
+      "doi": "10.1111/add.70731",
+      "groundbreaking": "Counterintuitive finding / Overturns prior research",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers analyzed post-mortem toxicology data from fatal opioid overdose cases reported to the UK's National Programme on Substance Use Mortality, examining whether buprenorphine co-detection was associated with higher concentrations of other opioids (a marker of a possible protective ceiling effect). Across heroin/morphine, methadone, codeine, tramadol, and dihydrocodeine, opioid concentrations were actually lower \u2014 not higher \u2014 when buprenorphine was also detected, and no consistent positive concentration-concentration relationship was found. The findings do not provide post-mortem toxicological support for a real-world protective effect of buprenorphine against opioid toxicity in fatal polypharmacy cases.",
+      "why_it_matters": "Women are increasingly represented in opioid use disorder treatment with buprenorphine, and understanding its real-world limitations in preventing overdose death has direct implications for harm-reduction strategies.",
+      "caveats": "observational design, no sex-disaggregated data, single-center (UK national program), post-mortem data only (cannot assess intent or dose timing)",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Counterintuitive finding; observational; no sex-disaggregated data; indirect women's health relevance.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com / Prevention",
+          "headline": "A Popular Opioid Treatment Drug May Not Prevent Overdose Deaths the Way We Thought",
+          "hook": "New analysis of fatal overdose cases found that buprenorphine's theorized protective effect against opioid toxicity may not hold up in the real world.",
+          "pitch_angle": "Researchers examining post-mortem toxicology data found no evidence that buprenorphine presence was associated with higher co-detected opioid concentrations \u2014 a key marker scientists use to infer a protective ceiling effect. The finding challenges a widely held assumption about one of the most commonly prescribed opioid use disorder treatments, with implications for harm-reduction counseling."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Psychiatry",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43139235",
+      "headline": "Inflammation may fuel self-harm in depressed teens by impairing impulse control",
+      "journal": "Journal of Affective Disorders",
+      "pubdate": "2026 Dec 4",
+      "doi": "10.1016/j.jad.2026.122823",
+      "groundbreaking": "Relevant women's health finding / First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers recruited 75 treatment-na\u00efve adolescents with first-episode major depressive disorder (40 with non-suicidal self-injury, 35 without) and 25 healthy controls in China, measuring inflammatory markers, kynurenine-pathway metabolites, and impulsivity. The study found that adolescents with both MDD and self-injury had significantly higher levels of inflammatory cytokines (IL-1\u03b2, TNF-\u03b1) and blood-cell-derived inflammatory indices than those with MDD alone. Critically, the inflammatory marker IL-1\u03b2 and the monocyte-to-lymphocyte ratio were associated with non-planning impulsivity, which statistically linked both to self-harm behavior.",
+      "why_it_matters": "Because adolescent girls are disproportionately affected by both depression and non-suicidal self-injury, findings suggesting an inflammation-to-impulsivity pathway could eventually inform targeted screening or treatment approaches for this group.",
+      "caveats": "small sample (N<100), observational design, single-center, no sex-disaggregated data, cross-sectional (mediation is statistical not causal)",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Adolescent mental health relevance; small sample, no sex-disaggregated data, single-center China.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Health.com",
+          "headline": "Could Inflammation Be Driving Teens to Self-Harm? New Research Points to a Surprising Link",
+          "hook": "A new study suggests that elevated inflammation markers in depressed teens may impair impulse control in a way that's linked to self-injury behavior.",
+          "pitch_angle": "Researchers found that depressed adolescents who self-harm had measurably higher inflammatory markers than those who didn't \u2014 and that inflammation appeared to connect to poorer impulse control. Though early and observational, the finding opens a new conversation about the biology of teen self-harm beyond psychology alone."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Psychiatry",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43140234",
+      "headline": "Nine years after a uterine transplant, ultrasound reveals how the organ ages \u2014 and what that means for future recipients",
+      "journal": "International Journal of Gynaecology and Obstetrics",
+      "pubdate": "2026 Dec 4",
+      "doi": "10.1002/ijgo.71517",
+      "groundbreaking": "First-in-class human study / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Chinese researchers report a nine-year Doppler ultrasound follow-up of the first parental uterine transplant performed in China in 2015 \u2014 in a 22-year-old woman with Mayer-Rokitansky-K\u00fcster-Hauser (MRKH) syndrome, a congenital condition in which the uterus is absent. The patient successfully delivered a live baby three years post-transplant, but seven years after transplantation, she developed amenorrhea alongside reduced uterine size and blood perfusion, suggesting the transplanted uterus aged in line with the donor's biological age rather than the recipient's. The study also found that the first three postoperative days were the critical window for venous thrombosis risk.",
+      "why_it_matters": "For women with MRKH syndrome or other causes of absolute uterine infertility, this long-term case report offers the first extended window into how a transplanted uterus functions and ages over time, with implications for how transplant programs counsel future recipients.",
+      "caveats": "small sample (N<100: N=1), single-center, single case report \u2014 findings cannot be generalized",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Rare, landmark reproductive health case; severely limited by N=1 single case design.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / The Cut",
+          "headline": "A Woman Born Without a Uterus Had a Baby After a Transplant. Nine Years Later, Here's What Happened",
+          "hook": "A decade of ultrasound tracking reveals what happens to a transplanted uterus over time \u2014 including a surprising aging effect tied to the donor's biological clock.",
+          "pitch_angle": "This landmark case report from China documents the longest published follow-up of a uterine transplant recipient, showing that while the procedure enabled a successful birth, the transplanted organ eventually declined \u2014 suggesting donor age may be a critical consideration in uterine transplantation programs worldwide."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Womens Health & Reproduction",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43143065",
+      "headline": "An eye ultrasound during early pregnancy may help predict preeclampsia before symptoms appear",
+      "journal": "Pregnancy Hypertension",
+      "pubdate": "2026 Dec 4",
+      "doi": "10.1016/j.preghy.2026.101556",
+      "groundbreaking": "First-in-class human study / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers in Istanbul prospectively followed 230 pregnant women, adding ophthalmic artery Doppler (OAD) ultrasonography to routine first- and second-trimester scans to assess whether eye-vessel blood flow could predict preeclampsia. Of the cohort, 22 women (9.5%) developed preeclampsia. A specific blood-flow velocity measurement in the ophthalmic artery (PSV2) emerged as a strong independent predictor, with a negative predictive value of 96.15%, suggesting it could help rule out preeclampsia risk early in pregnancy.",
+      "why_it_matters": "If validated in larger studies, adding a simple eye ultrasound to routine prenatal visits could give pregnant women and their providers an earlier, more complete picture of preeclampsia risk.",
+      "caveats": "small sample (N<100 preeclampsia cases: N=22), single-center, observational design, short follow-up",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Reproductive health, prospective design, strong clinical hook; small PE case count limits score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention / Health.com",
+          "headline": "Could Your Eye Hold Clues to a Dangerous Pregnancy Complication?",
+          "hook": "A routine eye ultrasound during early pregnancy may flag preeclampsia risk months before the condition develops.",
+          "pitch_angle": "Researchers found that blood-flow changes in the ophthalmic artery \u2014 detectable by a simple Doppler scan \u2014 were strongly linked to preeclampsia development, potentially offering a new, low-cost tool to complement existing prenatal screening."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Womens Health & Reproduction",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43136132",
+      "headline": "AI Is Entering Psychiatric Care Faster Than Evidence Can Keep Up, Experts Warn",
+      "journal": "European Psychiatry",
+      "pubdate": "2026 Dec 4",
+      "doi": "10.1192/j.eurpsy.2026.12287",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "European psychiatry experts reviewed published evidence on digital mental health tools \u2014 including telepsychiatry, smartphone apps, virtual reality, and generative AI \u2014 to assess clinical readiness across European healthcare systems. The review is a narrative policy analysis, not an original study with a defined participant sample. Key finding: while telepsychiatry has the strongest evidence base, generative AI is already in clinical use despite limited safety data, raising concerns about bias, privacy, and harm to therapeutic relationships.",
+      "why_it_matters": "Women are disproportionate users of mental health services and digital health tools, making questions of AI bias and equitable access especially relevant to their care.",
+      "caveats": "observational design, no sex-disaggregated data, single-region (Europe), narrative review not systematic",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Policy review, no female-specific data, limited direct women's health hook.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good",
+          "headline": "Your Mental Health App Might Be Ahead of the Science \u2014 Here's What Psychiatrists Are Warning",
+          "hook": "Generative AI is already being used in psychiatric care, but experts say the safety evidence hasn't caught up.",
+          "pitch_angle": "A major European psychiatry review found that AI tools are entering mental health care faster than research can verify they're safe \u2014 and with women making up the majority of mental health app users, the stakes are high for getting this right."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Psychiatry",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43140219",
+      "headline": "Pregnant women with lower incomes sleep worse \u2014 and hidden sodium in their diet may be part of why",
+      "journal": "Nutrition Bulletin",
+      "pubdate": "2026 Dec 4",
+      "doi": "10.1111/nbu.70078",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a cross-sectional observational study, 500 pregnant women (mean age 34, mean gestational age 26 weeks) in mid-to-late pregnancy were recruited from antenatal clinics across five Hong Kong districts and completed questionnaires on diet, sleep quality, and demographics. Higher family income was associated with better sleep quality, with non-discretionary sodium intake (sodium in processed or packaged foods rather than added at the table) emerging as a potential mediator of this relationship after adjusting for diet quality. Women who met recommended intake for more food groups also had significantly longer sleep duration.",
+      "why_it_matters": "The finding suggests that food insecurity and lower-quality diets \u2014 particularly those higher in hidden sodium \u2014 may compound sleep problems during pregnancy, a period when poor sleep is already highly prevalent and linked to pregnancy complications.",
+      "caveats": "observational design, cross-sectional, self-reported outcomes, single-center, Hong Kong population (findings may not generalize to Western dietary contexts), small indirect effect size",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Pregnancy population, women-specific, clear lifestyle hook; limited by cross-sectional design and regional dietary context.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention / Good Housekeeping",
+          "headline": "Struggling to Sleep During Pregnancy? Your Sodium Intake \u2014 Not Just Stress \u2014 Might Be a Factor",
+          "hook": "A new study of 500 pregnant women found that hidden sodium in processed foods may help explain why lower-income women sleep worse during pregnancy.",
+          "pitch_angle": "Researchers found that higher income was linked to better sleep quality in mid-to-late pregnancy, and that non-discretionary sodium \u2014 the kind tucked into packaged and processed foods \u2014 appeared to mediate that link. The study adds a surprising dietary dimension to the well-known pregnancy sleep struggle, suggesting that food quality, not just stress or discomfort, may play a role."
+        },
+        {
+          "publication_type": "Well+Good",
+          "headline": "New Research Links Processed Food Sodium to Worse Sleep in Pregnant Women \u2014 and It's Also a Socioeconomic Story",
+          "hook": "A study of 500 pregnant women found that the hidden sodium in everyday packaged foods may be one pathway through which financial stress disrupts sleep during pregnancy.",
+          "pitch_angle": "Beyond the usual suspects like heartburn and anxiety, researchers found that non-discretionary sodium intake \u2014 the kind you don't choose, baked into processed foods \u2014 may partly explain why lower-income pregnant women report worse sleep. The finding reframes pregnancy sleep disruption as a diet quality and food access issue, not just a physical one."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43160034",
+      "headline": "Adding radiation to chemotherapy improves survival in a rare, aggressive uterine cancer \u2014 especially in advanced stages",
+      "journal": "European Journal of Obstetrics, Gynecology, and Reproductive Biology",
+      "pubdate": "2026 Dec 4",
+      "doi": "10.1016/j.ejogrb.2026.115580",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Using the National Cancer Database, researchers retrospectively analyzed 5,924 women with stage I\u2013III uterine clear cell carcinoma \u2014 a rare, aggressive endometrial cancer subtype \u2014 to compare overall survival across four adjuvant treatment approaches. After statistical weighting to account for baseline differences, women who received both chemotherapy and radiation lived significantly longer than those who received chemotherapy alone, with the survival benefit most pronounced in stage III disease (HR 0.714). The association was more modest in early-stage disease and findings in cases without myometrial invasion were considered hypothesis-generating.",
+      "why_it_matters": "For women diagnosed with this rare and poorly understood uterine cancer subtype, the study suggests that combined adjuvant therapy \u2014 rather than chemotherapy alone \u2014 may offer a meaningful survival advantage, particularly at advanced stages.",
+      "caveats": "observational design, retrospective cohort, secondary analysis, no sex-disaggregated data (all-female cancer cohort by disease definition \u2014 not a caveat here), database study limits clinical detail",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Female-specific cancer, large national database N, clear clinical relevance; retrospective design limits causal inference.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com / Prevention",
+          "headline": "For This Rare Uterine Cancer, Combining Two Treatments Significantly Boosts Survival Odds",
+          "hook": "A large database study found that women with an aggressive form of uterine cancer lived substantially longer when they received both chemotherapy and radiation \u2014 not just chemo alone.",
+          "pitch_angle": "Clear cell carcinoma of the uterus is rare enough that treatment guidelines have been unclear, but this analysis of nearly 6,000 women suggests combination adjuvant therapy may set a new standard of care \u2014 an important data point for women and their oncologists navigating treatment decisions for this understudied cancer."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Womens Health & Reproduction",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43152455",
+      "headline": "Could creatine supplements help the brain recover from concussion? Early evidence is promising but far from settled",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "pubdate": "2026 Dec 31",
+      "doi": "10.1080/15502783.2026.2682320",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This scoping review following PRISMA-ScR guidelines searched three databases for evidence on creatine supplementation and mild traumatic brain injury (mTBI/concussion) in contact-sport athletes, ultimately including four studies (two in athletes, two in animal models). No human studies directly tested creatine as a standalone post-concussion intervention; athlete studies observed changes in neurochemical ratios after concussion, while animal studies found creatine reduced lactate accumulation and tissue damage. The authors call for dedicated human trials and note that sex-dependent dosing protocols have not been established.",
+      "why_it_matters": "As female participation in contact sports rises, the acknowledgment that sex-specific creatine supplementation protocols for concussion recovery remain unstudied is a significant gap that women's health and sports medicine journalists should track.",
+      "caveats": "small sample (N<100), animal or cell study, scoping review (not meta-analysis), no sex-disaggregated data, very limited human evidence (n=2 athlete studies)",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Relevant sports nutrition/concussion angle for women; evidence very preliminary, animal-heavy.",
+      "pitch_angles": [
+        {
+          "publication_type": "Shape / Women's Health Magazine",
+          "headline": "Female Athletes Keep Getting Concussions. Could Creatine Be Part of the Recovery Answer?",
+          "hook": "A new review finds early evidence that creatine supplementation may help the brain recover from concussion \u2014 but there are almost no studies in women athletes at all.",
+          "pitch_angle": "Research suggests creatine could help buffer the metabolic disruption caused by concussion in contact-sport athletes, but the existing evidence is limited to animal models and observational data in (mostly male) athletes. Experts say sex-specific dosing protocols are urgently needed \u2014 a gap with real implications for the growing number of women in contact sports."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43150889",
+      "headline": "A Study Claiming First-Trimester Cholesterol Tests Could Predict Preeclampsia Has Been Retracted",
+      "journal": "Hypertension in Pregnancy",
+      "pubdate": "2026 Dec 31",
+      "doi": "10.1080/10641955.2026.2768695",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "The journal Hypertension in Pregnancy issued a formal retraction of a 2016 prospective cohort study that claimed first-trimester serum lipid profiles could predict preeclampsia and its severity. No specific reason for retraction is stated in the retraction notice itself. Journalists and clinicians who may have cited or reported on the original findings should be aware the study is no longer considered valid.",
+      "why_it_matters": "Any stories or clinical guidance built on this retracted study's findings about cholesterol and preeclampsia prediction may need to be revisited.",
+      "caveats": "retraction notice only \u2014 no data or methodology to evaluate",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Retraction is journalistically relevant but contains no new research data.",
+      "pitch_angles": [
+        {
+          "publication_type": "General health",
+          "headline": "A Widely Cited Pregnancy Study Just Got Retracted \u2014 Here's What That Means for Preeclampsia Screening",
+          "hook": "A 2016 study suggesting first-trimester cholesterol tests could flag preeclampsia risk has been pulled from the literature.",
+          "pitch_angle": "The retraction raises questions about how preeclampsia screening advice has been communicated to pregnant women, and underscores why readers should look for updated guidance from their OB rather than older health articles."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Womens Health & Reproduction",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43164980",
+      "headline": "Diabetic foot ulcer treatments keep failing \u2014 here's why the innovation pipeline is stalled",
+      "journal": "The Journal of Endocrinology",
+      "pubdate": "2026 Dec 10",
+      "doi": "10.1530/JOE-26-0184",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a comprehensive narrative review of the biological, clinical, and translational barriers preventing new diabetic foot ulcer (DFU) therapies from reaching patients. DFUs affect over 6.3% of people with diabetes and carry high risks of infection, amputation, and death, yet healing outcomes remain poor. The review found that emerging therapies \u2014 including regenerative cell approaches, growth factors, and RNA therapeutics \u2014 have shown preclinical promise but consistently fail to translate to clinical practice due to biological complexity, poor disease models, and fragmented trial design.",
+      "why_it_matters": "Women with diabetes face distinct risks for foot complications, and understanding why promising treatments stall helps contextualize why standard care has not improved for decades.",
+      "caveats": "observational design, no sex-disaggregated data, secondary analysis",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Diabetes complication review; no female-specific data or women's health framing.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention / General health",
+          "headline": "Why Diabetic Foot Wounds Are So Hard to Heal \u2014 And Why New Treatments Keep Failing",
+          "hook": "Despite decades of research, diabetic foot ulcers still lead to hundreds of thousands of amputations each year \u2014 and scientists are finally mapping why the pipeline keeps stalling.",
+          "pitch_angle": "A new review identifies the layered biological and clinical reasons promising wound-healing therapies never make it to patients, from inadequate disease models to fragmented clinical trials. For the more than 37 million Americans with diabetes \u2014 a condition that disproportionately affects women of color \u2014 this analysis offers a roadmap for why care hasn't improved and what needs to change."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43164974",
+      "headline": "Scientists find a surprising new source of the immune 'mistaken identity' that triggers type 1 diabetes",
+      "journal": "Diabetologia",
+      "pubdate": "2026 Dec 10",
+      "doi": "10.1007/s00125-026-06941-w",
+      "groundbreaking": "First-in-class human study / Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers integrated transcriptomic, proteomic, and computational data to identify micropeptides encoded by long non-coding RNAs (lncRNAs) in pancreatic beta cells, then tested whether these peptides could trigger an autoimmune response in people with type 1 diabetes. Among 30 lncRNAs with coding potential identified, peptides from three candidates activated CD4+ T cells in HLA-matched donors with type 1 diabetes. People with type 1 diabetes were found to have significantly higher frequencies of circulating T cells that recognize these lncRNA-derived micropeptides compared to control individuals without the condition.",
+      "why_it_matters": "Type 1 diabetes affects women across the lifespan, and identifying a previously unknown source of autoantigens could open new avenues for immunotherapy research that might one day prevent or slow the autoimmune attack on insulin-producing cells.",
+      "caveats": "small sample (N<100), observational design, early evidence",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Mechanistic human study, novel finding; no sex-disaggregated data, limited direct women's health framing.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com / General health",
+          "headline": "Scientists Discovered a Hidden Trigger of Type 1 Diabetes That No One Was Looking For",
+          "hook": "Parts of the genome long dismissed as genetic 'dark matter' may actually be producing tiny proteins that set off the immune attack behind type 1 diabetes.",
+          "pitch_angle": "A new study found that so-called long non-coding RNAs \u2014 stretches of DNA previously thought not to make proteins \u2014 can produce micropeptides that activate immune cells in people with type 1 diabetes, suggesting scientists have been missing an entire category of autoimmune triggers. Early evidence indicates this finding could eventually lead to new immunotherapy targets, though the research is still at an early, lab-based stage."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43158108",
+      "headline": "An AI tool that's free to use can read children's bone X-rays \u2014 but doctors say don't trust it alone yet",
+      "journal": "Journal of Pediatric Endocrinology & Metabolism",
+      "pubdate": "2026 Dec 10",
+      "doi": "10.1515/jpem-2026-0517",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers in Bangkok, Thailand, tested whether Google NotebookLM \u2014 a free, general-purpose AI \u2014 could accurately assess bone age from 100 wrist X-rays in children aged 3\u201316, comparing it to expert consensus from a radiologist and pediatric endocrinologist. The AI showed good overall agreement with experts (ICC 0.88) but had a mean error of about 17.5 months and was clinically acceptable in only 27% of cases. Notably, the AI performed better for girls and for children with bone ages of 10 years or older.",
+      "why_it_matters": "Bone age assessment is used to evaluate growth and puberty timing in children, and finding that AI performs better for girls than boys raises important questions about equitable diagnostic tool development.",
+      "caveats": "small sample (N=100), single-center, retrospective, Thailand-based population",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Pediatric health, some sex-specific finding, but small sample and narrow clinical scope.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com",
+          "headline": "Could a Free AI Tool Help Spot Growth Problems in Kids? New Study Says Not Quite Yet",
+          "hook": "A free AI correctly read children's bone X-rays only about one in four times accurately enough for clinical use \u2014 but it did better for girls.",
+          "pitch_angle": "Researchers tested Google NotebookLM on 100 pediatric wrist X-rays used to assess whether a child's growth is on track, finding the tool still falls short of expert standards. The finding that it performs better for girls than boys is a small but intriguing detail that could matter as AI tools are developed for pediatric care."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43164940",
+      "headline": "Standard Mental Health Screening Tools May Misread Symptoms in Autistic Kids",
+      "journal": "Journal of Autism and Developmental Disorders",
+      "pubdate": "2026 Dec 10",
+      "doi": "10.1007/s10803-026-07636-2",
+      "groundbreaking": "Relevant women's health finding / First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers at Virginia Commonwealth University and NYU analyzed responses from 154 autistic youth (without intellectual disability and with fluent verbal language) and 153 caregivers who completed the K-CAT\u00ae, a computerized adaptive mental health assessment tool developed for the general population. Using differential item functioning (DIF) analyses, they found that approximately 23.5% of commonly administered items performed poorly in autistic youth \u2014 either not differentiating well between high and low symptom levels, or potentially misclassifying symptoms. The Mania, Conduct Disorder, ADHD, and Suicide modules showed the highest rates of problematic items.",
+      "why_it_matters": "Autistic girls and women are already chronically underdiagnosed and misdiagnosed; evidence that standard mental health tools may not function accurately in autistic youth suggests their psychiatric needs could be missed or misidentified at the assessment stage.",
+      "caveats": "small sample (N<100 per group for some modules), single-center, industry funding [Adaptive Testing Technologies \u2014 CEO and founder are co-authors], no sex-disaggregated data",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Human sample, autism diagnostic equity relevance; industry conflict and no sex-disaggregated data limit score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com",
+          "headline": "The Mental Health Tests Used on Autistic Kids May Not Actually Work for Them",
+          "hook": "A new study found that nearly one in four questions on a standard mental health screening tool didn't accurately measure symptoms in autistic children \u2014 raising questions about how often their struggles go undetected.",
+          "pitch_angle": "Researchers found significant psychometric problems with a widely used mental health assessment when applied to autistic youth, particularly around mania, ADHD, and suicide risk \u2014 findings that have outsized implications for autistic girls, who are already far less likely to be diagnosed or receive appropriate mental health care."
+        }
+      ],
+      "run_date": "2026-12-11",
+      "category": "Psychiatry",
+      "chunk": "2/2",
       "status": "new"
     },
     {
@@ -82,132 +934,6 @@
       "run_date": "2026-12-10",
       "category": "Psychiatry",
       "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43154831",
-      "headline": "A 'Low-Risk' Prenatal DNA Test Doesn't Rule Out Serious Problems When Neck Fluid Measurement Is High",
-      "journal": "The Journal of Maternal-Fetal & Neonatal Medicine",
-      "pubdate": "2026 Dec 8 (online ahead of print)",
-      "doi": "10.1080/14767058.2026.2772719",
-      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a retrospective cohort study of 96 pregnant patients with elevated first-trimester nuchal translucency (NT) ultrasound measurements at or above the 95th percentile who also received low-risk NIPT results. Despite the reassuring NIPT, 26% of pregnancies showed at least one abnormal finding on fetal anatomic ultrasound, 7.3% had an abnormal fetal echocardiogram, and 13.5% of neonates were born with structural abnormalities. The study found that a low-risk NIPT result does not eliminate the risk of serious fetal or neonatal complications when NT is elevated.",
-      "why_it_matters": "Pregnant women with elevated first-trimester neck-fluid ultrasound readings may need additional monitoring even after receiving a reassuring prenatal DNA test result.",
-      "caveats": "small sample (N<100), observational design, single-center, retrospective cohort, short follow-up",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Strong reproductive health relevance; counterintuitive finding; limited by small sample and single center.",
-      "pitch_angles": [
-        {
-          "publication_type": "What to Expect / Parents / Health.com",
-          "headline": "Your Prenatal DNA Test Came Back Fine \u2014 But This Ultrasound Finding Still Warrants a Closer Look",
-          "hook": "A reassuring NIPT result may not tell the whole story when a first-trimester ultrasound shows elevated neck fluid.",
-          "pitch_angle": "New research found that more than 1 in 4 pregnancies with elevated nuchal translucency had abnormal findings on later ultrasounds, even after a low-risk NIPT \u2014 suggesting that this single screening result shouldn't be treated as a green light to skip additional monitoring."
-        },
-        {
-          "publication_type": "Well+Good",
-          "headline": "Here's Why Prenatal Screening Is More Nuanced Than a Single Test Result",
-          "hook": "One reassuring number on your prenatal bloodwork may not capture the full picture of your baby's development.",
-          "pitch_angle": "A new study suggests that an elevated nuchal translucency ultrasound measurement signals real risk for structural complications \u2014 even when the NIPT comes back low-risk \u2014 underscoring why comprehensive prenatal care involves more than a single screening tool."
-        }
-      ],
-      "run_date": "2026-12-10",
-      "category": "Womens Health & Reproduction",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43152454",
-      "headline": "The timing of when preterm mothers pump matters \u2014 evening milk has more carbs, and nutrients shift dramatically over the first month",
-      "journal": "Breastfeeding Medicine",
-      "pubdate": "2026 Dec 8",
-      "doi": "10.1177/15568253261513653",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers tracked macronutrient composition in expressed milk from 27 mothers of preterm infants (median gestational age 30 weeks) in a Thai NICU, collecting paired morning and evening samples at five time points over 28 days. Evening milk contained significantly more carbohydrates than morning milk, while protein content declined steadily over the month and fat remained relatively stable after the colostrum phase. Pumping method also affected composition: manual and electric pumps were associated with higher carbohydrate and lower protein content compared with hand expression.",
-      "why_it_matters": "For mothers of preterm infants in NICUs, the time of day they pump \u2014 and the method they use \u2014 may influence the nutritional profile of the milk their babies receive, suggesting targeted milk analysis and fortification strategies could improve preterm nutrition.",
-      "caveats": "small sample (N<100), single-center, observational design",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Postpartum lactation focus, clear NICU/preterm angle, but very small N and single-center.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good",
-          "headline": "If You're Pumping for a Preterm Baby, the Time of Day You Pump Could Change the Milk's Nutritional Makeup",
-          "hook": "Evening breast milk may deliver more carbohydrates to preterm infants than morning milk \u2014 a finding that could reshape NICU nutrition protocols.",
-          "pitch_angle": "A new study found that expressed milk from mothers of preterm infants varies meaningfully by time of day and pumping method, with protein declining sharply over the first month. For NICU families already navigating an overwhelming experience, understanding milk composition variability adds a new, practical dimension to breastfeeding support."
-        },
-        {
-          "publication_type": "Prevention",
-          "headline": "New Research Suggests What Time You Pump \u2014 and How \u2014 Affects Your Preterm Baby's Nutrition",
-          "hook": "The nutritional profile of expressed breast milk shifts throughout the day and over the first month of lactation, early research suggests.",
-          "pitch_angle": "A small prospective study tracked nutrient changes in preterm human milk and found evening samples had more carbohydrates while protein steadily dropped after the first days postpartum. Experts say the findings point to a need for point-of-care milk testing in NICUs to tailor fortification to each baby's actual intake."
-        }
-      ],
-      "run_date": "2026-12-10",
-      "category": "Nutritional Sciences",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43153008",
-      "headline": "After a hip fracture, the sickest women are the least likely to get bone-protecting medication \u2014 a troubling treatment gap",
-      "journal": "Osteoporosis International",
-      "pubdate": "2026 Dec 8",
-      "doi": "10.1007/s00198-026-08361-3",
-      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Using Danish national health registries, researchers identified 57,887 adults aged 65 and older who experienced a first-time hip fracture between 2010 and 2020 and examined whether cardiovascular disease was associated with lower rates of anti-osteoporosis medication (AOM) initiation within 12 months. Among those without cardiovascular disease, 21% started AOM within a year; that figure dropped as low as 12.2% in patients with heart failure \u2014 the group also facing a 43% one-year mortality risk. The study found that the most medically vulnerable patients were consistently the least likely to receive evidence-based bone protection, a pattern the authors call a 'risk-treatment paradox.'",
-      "why_it_matters": "Because hip fractures disproportionately affect older women, this treatment gap suggests that women with heart disease may be especially underserved when it comes to preventing a second, potentially fatal fracture.",
-      "caveats": "observational design, registry-based (no individual clinical detail), Danish population (may not generalize to US), no sex-disaggregated data reported",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Large cohort, counterintuitive gap, strong bone health relevance for older women; no sex-disaggregated data.",
-      "pitch_angles": [
-        {
-          "publication_type": "Prevention",
-          "headline": "Women With Heart Disease Are Being Under-Treated for Bone Loss After a Hip Fracture \u2014 Here's Why That's So Dangerous",
-          "hook": "The women most at risk of a second hip fracture are the least likely to receive the bone medication that could prevent one.",
-          "pitch_angle": "A study of nearly 58,000 hip fracture patients found that those with heart failure \u2014 already facing a 43% chance of dying within a year \u2014 were least likely to be prescribed osteoporosis medication afterward. Because hip fractures hit older women hardest, this overlooked treatment gap could have serious consequences for women's long-term survival and independence."
-        },
-        {
-          "publication_type": "Good Housekeeping",
-          "headline": "Doctors May Be Missing a Critical Step After a Hip Fracture in Women With Heart Problems",
-          "hook": "New research suggests the women who need bone-protecting treatment most are the ones least likely to get it.",
-          "pitch_angle": "An analysis of tens of thousands of fracture patients found that heart disease \u2014 especially heart failure \u2014 dramatically reduced the likelihood of receiving medication to prevent another break. For older women, who make up the majority of hip fracture patients, this gap in care raises urgent questions about how post-fracture treatment is prioritized."
-        }
-      ],
-      "run_date": "2026-12-10",
-      "category": "Endocrinology & Metabolism",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43155239",
-      "headline": "Bone density scans alone may miss many people at fracture risk \u2014 AI and genetics could change that",
-      "journal": "Osteoporosis International",
-      "pubdate": "2026 Dec 8",
-      "doi": "10.1007/s00198-026-08342-6",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a scoping review of 57 studies published between 2016 and 2025, mapping emerging fracture risk prediction tools that go beyond the standard FRAX score and bone mineral density (BMD) measurement. The review encompassed approaches incorporating functional measures, advanced imaging, machine learning, deep learning, genetic markers, biochemical markers, and nutritional factors. While these multidomain methods showed promise, most relied only on internal validation and none had been tested in independent external datasets, leaving their real-world usefulness unproven.",
-      "why_it_matters": "Since women account for the vast majority of osteoporotic fractures, better prediction tools \u2014 if validated \u2014 could help identify at-risk women who currently fall through the cracks of standard BMD screening.",
-      "caveats": "scoping review (no pooled statistics), no external validation of included models, no sex-disaggregated data reported across included studies",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Bone health highly relevant to women; scoping review limits clinical weight; no female-specific analysis.",
-      "pitch_angles": [
-        {
-          "publication_type": "Health.com",
-          "headline": "Your Bone Density Scan Might Not Tell the Whole Story About Fracture Risk",
-          "hook": "Emerging tools using AI, genetics, and imaging may predict fracture risk in ways a standard DEXA scan can't.",
-          "pitch_angle": "A new review of 57 studies finds that machine learning, genetic data, and advanced imaging show early promise for predicting fractures beyond what BMD alone can detect. The catch: none of these newer tools has been validated in real-world independent populations yet, so they aren't ready for the clinic \u2014 but the direction of research is shifting."
-        }
-      ],
-      "run_date": "2026-12-10",
-      "category": "Endocrinology & Metabolism",
-      "chunk": "1/2",
       "status": "new"
     },
     {
@@ -271,66 +997,6 @@
       "status": "new"
     },
     {
-      "pmid": "43153963",
-      "headline": "Half of hospital staff have never used AAC tools \u2014 even when caring for kids who can't speak",
-      "journal": "Research in Developmental Disabilities",
-      "pubdate": "2026 Dec 8",
-      "doi": "10.1016/j.ridd.2026.105448",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers surveyed 155 healthcare professionals and 92 parents/caregivers in Croatian hospitals using a convergent mixed-methods design, supplemented by five focus groups (N=41), to examine how staff communicate with children who have complex communication needs. Only 9.7% of professionals felt well-acquainted with augmentative and alternative communication (AAC), and half had never used any AAC method. Despite high reported willingness to train, lack of knowledge (58.7%), time (29.7%), and staffing (22.6%) were the main barriers identified.",
-      "why_it_matters": "For the many mothers and caregivers of children with communication disabilities, this finding highlights a systemic gap in pediatric hospital settings that families must often navigate alone.",
-      "caveats": "single-center, observational design, single-country (Croatia) context limiting generalizability, self-reported outcomes, no sex-disaggregated data",
-      "fact_check_note": "",
-      "relevance_score": 4,
-      "relevance_score_reason": "Parenting/caregiver angle for women readers; limited women's health specificity.",
-      "pitch_angles": [
-        {
-          "publication_type": "Good Housekeeping / First for Women",
-          "headline": "Your Child Can't Speak Up in the Hospital \u2014 and Most Nurses Don't Know How to Help",
-          "hook": "Half of hospital staff have never used a single communication aid for children who can't speak \u2014 even though the tools exist.",
-          "pitch_angle": "A new study from Croatian hospitals found that only 1 in 10 healthcare professionals felt knowledgeable about AAC tools, leaving parents \u2014 most often mothers \u2014 as the sole communication bridge for their children during medical care. The gap spotlights a burden that falls disproportionately on caregiving women and raises urgent questions about family-centered hospital policy."
-        }
-      ],
-      "run_date": "2026-12-10",
-      "category": "Psychiatry",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43154113",
-      "headline": "Even with aspirin, 1 in 8 high-risk pregnant women still develops preeclampsia \u2014 these 3 factors predict who",
-      "journal": "Pregnancy Hypertension",
-      "pubdate": "2026 Dec 8",
-      "doi": "10.1016/j.preghy.2026.101560",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a retrospective cohort study at a Mexico City hospital following STROBE guidelines, enrolling 532 pregnant women (aged \u226518) identified as high-risk for preeclampsia by first-trimester screening and started on low-dose aspirin prophylaxis. Despite aspirin use, 12.6% (67 women) developed preeclampsia. After multivariable adjustment, three factors independently predicted who developed the condition: elevated mean arterial pressure, a personal history of preeclampsia, and chronic hypertension.",
-      "why_it_matters": "For pregnant women already taking aspirin to prevent preeclampsia, knowing these three risk factors may support the case for closer prenatal monitoring.",
-      "caveats": "observational design, single-center, retrospective cohort, no biochemical biomarkers used in screening (limits generalizability to settings with full FMF protocol), study population limited to Mexico City public hospital",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Reproductive health, strong clinical hook, but single-center retrospective design limits score.",
-      "pitch_angles": [
-        {
-          "publication_type": "Prevention",
-          "headline": "Taking Aspirin During Pregnancy to Prevent Preeclampsia? Doctors Say These 3 Risk Factors Still Matter",
-          "hook": "Even women who do everything right \u2014 including taking low-dose aspirin \u2014 can still develop preeclampsia, and new research identifies exactly who is most at risk.",
-          "pitch_angle": "A new study found that 1 in 8 high-risk pregnant women developed preeclampsia despite aspirin prophylaxis; three clinical factors \u2014 blood pressure level, prior preeclampsia, and chronic hypertension \u2014 predicted who. This matters because it suggests aspirin isn't a one-size-fits-all solution, and some women may need more intensive prenatal monitoring even when following prevention protocols."
-        },
-        {
-          "publication_type": "Health.com",
-          "headline": "Aspirin in Pregnancy Can Lower Preeclampsia Risk \u2014 But It Doesn't Eliminate It for Everyone",
-          "hook": "New research suggests that for some high-risk pregnant women, low-dose aspirin may not be enough to prevent a dangerous blood pressure condition.",
-          "pitch_angle": "A retrospective cohort study of over 500 high-risk pregnant women found that roughly 12.6% developed preeclampsia even after starting aspirin in the first trimester. Researchers say three factors \u2014 elevated blood pressure, a history of preeclampsia, and chronic hypertension \u2014 may help flag who needs closer antenatal surveillance."
-        }
-      ],
-      "run_date": "2026-12-10",
-      "category": "Womens Health & Reproduction",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
       "pmid": "43149793",
       "headline": "Scientists identify a rare inherited diabetes variant that behaves differently from known genetic forms \u2014 and may respond to existing medication",
       "journal": "Diabetologia",
@@ -355,33 +1021,6 @@
       "run_date": "2026-12-10",
       "category": "Endocrinology & Metabolism",
       "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43155912",
-      "headline": "A simple blood-fat math formula may predict type 2 diabetes years before it strikes \u2014 but adding waist size barely helps",
-      "journal": "Current Diabetes Reviews",
-      "pubdate": "2026 Dec 7",
-      "doi": "10.2174/0115733998524086261130132057",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers analyzed data from 4,762 diabetes-free middle-aged and older adults in the China Health and Retirement Longitudinal Study (CHARLS), following participants for up to 9 years. They calculated the triglyceride-glucose (TyG) index \u2014 a simple formula using fasting blood sugar and triglycerides \u2014 along with modified versions that incorporate waist circumference or BMI, and examined which best predicted who developed type 2 diabetes (1,171 cases). The standard TyG index alone performed nearly as well as more complex composite measures, with subgroup analyses suggesting effect modification by sex, age, smoking, and alcohol use.",
-      "why_it_matters": "A widely accessible, low-cost blood-test calculation could help identify women at elevated diabetes risk years before diagnosis, particularly those without obvious obesity.",
-      "caveats": "observational design, single-center, restricted generalizability (Chinese adults 45+), no sex-disaggregated data reported in full detail",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Large prospective cohort; sex-specific analysis mentioned but not fully reported; China-specific population.",
-      "pitch_angles": [
-        {
-          "publication_type": "Prevention",
-          "headline": "Doctors Can Predict Your Diabetes Risk Years Out With a Two-Number Blood Test Formula",
-          "hook": "A 9-year study found that a simple calculation using your triglycerides and blood sugar may flag diabetes risk long before symptoms appear.",
-          "pitch_angle": "The triglyceride-glucose index requires no expensive testing \u2014 just two values already on most standard lab panels \u2014 and predicted who would develop type 2 diabetes over nearly a decade in a large national study. Researchers found that adding waist circumference to the formula barely improved predictions, suggesting the simpler version may be the most practical tool for routine screening."
-        }
-      ],
-      "run_date": "2026-12-10",
-      "category": "Endocrinology & Metabolism",
-      "chunk": "2/2",
       "status": "new"
     },
     {
@@ -499,93 +1138,6 @@
       "status": "new"
     },
     {
-      "pmid": "43137030",
-      "headline": "Buprenorphine May Not Shield Against Fatal Opioid Overdose the Way Researchers Hoped",
-      "journal": "Addiction (Abingdon, England)",
-      "pubdate": "2026 Dec 4",
-      "doi": "10.1111/add.70731",
-      "groundbreaking": "Counterintuitive finding / Overturns prior research",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers analyzed post-mortem toxicology data from fatal opioid overdose cases reported to the UK's National Programme on Substance Use Mortality to test whether buprenorphine co-presence was associated with higher concentrations of other opioids \u2014 the expected signal if buprenorphine were blocking their effect. Across cases involving heroin/morphine, methadone, codeine, tramadol, and dihydrocodeine, opioid concentrations were actually lower \u2014 not higher \u2014 when buprenorphine was also detected, with no consistent positive correlation between buprenorphine and co-detected opioid levels. The findings do not support the hypothesis that buprenorphine provides a real-world protective effect against fatal opioid toxicity in polypharmacy overdose cases.",
-      "why_it_matters": "Women are increasingly affected by opioid use disorder and its treatment, and this finding suggests the assumed protective ceiling effect of buprenorphine may not translate to real-world overdose scenarios.",
-      "caveats": "observational design, no sex-disaggregated data, single-center, post-mortem data limitations (concentrations may not reflect pre-death exposure), UK population only",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Opioid overdose topic; no sex-disaggregated data; observational post-mortem design.",
-      "pitch_angles": [
-        {
-          "publication_type": "General health",
-          "headline": "A Common Assumption About a Key Addiction Treatment May Be Wrong, New Study Suggests",
-          "hook": "Buprenorphine, a frontline medication for opioid use disorder, was long thought to block the effects of other opioids \u2014 but new post-mortem data cast doubt on that protective effect in real-world overdoses.",
-          "pitch_angle": "Researchers examining fatal overdose toxicology found no evidence that buprenorphine presence limited the concentrations of co-detected opioids, challenging a widely held clinical assumption. As opioid use disorder continues to affect women at rising rates, understanding the real-world limits of treatment medications is essential for harm reduction conversations."
-        }
-      ],
-      "run_date": "2026-12-10",
-      "category": "Psychiatry",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43139235",
-      "headline": "Brain Inflammation May Drive Self-Harm Risk in Depressed Teens by Fueling Impulsivity",
-      "journal": "Journal of Affective Disorders",
-      "pubdate": "2026 Dec 4",
-      "doi": "10.1016/j.jad.2026.122823",
-      "groundbreaking": "Relevant women's health finding / Counterintuitive finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers recruited 75 treatment-na\u00efve adolescents with first-episode major depressive disorder (40 with non-suicidal self-injury, 35 without) and 25 healthy controls in China, measuring inflammatory markers, blood-cell-derived indices, kynurenine-pathway metabolites, and impulsivity. Adolescents with depression and self-injury had significantly higher levels of IL-1\u03b2, TNF-\u03b1, and other inflammatory markers, as well as higher impulsivity scores, than those without self-injury. Mediation analyses found that non-planning impulsivity statistically linked elevated IL-1\u03b2 and monocyte-to-lymphocyte ratio to non-suicidal self-injury, suggesting inflammation may contribute to self-harm risk through impulsivity pathways.",
-      "why_it_matters": "Non-suicidal self-injury disproportionately affects adolescent girls, and identifying a biological inflammation-impulsivity pathway could eventually inform new approaches to assessing and understanding self-harm risk in this population.",
-      "caveats": "small sample (N<100), observational design, single-center, cross-sectional (no causal inference), China-based sample, no sex-disaggregated data reported",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Adolescent mental health relevance; small sample; no sex-disaggregated data; observational.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good",
-          "headline": "Could Inflammation Be Behind Teen Self-Harm? New Research Points to a Brain-Body Link",
-          "hook": "A new study suggests that elevated inflammatory markers in the blood may fuel impulsivity in depressed teens \u2014 and that impulsivity may be a key pathway to self-injury.",
-          "pitch_angle": "Researchers found that teens with depression who self-harmed had measurably higher inflammation levels and acted more impulsively than those without self-injury, with statistical analyses suggesting inflammation and impulsivity are linked in a chain that connects to self-harm. While the study is small and observational, it opens a conversation about whether the teen mental health crisis has a biological inflammatory component that has been underexplored."
-        },
-        {
-          "publication_type": "Prevention",
-          "headline": "Teen Depression and Self-Harm Share a Surprising Biological Link, Study Finds",
-          "hook": "Inflammatory proteins in the blood may contribute to the impulsivity that drives self-harm in adolescents with depression, early research suggests.",
-          "pitch_angle": "A Chinese study of treatment-na\u00efve depressed teens found that those who engaged in non-suicidal self-injury had significantly higher levels of inflammatory markers like IL-1\u03b2 \u2014 and that this inflammation appeared to relate to self-harm through a pathway involving impulsive thinking. Though the study is small and cannot prove causation, it adds to growing evidence that mental health conditions have measurable biological signatures that extend beyond the brain."
-        }
-      ],
-      "run_date": "2026-12-10",
-      "category": "Psychiatry",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43140234",
-      "headline": "Nine years after a uterus transplant, doctors tracked one woman's journey \u2014 including a live birth and later uterine aging",
-      "journal": "International Journal of Gynaecology and Obstetrics",
-      "pubdate": "2026 Dec 4",
-      "doi": "10.1002/ijgo.71517",
-      "groundbreaking": "First-in-class human study / Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Chinese researchers report a 9-year Doppler ultrasound follow-up of a 22-year-old woman with Mayer-Rokitansky-K\u00fcster-Hauser (MRKH) syndrome who received a parental (living-donor) uterine transplant in 2015 \u2014 the first such procedure in China. The patient delivered a live baby boy three years after transplant, but by seven years post-transplant she developed amenorrhea with a reduction in uterine size and blood flow. The case report documents the sequential recovery of uterine blood vessels in the first three postoperative days and suggests the transplanted uterus may age according to the donor's biological timeline rather than the recipient's.",
-      "why_it_matters": "For women with uterine absence or dysfunction, this longest-reported Doppler follow-up of a uterine transplant offers rare real-world insight into what long-term outcomes \u2014 including natural uterine aging \u2014 may look like after the procedure.",
-      "caveats": "small sample (N<100), single-center, single case report (N=1), observational design, findings may not generalize beyond this patient",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Rare reproductive health case; uterine transplant is high-interest topic but N=1 limits score significantly.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good",
-          "headline": "A Woman Born Without a Uterus Had a Baby After a Transplant. Nine Years Later, Here's What Doctors Learned",
-          "hook": "The first uterine transplant recipient in China gave birth to a healthy boy \u2014 and her nine-year medical follow-up is now offering doctors new clues about how transplanted uteruses age.",
-          "pitch_angle": "A new case report details the longest documented Doppler ultrasound follow-up of a uterine transplant patient, tracking everything from blood vessel recovery in the first days after surgery to unexpected uterine aging years later. For women with MRKH syndrome or other conditions causing uterine absence, the case raises important questions about the long-term life of a transplanted uterus \u2014 including the intriguing finding that it may age in line with the donor's biology, not the recipient's."
-        }
-      ],
-      "run_date": "2026-12-10",
-      "category": "Womens Health & Reproduction",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
       "pmid": "43142688",
       "headline": "Popular Weight-Loss Drug Tirzepatide Linked to First-Ever Manic Episode in Woman With Depression",
       "journal": "Journal of Clinical Psychopharmacology",
@@ -610,66 +1162,6 @@
       "run_date": "2026-12-10",
       "category": "Psychiatry",
       "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43143065",
-      "headline": "An eye-artery ultrasound could help predict preeclampsia earlier than current standard screening",
-      "journal": "Pregnancy Hypertension",
-      "pubdate": "2026 Dec 4",
-      "doi": "10.1016/j.preghy.2026.101556",
-      "groundbreaking": "Relevant women's health finding / Counterintuitive finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "In a prospective cohort study at a Turkish hospital, researchers added ophthalmic artery Doppler (OAD) ultrasound \u2014 a scan of blood flow through the eye's artery \u2014 to routine first- and second-trimester assessments for 230 pregnant women. Of the cohort, 22 women (9.5%) developed preeclampsia. OAD measurements, particularly a velocity-based parameter called PSV2, were significantly altered in both high-risk and preeclampsia groups across both trimesters and demonstrated a high negative predictive value of 96.15% in ROC analysis, suggesting it may help rule out preeclampsia risk.",
-      "why_it_matters": "An inexpensive, non-invasive eye-artery ultrasound added to routine prenatal scans may help identify pregnant women at lower risk of preeclampsia earlier in pregnancy, potentially complementing existing screening tools.",
-      "caveats": "small sample (N<100 for preeclampsia cases; N=230 total), single-center, observational design, prospective but not an RCT, study conducted in Turkey (single-site)",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Reproductive health, prospective design, counterintuitive screening tool; small preeclampsia subgroup limits score.",
-      "pitch_angles": [
-        {
-          "publication_type": "Health.com",
-          "headline": "Could a Simple Eye Scan During Pregnancy Predict Preeclampsia Risk? New Research Says Maybe",
-          "hook": "Doctors are exploring whether a quick ultrasound of the eye's blood vessels \u2014 added to a routine prenatal scan \u2014 could flag preeclampsia risk earlier than current methods.",
-          "pitch_angle": "A new prospective study found that ophthalmic artery Doppler ultrasound, which measures blood flow through an artery near the eye, showed significant changes in pregnant women who went on to develop preeclampsia, and demonstrated a high ability to rule out risk in low-risk women. The finding is surprising because preeclampsia screening has long focused on the uterine arteries, not the eyes \u2014 and suggests the brain's blood flow changes earlier in the disease process than previously recognized."
-        },
-        {
-          "publication_type": "Prevention",
-          "headline": "Doctors Found a New Way to Screen for Preeclampsia \u2014 Using an Ultrasound of the Eye",
-          "hook": "Preeclampsia, a dangerous pregnancy complication, may leave early clues in an artery near the eye \u2014 and a simple ultrasound could pick them up.",
-          "pitch_angle": "A Turkish study of 230 pregnant women found that scanning the ophthalmic artery \u2014 an easy addition to a routine prenatal ultrasound \u2014 could help identify women at risk for preeclampsia as early as the first trimester. Researchers say the scan may be a low-cost, practical complement to existing screening tools, particularly in settings where advanced blood biomarker testing isn't available."
-        }
-      ],
-      "run_date": "2026-12-10",
-      "category": "Womens Health & Reproduction",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43136132",
-      "headline": "AI is already being used in psychiatric care \u2014 but evidence for safety is still missing",
-      "journal": "European Psychiatry",
-      "pubdate": "2026 Dec 4",
-      "doi": "10.1192/j.eurpsy.2026.12287",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "European psychiatrists conducted a critical narrative review of published evidence on digital mental health technologies \u2014 including telepsychiatry, smartphone apps, virtual reality, digital phenotyping, and generative AI \u2014 alongside relevant European regulatory frameworks. Telepsychiatry was found to have the most established evidence base, but routine implementation remains uneven across Europe. Generative AI is already entering clinical use, yet the authors note that evidence for its safety and durable benefit in psychiatric settings remains limited.",
-      "why_it_matters": "Women are disproportionate users of mental health services and mental health apps, making gaps in AI safety evidence and algorithmic bias particularly consequential for them.",
-      "caveats": "no sex-disaggregated data, narrative review (not systematic), Europe-focused regulatory context",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Women's mental health relevance; narrative review limits evidence quality.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good / The Cut",
-          "headline": "Mental Health Apps and AI Therapists Are Everywhere \u2014 Experts Say the Safety Data Isn't",
-          "hook": "Generative AI is already being used in psychiatric care, but a new European review finds the evidence for its safety is still missing.",
-          "pitch_angle": "A new analysis by European psychiatrists warns that digital mental health tools \u2014 from AI chatbots to mood-tracking apps \u2014 are proliferating faster than the science can keep up, raising concerns about bias and privacy that could disproportionately affect women, who use these platforms at higher rates. The authors call for shared professional standards and stronger oversight before these tools become standard care."
-        }
-      ],
-      "run_date": "2026-12-10",
-      "category": "Psychiatry",
-      "chunk": "2/2",
       "status": "new"
     },
     {
@@ -769,33 +1261,6 @@
       "run_date": "2026-12-10",
       "category": "Womens Health & Reproduction",
       "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43152455",
-      "headline": "Could creatine supplements protect the brain after a concussion? The evidence is intriguing but thin",
-      "journal": "Journal of the International Society of Sports Nutrition",
-      "pubdate": "2026 Dec 31",
-      "doi": "10.1080/15502783.2026.2682320",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a scoping review of 61 records (4 ultimately included) on creatine supplementation and mild traumatic brain injury (mTBI/concussion) in contact-sport athletes, also incorporating two animal studies. Human athlete studies showed integration of creatine in recovery nutrition protocols and transient changes in brain metabolite ratios post-concussion, but no study directly tested creatine as a standalone concussion intervention. Animal models found creatine reduced lactate accumulation and post-injury tissue damage, suggesting a potential neuroprotective mechanism. The authors explicitly called for future sex-specific research on dosing and timing.",
-      "why_it_matters": "As more women participate in contact sports and concussion rates in female athletes are increasingly documented, early evidence suggesting creatine may support post-concussion brain metabolism is worth watching \u2014 though human trials specifically in women are still needed.",
-      "caveats": "small sample (N<100), animal or cell study, no sex-disaggregated data, observational design, secondary analysis",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "No sex-disaggregated data; mostly animal evidence; scoping review with only 4 included studies.",
-      "pitch_angles": [
-        {
-          "publication_type": "Shape",
-          "headline": "Female Athletes Keep Getting Concussions \u2014 Could a Common Supplement Help the Brain Recover?",
-          "hook": "Early research suggests creatine may help the brain manage the metabolic disruption that follows a concussion, but human trials \u2014 especially in women \u2014 are essentially nonexistent.",
-          "pitch_angle": "A new scoping review found preliminary evidence that creatine supplementation might reduce brain-energy disruption after mild traumatic brain injury, based largely on animal data and observational athlete reports. With concussion rates rising in women's sports, researchers are now calling for sex-specific trials to determine whether and how creatine could play a role in recovery."
-        }
-      ],
-      "run_date": "2026-12-10",
-      "category": "Nutritional Sciences",
-      "chunk": "1/2",
       "status": "new"
     },
     {
