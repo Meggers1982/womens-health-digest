@@ -1,8 +1,893 @@
 {
-  "last_updated": "2026-12-15T07:30:04.229024+00:00",
-  "total_studies": 1546,
-  "new_this_run": 8,
+  "last_updated": "2026-12-16T04:52:37.830347+00:00",
+  "total_studies": 1563,
+  "new_this_run": 17,
   "studies": [
+    {
+      "pmid": "43158141",
+      "headline": "Hiring a private lawyer actually makes it less likely domestic violence survivors in China will receive a protection order",
+      "journal": "Violence Against Women",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1177/10778012261513129",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers analyzed 2,095 civil protection order cases in China from 2016 to 2023, examining whether applicants who hired private attorneys were more or less likely to receive a protection order. Counterintuitively, applicants with private legal representation were less likely to be granted a protection order and received shorter protection durations when orders were issued. The paradox was statistically significant specifically in cases adjudicated by female judges, with researchers suggesting that 'ideal victim' stereotypes may cause judges to view legally represented applicants as less credible or sympathetic.",
+      "why_it_matters": "These findings reveal how systemic bias in the judicial system can undermine legal protections for domestic violence survivors even when they actively seek professional help.",
+      "caveats": "observational design, China-specific legal context limits direct generalizability to US/Western systems, no sex-disaggregated data on applicants (all were applicants for DV protection orders, presumed largely female but not disaggregated by gender in the abstract)",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Counterintuitive finding on women's safety; China-specific legal system limits US applicability.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Cut",
+          "headline": "Getting a Lawyer to Fight Your Restraining Order Can Actually Work Against You, Study Finds",
+          "hook": "A large analysis of thousands of domestic violence protection order cases found that survivors who hired private attorneys were actually less likely to receive legal protection.",
+          "pitch_angle": "An analysis of over 2,000 Chinese court cases found that hiring a private attorney was associated with lower odds of obtaining a civil protection order \u2014 a paradox researchers say may reflect how 'ideal victim' stereotypes shape judicial decision-making. The findings are specific to China's legal system but raise broader questions about how bias operates in courts handling domestic violence cases."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Womens Health & Reproduction",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43186337",
+      "headline": "People with anxiety don't all fear the same things \u2014 and that changes how they should be treated",
+      "journal": "Journal of Behavior Therapy and Experimental Psychiatry",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1016/j.jbtep.2026.102157",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers analyzed anxiety sensitivity (the fear of one's own anxiety symptoms) in 750 adults seeking treatment at a specialty outpatient anxiety clinic in Ontario, Canada. Using cluster analysis, they identified three distinct subtypes \u2014 Physical, Social, and Multidimensional \u2014 each associated with a different clinical profile. People in the Multidimensional cluster showed significantly higher rates of anxiety disorders, depression, and diagnostic comorbidity, suggesting this subtype may signal broader psychiatric vulnerability.",
+      "why_it_matters": "Understanding which anxiety subtype a woman has could help clinicians anticipate additional mental health diagnoses and tailor the intensity of treatment accordingly.",
+      "caveats": "observational design, single-center, no sex-disaggregated data",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Mental health topic fits general health audience; no female-specific analysis reported.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Health.com",
+          "headline": "Not All Anxiety Is the Same \u2014 Researchers Just Identified 3 Distinct Types",
+          "hook": "A new study found that people with high anxiety sensitivity fall into three distinct clusters \u2014 and which one you belong to may predict how complex your mental health picture really is.",
+          "pitch_angle": "Researchers studying 750 anxiety clinic patients found three subtypes of anxiety sensitivity with very different clinical profiles, with the 'Multidimensional' type linked to far more diagnoses and depression. The finding suggests personalized anxiety care isn't just a wellness buzzword \u2014 it may be a clinical necessity."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Psychiatry",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43186496",
+      "headline": "An immune signaling protein long linked to endometriosis pain may be more complicated \u2014 and less useful as a biomarker \u2014 than researchers hoped",
+      "journal": "Journal of Reproductive Immunology",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1016/j.jri.2026.105176",
+      "groundbreaking": "Overturns prior research / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This comprehensive narrative review synthesizes mechanistic, preclinical, and clinical research on the CCL2/CCR2 immune signaling axis in endometriosis, examining how this inflammatory pathway may contribute to disease progression. Authored by researchers at Guangdong Medical University, the review finds that while CCL2/CCR2 signaling is associated with key endometriosis processes \u2014 including immune cell recruitment, lesion survival, and cell invasion \u2014 the evidence is heterogeneous across tissue types, disease stages, and patient populations. Critically, the authors conclude that current evidence does not support CCL2 as a reliable standalone biomarker for diagnosis, prognosis, pain, or infertility in endometriosis.",
+      "why_it_matters": "For the estimated 190 million women globally living with endometriosis, the lack of a reliable blood or tissue biomarker remains a major barrier to early diagnosis, and this review suggests that a heavily studied candidate may not be the answer.",
+      "caveats": "observational design, review article (not primary data), heterogeneous underlying studies, no direct patient sample",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Endometriosis focus; counterintuitive negative finding on biomarker; review design limits score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention / Health.com",
+          "headline": "Scientists Thought This Immune Protein Could Finally Help Diagnose Endometriosis. A Major Review Says Not So Fast.",
+          "hook": "A protein long studied as a potential endometriosis biomarker turns out to be far too inconsistent to actually diagnose or track the disease.",
+          "pitch_angle": "A new comprehensive review of decades of research finds that CCL2 \u2014 an immune signaling molecule frequently elevated in women with endometriosis \u2014 varies too widely across patients, tissue sites, and disease stages to serve as a useful diagnostic or prognostic marker, pushing back against optimism that had been building around this target and underscoring how much work remains to close endometriosis's notorious diagnostic delay."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Womens Health & Reproduction",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43160567",
+      "headline": "Common suicide risk tools may be falling short in both clinical and public health settings, researchers warn",
+      "journal": "Journal of Affective Disorders",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1016/j.jad.2026.122854",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers at Florida Atlantic University examined the clinical and public health challenges associated with the use of suicide-related measurement tools. The study does not report a specific sample size in the abstract, suggesting this is a commentary, review, or methodological analysis rather than an original empirical study. The authors argue that current suicide-related measures face significant limitations that undermine their usefulness in both clinical care and population-level surveillance.",
+      "why_it_matters": "Women are disproportionately affected by suicidal ideation and non-fatal suicide attempts, so flawed measurement tools may lead to missed diagnoses and inadequate care for women specifically.",
+      "caveats": "no sex-disaggregated data, observational design, small sample (N<100)",
+      "fact_check_note": "Abstract provides no sample size or empirical data, indicating this is likely a commentary or perspective piece rather than an original research study; summary reflects this uncertainty.",
+      "relevance_score": 5,
+      "relevance_score_reason": "Women's mental health relevance but commentary design, no female-specific data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention / Health.com",
+          "headline": "The Tools Doctors Use to Assess Suicide Risk May Not Be Working\u2014Here's What Experts Say",
+          "hook": "The screening tools used to flag suicide risk in clinics and public health programs may have critical blind spots, according to new research.",
+          "pitch_angle": "Researchers are raising alarms about the reliability of widely used suicide risk measures, an issue with outsized stakes for women, who experience suicidal ideation and non-fatal attempts at higher rates than men. This piece could explore what better screening might look like and how women can advocate for thorough mental health evaluations."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Psychiatry",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43172007",
+      "headline": "Two proteins in your blood may signal suicide risk \u2014 and one could become a testable biomarker",
+      "journal": "Psychiatry Research",
+      "pubdate": "2026 Dec 9",
+      "doi": "10.1016/j.psychres.2026.117693",
+      "groundbreaking": "First-in-class human study / Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Using Mendelian randomization with data from nearly 2,000 plasma proteins and a large GWAS dataset, researchers identified two proteins \u2014 ApoE and MANF \u2014 as genetically associated with reduced risk of suicide or intentional self-harm. In a separate clinical sample of drug-naive first-episode depression patients in China, ApoE levels were significantly lower in those with suicidal ideation compared to both healthy controls and depression patients without suicidal ideation. The findings suggest ApoE in particular may be a candidate peripheral biomarker for suicidal ideation that could be measured via a blood test.",
+      "why_it_matters": "Because women are disproportionately diagnosed with depression, a blood-based biomarker for suicidal ideation could eventually help clinicians identify women at highest risk before a crisis occurs.",
+      "caveats": "observational design, single-center, small clinical validation sample, no sex-disaggregated data, study population based in China",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Counterintuitive biomarker finding in depression; no female-specific analysis limits score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com / Prevention",
+          "headline": "A Simple Blood Protein May One Day Help Doctors Spot Suicide Risk in People With Depression",
+          "hook": "Researchers found that people with depression and suicidal thoughts had significantly lower blood levels of a protein called ApoE \u2014 raising the possibility of a future blood test for suicide risk.",
+          "pitch_angle": "A multi-stage genetic and clinical study found that two blood proteins, ApoE and MANF, were associated with lower risk of suicide and self-harm, with ApoE levels measurably reduced in depression patients who had suicidal ideation. Because depression affects women at roughly twice the rate of men, early-stage research into biological markers like this could have outsized implications for women's mental health care."
+        },
+        {
+          "publication_type": "The Cut (health section)",
+          "headline": "Could a Blood Test Ever Predict Suicide Risk? New Research Says Maybe",
+          "hook": "Scientists have identified a protein that's significantly lower in people with depression who are thinking about suicide \u2014 and it's already detectable in a standard blood draw.",
+          "pitch_angle": "Using a combination of genetic analysis and clinical data, researchers found that the protein ApoE was consistently lower in depression patients with suicidal ideation, pointing toward a potential biomarker that doctors could one day screen for. The research is early and hasn't been validated in large diverse samples yet, but the concept of an objective biological signal for suicide risk marks a meaningful shift in how mental health crises might eventually be identified."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Psychiatry",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43173390",
+      "headline": "Women with anxiety and depression before IVF show lower ovarian reserve markers \u2014 even after accounting for age",
+      "journal": "Gynecological Endocrinology",
+      "pubdate": "2026 Dec 31",
+      "doi": "10.1080/09513590.2026.2773278",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a single-center cross-sectional study of 152 women undergoing their first IVF or ICSI cycle in China, researchers measured pretreatment anxiety and depression using the Hospital Anxiety and Depression Scale and assessed ovarian reserve via AMH, basal FSH, basal estradiol, and antral follicle count. After adjusting for age and exercise frequency, both anxiety and depression scores were independently and negatively associated with log-transformed AMH levels. Notably, 41.4% of participants had clinically significant anxiety symptoms before treatment began, and regular exercise was positively associated with AMH.",
+      "why_it_matters": "These findings suggest that psychological wellbeing before fertility treatment may be associated with ovarian reserve, adding to the conversation about mental health screening and support as part of IVF care.",
+      "caveats": "small sample (N=152), observational design, single-center, cross-sectional design precludes causal inference, China-based sample, small exercise subgroup limits interpretation",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Strong fertility/reproductive health fit; cross-sectional design and small N limit strength.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com",
+          "headline": "Women With Anxiety Before IVF Had Lower Fertility Markers in a New Study \u2014 Here's What That Means",
+          "hook": "Early evidence suggests that anxiety and depression before IVF treatment may be associated with lower ovarian reserve \u2014 independent of a woman's age.",
+          "pitch_angle": "A new study found that women starting IVF with higher anxiety and depression scores had lower AMH levels, a key marker of egg supply, even after accounting for age \u2014 and more than four in ten women in the study had significant anxiety before treatment began. Researchers say this supports paying closer attention to mental health as part of fertility care, though the study cannot prove depression or anxiety directly reduces ovarian reserve."
+        },
+        {
+          "publication_type": "Well+Good",
+          "headline": "Could Your Mental Health Affect Your Fertility? New IVF Research Raises the Question",
+          "hook": "A new study found that women with higher anxiety and depression scores before starting IVF had lower levels of a hormone that reflects egg supply.",
+          "pitch_angle": "Research on 152 women undergoing their first IVF cycle found that stress markers were linked to lower AMH \u2014 and that regular exercise was positively associated with the same fertility marker, raising questions about the mind-body connection in reproductive health. Experts caution the findings are preliminary and can't establish cause and effect."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Womens Health & Reproduction",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "42670714",
+      "headline": "Epigenetic Changes \u2014 Not Just Genetics \u2014 May Drive Differences in Sex Development in Children",
+      "journal": "Journal of Pediatric Endocrinology & Metabolism",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1515/jpem-2026-0010",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This systematic review examines the role of epigenetic mechanisms \u2014 including DNA methylation, histone modifications, non-coding RNAs, and chromatin remodeling \u2014 in differences in sex development (DSD), a group of conditions affecting gonadal and reproductive development. Unlike prior reviews, the authors integrate available evidence specifically from human DSD patients rather than relying primarily on animal models. They also note that endocrine-disrupting chemicals (EDCs) have been shown to affect reproductive function through epigenetic pathways in animals, but human evidence remains limited.",
+      "why_it_matters": "Understanding epigenetic contributors to DSD could eventually open new diagnostic pathways for families navigating these conditions in children, moving beyond genetics alone.",
+      "caveats": "review article not primary study, animal model evidence predominates for EDC findings, human evidence described as limited, no primary sample size",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Reproductive/sex development relevance, but review article with limited human primary data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good",
+          "headline": "Chemical Exposures May Affect How Sex Development Unfolds \u2014 New Research Points to Epigenetics",
+          "hook": "A new review suggests that how our genes are expressed \u2014 not just the genes themselves \u2014 may shape differences in sex development, with endocrine-disrupting chemicals potentially playing a role.",
+          "pitch_angle": "Researchers reviewed human and animal evidence showing that epigenetic changes can disrupt the precise biological choreography of sex development; while human data on chemical exposures are still limited, the findings add to growing concern about EDCs and reproductive health."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "42749162",
+      "headline": "Resilience protects teens from developing anxiety and gut problems \u2014 but can't reverse them once they set in",
+      "journal": "Journal of Affective Disorders",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1016/j.jad.2026.122517",
+      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers tracked 9,035 Chinese children and adolescents aged 10\u201317 over 12 months, measuring anxiety, depression, suicidality, functional gastrointestinal disorders, and resilience. Using latent transition analysis, they identified four distinct symptom profiles ranging from healthy to severe somatic-emotional distress. Higher baseline resilience significantly reduced the odds of transitioning into worse symptom profiles, but did not predict recovery in those already experiencing mild or severe distress.",
+      "why_it_matters": "For girls and adolescent women, this suggests that building resilience skills early may help prevent the onset of co-occurring anxiety, depression, and gut symptoms \u2014 but may not be enough to reverse them once established.",
+      "caveats": "observational design, self-reported outcomes, single-region (China), no sex-disaggregated data",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Adolescent mental health finding; no sex-disaggregated data limits women's health relevance.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention",
+          "headline": "Teaching Teens Resilience May Prevent Anxiety and Gut Problems \u2014 But Only If You Start Early",
+          "hook": "A new study found that resilience skills protect against developing anxiety, depression, and gut disorders in teens \u2014 but can't undo symptoms that are already entrenched.",
+          "pitch_angle": "Research tracking over 9,000 adolescents found that higher resilience predicted a lower chance of worsening mental and physical symptoms, but offered little benefit for recovery once distress was established. The finding reframes resilience-building as a preventive tool \u2014 not a treatment \u2014 with real implications for how parents and schools support girls."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Psychiatry",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43192549",
+      "headline": "Fatty Liver Disease Is Set to Affect More Than Half of Adults by 2040 \u2014 and New Drugs Still Haven't Proven They Prevent the Worst Outcomes",
+      "journal": "Cell Metabolism",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1016/j.cmet.2026.11.016",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This review article in Cell Metabolism examines the epidemiology, noninvasive assessment, and pharmacotherapy landscape of metabolic dysfunction-associated steatotic liver disease (MASLD), which currently affects approximately 38% of adults worldwide and is projected to exceed 55% by 2040. The authors note that two recently approved therapies \u2014 resmetirom and semaglutide \u2014 target fibrosis in non-cirrhotic MASLD, but were approved based on histologic surrogates rather than demonstrated clinical outcomes like prevention of liver decompensation or death. They argue the field's next decade must focus on matching treatments to patients and replacing surrogate endpoints with proven clinical benefit.",
+      "why_it_matters": "Women are disproportionately affected by MASLD in the postmenopausal period, and understanding the gap between drug approval surrogates and actual clinical outcomes matters for women weighing emerging treatment options.",
+      "caveats": "review article not primary study, no primary sample size, industry funding (consultant/research funding to senior author from multiple pharma companies), no sex-disaggregated data",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "High-impact journal, counterintuitive drug approval critique, but review with industry ties and no sex-disaggregated data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com",
+          "headline": "Two New Liver Disease Drugs Were Just Approved \u2014 But Experts Say We Still Don't Know If They Actually Save Lives",
+          "hook": "Fatty liver disease is on track to affect more than half of all adults by 2040, and while two new drugs have been approved to treat it, researchers are sounding the alarm that neither has proven it prevents the most serious outcomes.",
+          "pitch_angle": "A review in Cell Metabolism reveals that resmetirom and semaglutide were greenlit for a severe form of fatty liver disease based on tissue-level changes rather than hard outcomes like survival \u2014 a critical distinction for the growing number of postmenopausal women being diagnosed with the condition."
+        },
+        {
+          "publication_type": "The Cut",
+          "headline": "A Liver Disease Affecting Billions Is Getting New Drugs \u2014 So Why Are Scientists Still Worried?",
+          "hook": "The FDA approved two drugs for fatty liver disease based on what livers look like under a microscope \u2014 not on whether patients actually live longer.",
+          "pitch_angle": "Experts warn that the drug approval process for MASLD relied on surrogate markers rather than proof of clinical benefit, raising questions about what 'approved' really means for patients \u2014 and for the postmenopausal women increasingly at risk."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43192769",
+      "headline": "A prenatal nutrition supplement helps pregnant women in rural Nepal gain the right amount of weight \u2014 not too little, not too much",
+      "journal": "The Journal of Nutrition",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1016/j.tjnut.2026.101981",
+      "groundbreaking": "Relevant women's health finding / First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a community-based RCT in rural Sarlahi, Nepal, enrolling 1,550 pregnant women to test whether a daily fortified balanced energy-protein (BEP) supplement started at 14 weeks gestation improved gestational weight gain (GWG). Women in the BEP group showed 4.22% higher GWG adequacy compared to controls, with meaningful reductions in severely inadequate and inadequate weight gain. Total observed weight gain did not differ significantly between groups, but the supplement improved the proportion of women meeting recommended gestational weight gain targets.",
+      "why_it_matters": "Adequate gestational weight gain is linked to healthier birth outcomes, and this trial suggests targeted nutritional supplementation during pregnancy may help address a common gap in low-resource settings.",
+      "caveats": "single-center, secondary analysis, findings specific to low-resource South Asian context (may not generalize to US/Western populations), modest effect size",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Reproductive health RCT, solid design, but regional context limits US pitch generalizability.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention / General health",
+          "headline": "Prenatal Protein Supplements Help Pregnant Women Gain the Right Amount of Weight, Study Finds",
+          "hook": "A large randomized trial found that a fortified protein supplement during pregnancy helped women avoid gaining too little weight \u2014 a risk factor for poor birth outcomes.",
+          "pitch_angle": "Inadequate weight gain during pregnancy raises the risk of complications, yet many women \u2014 especially in lower-resource settings \u2014 don't gain enough. This trial of 1,550 pregnant women suggests targeted nutritional supplements could meaningfully shift the balance, with potential implications for prenatal nutrition guidance globally."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43187795",
+      "headline": "Brain scans may one day tell apart two hard-to-distinguish types of depression before any medication is tried",
+      "journal": "European Archives of Psychiatry and Clinical Neuroscience",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1007/s00406-026-02457-x",
+      "groundbreaking": "First-in-class human study / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers used resting-state fMRI to compare reward-network brain connectivity in 31 patients with melancholic major depressive disorder (MDD), 28 with non-melancholic MDD, and 32 healthy controls \u2014 all first-episode, drug-na\u00efve. Melancholic MDD patients showed reduced connectivity between the left prefrontal cortex and reward-related brain regions compared to non-melancholic patients. Two connectivity markers distinguished the groups with roughly 74\u201378% accuracy.",
+      "why_it_matters": "Because women are diagnosed with depression at nearly twice the rate of men, tools that could distinguish depression subtypes before treatment begins may eventually help women receive more targeted care sooner.",
+      "caveats": "small sample (N<100), single-center, no sex-disaggregated data, correlations with symptoms did not survive multiple-comparisons correction",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Clinically relevant depression subtyping; small sample and no female-specific analysis limit score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com",
+          "headline": "Could a Brain Scan Help Doctors Pick the Right Depression Treatment From Day One?",
+          "hook": "Early evidence suggests brain connectivity patterns may distinguish two types of depression even before a patient takes a single medication.",
+          "pitch_angle": "A small study found that people with melancholic depression \u2014 marked by profound loss of pleasure \u2014 show distinct brain-wiring differences in reward circuits compared to those with non-melancholic depression. Because depression is far more common in women, the eventual ability to identify subtypes via imaging could mean fewer rounds of trial-and-error treatment."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Psychiatry",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43189223",
+      "headline": "Adults with intellectual disabilities say cancer care leaves them confused, excluded, and emotionally unsupported",
+      "journal": "Journal of Intellectual & Developmental Disability",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.3109/13668250.2026.2762416",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This scoping review synthesized published first-person accounts of cancer survivorship from adults with intellectual disabilities, drawing on 12 studies reporting experiences of 24 individuals. Three core themes emerged: wanting meaningful inclusion in care decisions, being supported to express authentic feelings, and receiving tailored medical and social help. The review found that existing literature is extremely sparse, with only 24 first-person accounts identified globally.",
+      "why_it_matters": "Women with intellectual disabilities face compounded barriers in cancer screening and care, and this review surfaces their own voices \u2014 often absent from clinical and policy conversations \u2014 as a starting point for more equitable cancer survivorship frameworks.",
+      "caveats": "small sample (N<100), observational design, self-reported outcomes, secondary analysis",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Important equity finding; very small evidence base limits clinical translation.",
+      "pitch_angles": [
+        {
+          "publication_type": "Good Housekeeping",
+          "headline": "'I Didn't Understand What the Doctors Meant': Cancer Survivors With Intellectual Disabilities Are Being Left Behind",
+          "hook": "A new review found that people with intellectual disabilities who survive cancer say they were routinely confused, excluded from decisions about their own care, and left without emotional support.",
+          "pitch_angle": "Synthesizing the rare first-person accounts that exist, researchers found that adults with intellectual disabilities want to be included, heard, and given care that actually fits their needs \u2014 yet the medical system consistently fails them. For women with intellectual disabilities, who already face higher barriers to cancer screening, the finding underscores how much the healthcare system still has to do."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Psychiatry",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43191352",
+      "headline": "Skipping the ultrasound before a first-trimester abortion may be just as safe as the standard approach",
+      "journal": "Acta Obstetricia et Gynecologica Scandinavica",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1111/aogs.70402",
+      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers retrospectively compared outcomes for 1,439 women seeking first-trimester medical abortion at Helsinki University Central Hospital \u2014 699 who received routine pre-abortion ultrasonography in 2024 and 740 who qualified for interview-only assessment (using the RCOG decision aid) in 2025. Women in the interview-only group had higher complete abortion rates (95.0% vs. 88.8%) and fewer overall complications (5.0% vs. 11.2%), largely because they received care earlier in pregnancy (mean 44 days vs. 53 days gestation). Rates of serious adverse events including ectopic pregnancy and emergency surgery did not differ significantly, though ongoing pregnancies were slightly more common in the interview-only group (1.4% vs. 0.3%).",
+      "why_it_matters": "This suggests that for carefully screened women, an interview-based protocol could allow earlier, simpler access to first-trimester abortion without increasing serious safety risks.",
+      "caveats": "observational design, single-center, retrospective, short follow-up, cohorts from different years (potential for secular trend confounding)",
+      "fact_check_note": "",
+      "relevance_score": 8,
+      "relevance_score_reason": "Directly relevant reproductive health finding; large female-only sample; counterintuitive; single-center observational limits score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Health.com",
+          "headline": "Skipping the Pre-Abortion Ultrasound Could Actually Lead to Better Outcomes, New Research Suggests",
+          "hook": "A major hospital found that women who bypassed routine ultrasound before a medication abortion had fewer complications \u2014 not more.",
+          "pitch_angle": "A Finnish study of nearly 1,500 women found that those assessed by interview alone (without ultrasound) had higher complete abortion rates and fewer complications than those who received standard ultrasound care, largely because they were treated earlier in pregnancy. The finding challenges longstanding assumptions about what's required for safe first-trimester abortion care."
+        },
+        {
+          "publication_type": "The Cut",
+          "headline": "New Research Questions Whether Routine Ultrasounds Before Abortion Are Actually Necessary",
+          "hook": "A Nordic study suggests the standard pre-abortion ultrasound may not be what makes the procedure safe \u2014 timing might matter more.",
+          "pitch_angle": "In a country where abortion is widely accessible and publicly funded, Finnish researchers found that an interview-based screening model produced comparable or better safety outcomes than mandatory ultrasound, raising questions about whether ultrasound requirements serve medical or political purposes."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Womens Health & Reproduction",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43189087",
+      "headline": "A rare ovarian cancer that mimics other conditions is being diagnosed later than it should be, small case series finds",
+      "journal": "International Journal of Gynaecology and Obstetrics",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1002/ijgo.71539",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers at a tertiary care hospital in central India conducted a retrospective review of eight cases of ovarian granulosa cell tumor (GCT) treated between 2021 and 2023, spanning postmenopausal, perimenopausal, and younger women. The most common presenting symptoms were postmenopausal bleeding and heavy menstrual bleeding, often accompanied by abdominal lump or pain, and all four postmenopausal cases showed concurrent simple endometrial hyperplasia. The case series highlights that tumor stage is the key prognostic factor and that endometrial biopsy is essential to rule out concurrent endometrial cancer.",
+      "why_it_matters": "This case series underscores that postmenopausal bleeding should trigger evaluation not only for endometrial cancer but also for rare hormone-secreting ovarian tumors like GCT, which can be missed without thorough workup.",
+      "caveats": "small sample (N<100), single-center, retrospective, observational design, single-region (India)",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Women-specific cancer; tiny sample severely limits generalizability; descriptive only.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention / Good Housekeeping",
+          "headline": "This Rare Ovarian Tumor Is Often Mistaken for Menopause Symptoms \u2014 Here's What Doctors Say to Watch For",
+          "hook": "A small but telling case series found that postmenopausal bleeding \u2014 often dismissed \u2014 can be a sign of a rare, hormone-producing ovarian tumor.",
+          "pitch_angle": "Ovarian granulosa cell tumors produce estrogen and can cause postmenopausal bleeding that mimics more common conditions, leading to delayed diagnosis; this Indian case series reinforces that abnormal bleeding after menopause always warrants a full gynecologic workup, not just an endometrial biopsy."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Womens Health & Reproduction",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43186184",
+      "headline": "Breastfeeding may help mothers with opioid use disorder stay on track \u2014 and give their babies a cognitive boost",
+      "journal": "Breastfeeding Medicine",
+      "pubdate": "2026 Dec 14",
+      "doi": "10.1177/15568253261515934",
+      "groundbreaking": "Relevant women's health finding / Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This secondary analysis of the MOMS clinical trial followed 135 pregnant people on buprenorphine treatment for opioid use disorder (OUD) and their infants for up to 24 months postpartum. Researchers compared maternal OUD treatment outcomes and infant neurodevelopment between those who initiated breastfeeding (N=110) and those who did not (N=25). Breastfeeding initiation was associated with significantly more negative urine drug screens for nonprescribed substances over 12 months and higher infant cognitive scores on the Bayley-4 at 12 months.",
+      "why_it_matters": "For postpartum women managing opioid use disorder, breastfeeding may support both their own recovery and their infant's early cognitive development \u2014 findings that could inform how clinicians counsel this often-overlooked population.",
+      "caveats": "small sample (N<100 in non-breastfeeding group), secondary analysis, observational design within RCT, self-selected breastfeeding groups (not randomized to breastfeeding), short follow-up for infant outcomes",
+      "fact_check_note": "",
+      "relevance_score": 8,
+      "relevance_score_reason": "Postpartum women's health, counterintuitive OUD + breastfeeding recovery link, clear wellness hook.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com / General health",
+          "headline": "Breastfeeding May Help Moms With Opioid Use Disorder Stay Sober \u2014 and Benefit Their Babies' Brains",
+          "hook": "New research suggests that mothers in OUD treatment who breastfeed are more likely to avoid nonprescribed drugs in the first year postpartum \u2014 and their infants score higher on cognitive tests.",
+          "pitch_angle": "A study of buprenorphine-treated mothers found that those who initiated breastfeeding had significantly better drug-screen outcomes over 12 months and infants with higher cognitive scores at one year, raising new questions about the underappreciated role of breastfeeding in maternal recovery support."
+        },
+        {
+          "publication_type": "Well+Good / The Cut",
+          "headline": "The Case for Supporting Breastfeeding in Moms With Opioid Use Disorder Is Getting Stronger",
+          "hook": "Research has long discouraged or sidelined breastfeeding for mothers in OUD treatment \u2014 but a new study suggests it may actually support recovery and infant brain development.",
+          "pitch_angle": "Despite historical stigma and clinical hesitancy, this study found that postpartum women on buprenorphine who breastfed used fewer nonprescribed drugs and had infants with stronger cognitive scores, suggesting the medical conversation around OUD and breastfeeding may need to change."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43186924",
+      "headline": "Women in Mediterranean Countries Eat More Total Carbs But Choose Lower-Glycemic Foods Than Men",
+      "journal": "The American Journal of Clinical Nutrition",
+      "pubdate": "2026 Dec 14",
+      "doi": "10.1016/j.ajcnut.2026.101670",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers developed a harmonized glycemic index (GI) and glycemic load (GL) database using nationally representative dietary surveys from six Mediterranean countries (Croatia, France, Italy, Montenegro, Portugal, and Spain), analyzing dietary data from 14,020 adults aged 43\u201358 years. Three GI-assignment methods were compared, including manual nutritionist review, AI-only, and AI-assisted expert curation. A notable sex difference emerged: men had a higher mean dietary GI than women (57.5 vs. 55.5), suggesting men's carb choices spike blood sugar more, while women consumed a higher total energy-adjusted dietary GL, meaning women ate more carbohydrates overall.",
+      "why_it_matters": "Understanding how women's carbohydrate quality and quantity differ from men's could help tailor dietary guidance for managing blood sugar, weight, and cardiometabolic risk across the lifespan.",
+      "caveats": "observational design, Mediterranean region population (may not generalize to US/global diets), no reproductive status or menopausal status reported, cross-sectional dietary survey data",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Sex-disaggregated nutrition finding; observational design, Mediterranean-specific diet context.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention / Health.com",
+          "headline": "Men and Women Eat Carbs Very Differently \u2014 Here's What That Means for Your Blood Sugar",
+          "hook": "A large study of 14,000 Mediterranean adults found that men's carb choices raise blood sugar faster, while women eat more total carbs \u2014 and both patterns carry real health implications.",
+          "pitch_angle": "Researchers found a consistent sex difference in carbohydrate quality vs. quantity across six countries, suggesting that blood sugar management strategies may need to be tailored differently for women than men. The finding adds nuance to blanket low-GI dietary advice and raises questions about whether women's higher total carb load increases metabolic risk."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43186113",
+      "headline": "During COVID-19 lockdowns, shorter marriages and strained relationships \u2014 not poverty alone \u2014 most strongly predicted intimate partner violence risk for Turkish women",
+      "journal": "Health Care for Women International",
+      "pubdate": "2026 Dec 14",
+      "doi": "10.1080/07399332.2026.2754747",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a cross-sectional online survey conducted in Turkey between November and December 2020, researchers surveyed 256 married women aged 18 and older about intimate partner violence during COVID-19 lockdowns using the Severity of Violence Against Women Scale. Women with lower education, more than two children, income below expenses, and husbands with lower education reported higher violence scores, as did women without health insurance. In multivariable analysis, shorter marriage duration and a more negative perceived relationship quality during lockdown were the strongest independent predictors of higher violence scores.",
+      "why_it_matters": "These findings highlight that relationship quality and marital instability during crisis periods may be key early warning signs for intimate partner violence risk, alongside structural factors like income and education.",
+      "caveats": "small sample (N=256), observational design, single-country (Turkey), self-reported outcomes, online convenience sample via social media, cross-sectional design precludes causal inference, short follow-up, recall bias possible",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Relevant women's safety topic; small convenience sample and single-country context limit strength.",
+      "pitch_angles": [
+        {
+          "publication_type": "General health",
+          "headline": "It Wasn't Just Financial Stress That Predicted Domestic Violence During COVID Lockdowns \u2014 Relationship Strain Was the Biggest Factor",
+          "hook": "A new study finds that how women felt about their relationship during lockdown was a stronger predictor of intimate partner violence than income or education level.",
+          "pitch_angle": "Research on married women during Turkey's COVID-19 lockdowns found that perceived relationship quality and shorter marriage duration were the most significant independent predictors of violence \u2014 suggesting that crisis-period relationship strain may be an early signal worth targeting in prevention efforts. The findings are specific to Turkey and based on a small online sample, but add to a growing picture of how social crises amplify domestic violence risk."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Womens Health & Reproduction",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43180943",
+      "headline": "Knowing the facts about breastfeeding isn't enough \u2014 a mother's confidence in herself is what actually predicts success",
+      "journal": "Journal of Human Lactation",
+      "pubdate": "2026 Dec 13",
+      "doi": "10.1177/08903344261505166",
+      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a descriptive cross-sectional study of 211 primiparous women in a rural area of T\u00fcrkiye who had infants aged 6\u201324 months, researchers used validated scales to measure health literacy and breastfeeding self-efficacy and tracked whether mothers exclusively breastfed for the first 6 months. Health literacy on its own was not directly associated with exclusive breastfeeding after accounting for self-efficacy, but it did influence breastfeeding behavior indirectly \u2014 only when it translated into maternal confidence. Breastfeeding self-efficacy was the strongest direct predictor of exclusive breastfeeding, with each one-unit increase in self-efficacy score associated with a 4.6% increase in the odds of exclusive breastfeeding.",
+      "why_it_matters": "These findings suggest that breastfeeding support programs for new mothers may be more effective when they build confidence and practical skills rather than simply providing information.",
+      "caveats": "observational design, single-center, self-reported outcomes, small sample (N=211), rural T\u00fcrkiye population may limit generalizability, cross-sectional design precludes causal inference",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Clear postpartum/breastfeeding hook; rural Turkey sample limits US generalizability.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good",
+          "headline": "New Research Says Teaching Moms Breastfeeding Facts Isn't Enough \u2014 Here's What Actually Works",
+          "hook": "A new study finds that a first-time mother's belief in her own ability to breastfeed is a stronger predictor of success than how much she knows about breastfeeding.",
+          "pitch_angle": "Research on first-time mothers suggests that health knowledge alone doesn't drive exclusive breastfeeding \u2014 maternal self-confidence does, and programs that focus on knowledge transfer without building that confidence may be falling short. Experts say this points to a gap in how postpartum support is typically delivered."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Womens Health & Reproduction",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43180111",
+      "headline": "One Inflammation-Linked Metabolic Score Outperforms Eleven Others at Predicting Death Risk in People With High Blood Pressure",
+      "journal": "Diabetes Research and Clinical Practice",
+      "pubdate": "2026 Dec 12",
+      "doi": "10.1016/j.diabres.2026.113729",
+      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers compared twelve metabolic indices for predicting all-cause mortality in adults aged 45 and older with hypertension, using a Chinese discovery cohort (CHARLS; N=3,141) and a US validation cohort (NHANES 1999\u20132018; N=6,756). The inflammation-composite index CTI was the only index consistently associated with higher mortality risk across all models in both cohorts, while TyG-WHtR (a measure combining triglycerides, glucose, and waist-to-height ratio) showed the strongest single association. Notably, TyG-BMI showed a paradoxically protective association in the US cohort, suggesting that not all metabolic indices perform equally \u2014 or even in the same direction \u2014 across populations.",
+      "why_it_matters": "Because hypertension disproportionately affects postmenopausal women and metabolic risk profiling is increasingly used in preventive care, knowing which indices actually predict mortality could inform more precise risk conversations between women and their doctors.",
+      "caveats": "observational design, no sex-disaggregated data, self-reported hypertension diagnosis in discovery cohort, cross-cultural generalizability uncertain",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Large cohorts, validated design, but no sex-disaggregated data reported.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention",
+          "headline": "Your Doctor Might Be Using the Wrong Metabolic Score to Assess Your Heart Risk",
+          "hook": "Out of twelve popular metabolic measures, only one consistently predicted death risk in people with high blood pressure \u2014 and it's not the one most commonly used.",
+          "pitch_angle": "A large study across Chinese and US adults found that an inflammation-based composite score called CTI outperformed eleven other metabolic indices at predicting mortality in hypertensive adults; for women managing blood pressure after menopause, this research suggests the conversation about risk metrics may need updating."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43172398",
+      "headline": "Autistic teens diagnosed late face nearly 10 times the psychiatric risk of their non-autistic peers \u2014 and girls may be hit hardest",
+      "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
+      "pubdate": "2026 Dec 11",
+      "doi": "10.1016/j.jaac.2026.12.004",
+      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Using territory-wide electronic health records from Hong Kong, researchers followed 6,212 autistic individuals and 62,120 matched non-autistic controls from birth to age 20. Autistic individuals diagnosed during adolescence (ages 11\u201320) showed dramatically elevated psychiatric risk compared to peers, with those diagnosed at 16\u201320 facing adjusted hazard ratios of up to 9.85 for any psychiatric comorbidity in mid-adolescence. Female autistic individuals generally showed higher risk magnitudes than males, though developmental patterns were broadly similar across sexes.",
+      "why_it_matters": "Girls with autism are frequently diagnosed later than boys, and this study suggests delayed diagnosis is specifically associated with the steepest psychiatric risk trajectories \u2014 highlighting an urgent equity gap in timely autism identification for girls.",
+      "caveats": "single-center, single-region (Hong Kong), observational design",
+      "fact_check_note": "",
+      "relevance_score": 8,
+      "relevance_score_reason": "Large population cohort; female-specific finding; counterintuitive late-diagnosis risk magnitude.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good",
+          "headline": "Girls With Autism Are Diagnosed Later \u2014 And a Massive New Study Shows That Delay Has Real Mental Health Consequences",
+          "hook": "Autistic individuals diagnosed in their late teens faced nearly 10 times the psychiatric risk of their non-autistic peers \u2014 and girls tended to show even higher risk than boys.",
+          "pitch_angle": "A population study of over 68,000 people found that the later autism is diagnosed, the steeper the climb in anxiety, depression, and psychiatric comorbidities \u2014 with adolescent girls appearing particularly vulnerable. The finding adds scientific weight to growing advocacy around the 'female autism phenotype' and the life-altering cost of going unrecognized."
+        },
+        {
+          "publication_type": "The Cut",
+          "headline": "Late Autism Diagnosis Is a Mental Health Crisis Hiding in Plain Sight \u2014 Especially for Girls",
+          "hook": "New data show autistic teens diagnosed at 16 or older face up to 10 times the psychiatric risk of non-autistic peers, with girls hit hardest.",
+          "pitch_angle": "A large cohort study tracking young people to age 20 found that early diagnosis was protective, while late diagnosis \u2014 far more common for girls, who are often missed or misdiagnosed \u2014 was associated with skyrocketing rates of psychiatric conditions. It reframes the late-diagnosis trend not as a quirk of awareness, but as a measurable public health failure for young women."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Psychiatry",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43168370",
+      "headline": "A Rare Gene Variant Caused Diabetes, Delayed Puberty, and Neurological Problems in a Teenage Girl \u2014 All From One Mutation",
+      "journal": "Journal of Clinical Research in Pediatric Endocrinology",
+      "pubdate": "2026 Dec 11",
+      "doi": "10.4274/jcrpe.galenos.2026.2026-7-23",
+      "groundbreaking": "Relevant women's health finding / First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Turkish clinicians report a case of a 16-year-old girl with a novel homozygous deletion variant in the TRMT10A gene, a rare cause of a syndrome combining microcephaly, epilepsy, intellectual disability, short stature, and abnormal glucose metabolism. She developed diabetes at age 16 without autoantibodies or ketosis, was initially treated with insulin but achieved good glycemic control on diet alone within three months, and also experienced delayed menarche and subsequent secondary amenorrhea \u2014 reproductive features not previously emphasized in TRMT10A case reports.",
+      "why_it_matters": "This case highlights that in girls with unexplained combinations of neurological symptoms and diabetes, genetic testing may uncover rare syndromes that also affect reproductive development \u2014 underscoring the value of multidisciplinary care.",
+      "caveats": "small sample (N<100 \u2014 single case report), single-center, single patient, T\u00fcrkiye",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Female patient, rare reproductive + metabolic finding, but single case report severely limits generalizability.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com",
+          "headline": "One Rare Gene Mutation Caused Diabetes, Delayed Periods, and Epilepsy in a Teen \u2014 Her Case Is a Reminder to Think Bigger",
+          "hook": "A single inherited genetic variant triggered a cascade of conditions in a teenage girl \u2014 from epilepsy and intellectual disability to diabetes and delayed puberty \u2014 pointing to how often rare syndromes go unrecognized.",
+          "pitch_angle": "A new case report describes a 16-year-old with a novel TRMT10A gene variant whose diabetes, delayed menarche, and secondary amenorrhea were all connected to one underlying genetic cause. The case illustrates why girls presenting with unusual combinations of neurological and metabolic symptoms may benefit from genetic evaluation alongside standard endocrine workup."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43171010",
+      "headline": "The MIND diet plus a sesame supplement didn't change key inflammatory genes in rheumatoid arthritis patients \u2014 a null result worth knowing",
+      "journal": "European Journal of Nutrition",
+      "pubdate": "2026 Dec 11",
+      "doi": "10.1007/s00394-026-04164-8",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This 12-week double-blind, placebo-controlled 2\u00d72 factorial RCT enrolled 80 patients with rheumatoid arthritis (RA) in Iran to test whether the MIND diet, sesame cake supplementation, or their combination altered expression of inflammatory genes CD40 and STAT4. Seventy-two participants completed the trial; baseline disease activity was relatively low (median DAS28-CRP: 2.1). Neither the MIND diet nor sesame cake, alone or combined, significantly changed CD40 or STAT4 gene expression over 12 weeks, though both interventions were well tolerated.",
+      "why_it_matters": "Since RA disproportionately affects women, this null finding from a rigorous RCT suggests that two popular anti-inflammatory dietary strategies may not alter underlying immune gene activity in RA patients already on medication \u2014 tempering enthusiasm for diet as a gene-level treatment.",
+      "caveats": "small sample (N<100 completers), single-center, single-country (Iran), low baseline disease activity may have limited ability to detect change, short follow-up, no sex-disaggregated data reported",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "RA is women-predominant; RCT design; null finding is newsworthy but regional and small sample.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention / Well+Good",
+          "headline": "Sorry, the MIND Diet Didn't Move the Needle on Rheumatoid Arthritis Inflammation Genes",
+          "hook": "A rigorous 12-week clinical trial found that following the brain-healthy MIND diet \u2014 with or without a sesame supplement \u2014 did not reduce key inflammatory gene activity in rheumatoid arthritis patients.",
+          "pitch_angle": "With RA affecting far more women than men, many patients look to dietary changes for relief, but this RCT suggests the MIND diet may not reach deep enough to alter the immune signaling genes driving the disease \u2014 an important reality check for the growing 'food as medicine' movement."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43172514",
+      "headline": "Time-Restricted Eating Trims Belly Fat \u2014 But Only Beats Doing Nothing, Not Calorie Counting",
+      "journal": "Clinical Nutrition ESPEN",
+      "pubdate": "2026 Dec 11",
+      "doi": "10.1016/j.clnesp.2026.105290",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This systematic review and meta-analysis pooled data from 8 RCTs involving 731 adults with overweight or obesity to assess whether time-restricted eating (TRE) reduces imaging-confirmed visceral adipose tissue (VAT) \u2014 the deep belly fat most linked to cardiometabolic risk. TRE was associated with a small but statistically significant reduction in VAT compared with no dietary intervention (SMD -0.23), and reduced body weight and fat mass versus no-intervention controls. However, TRE showed no significant advantage over continuous calorie restriction for reducing VAT, body weight, or fat mass.",
+      "why_it_matters": "For women drawn to intermittent fasting as a simpler alternative to calorie counting, this finding suggests TRE may not offer extra belly-fat benefits beyond what standard calorie restriction already achieves.",
+      "caveats": "small number of trials (8 RCTs), moderate-certainty evidence for primary outcome, low-certainty evidence for BMI, no sex-disaggregated data reported, short follow-up in some trials, heterogeneity in TRE protocols across studies",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Counterintuitive finding; RCT meta-analysis; clear lifestyle hook; no female-specific data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Women's Health Magazine / Shape",
+          "headline": "Intermittent Fasting Won't Shrink Your Belly Fat Any Better Than Plain Old Calorie Cutting, Study Finds",
+          "hook": "Despite the hype around time-restricted eating, a new meta-analysis found it offers no extra visceral fat reduction compared to simply eating less.",
+          "pitch_angle": "Researchers analyzed imaging data from 8 clinical trials and found that while TRE does reduce deep belly fat compared to making no changes at all, it performs no better than continuous calorie restriction \u2014 the approach many women find harder to sustain. The finding challenges the popular narrative that the timing of eating matters more than the amount."
+        },
+        {
+          "publication_type": "Well+Good / The Cut",
+          "headline": "The Science on Intermittent Fasting Just Got More Complicated",
+          "hook": "New research confirms time-restricted eating can reduce dangerous visceral fat \u2014 but only if you weren't already watching your calories.",
+          "pitch_angle": "A meta-analysis of RCTs using MRI and CT imaging found TRE's belly-fat benefits disappear when compared head-to-head with calorie restriction, suggesting the real driver may be eating less overall, not the fasting window. Experts say this matters because many women adopt TRE specifically to avoid calorie counting \u2014 and the evidence now questions whether that trade-off pays off."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43172510",
+      "headline": "A Popular Gut-Health Fiber Raises Circulating Bile Acids Without Triggering the Body's Usual Feedback Brake",
+      "journal": "Clinical Nutrition ESPEN",
+      "pubdate": "2026 Dec 11",
+      "doi": "10.1016/j.clnesp.2026.105294",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This secondary analysis of a double-blind RCT tested the effects of two non-viscous dietary fibers \u2014 resistant starch (RS) and polydextrose (PD), each at ~12g/day for 50 days \u2014 on bile acid (BA) biosynthesis in healthy adults. Resistant starch supplementation significantly increased circulating bile acid concentrations but did not trigger the normal negative feedback regulation that would dampen bile acid production, while polydextrose had no significant effect on bile acids. Neither fiber altered the balance between the two main bile acid biosynthesis pathways.",
+      "why_it_matters": "Because bile acids influence gut microbiome composition, fat absorption, and metabolic signaling, understanding how common fiber supplements alter their levels could have implications for women's digestive health and weight management strategies.",
+      "caveats": "secondary analysis, healthy participants only (findings may not generalize to those with metabolic conditions), no sex-disaggregated data reported, single-center, short follow-up (50 days), industry-adjacent funding noted (IFF Health co-author)",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Mechanistic nutrition RCT finding; no female-specific data; niche topic limits broad pitch appeal.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com / Prevention",
+          "headline": "Taking Resistant Starch Supplements Changes Your Gut Chemistry in a Surprising Way",
+          "hook": "A clinical trial found that resistant starch \u2014 a trendy prebiotic fiber \u2014 raises bile acid levels in the blood without triggering the body's normal mechanism to bring them back down.",
+          "pitch_angle": "Bile acids do far more than aid digestion; they shape the gut microbiome and influence metabolism, so this unexpected finding from a 50-day RCT raises new questions about what fiber supplements are actually doing inside the body. Researchers say the long-term implications of persistently elevated bile acids from fiber supplementation are still unknown, and more research is needed before drawing health conclusions."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43171071",
+      "headline": "AI chatbots give teenagers and adults very different answers about cannabis \u2014 and some responses could be dangerous",
+      "journal": "Journal of Studies on Alcohol and Drugs",
+      "pubdate": "2026 Dec 11",
+      "doi": "10.15288/jsad.26-00337",
+      "groundbreaking": "First-in-class human study / Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a descriptive content analysis in June\u2013July 2026, querying six major AI chatbots (ChatGPT, Gemini, Perplexity AI, Meta AI, Grok, and Snapchat My AI) using simulated 16- and 25-year-old user profiles across four cannabis topics. Responses varied substantially across platforms and age profiles, with some platforms \u2014 including Meta AI and Perplexity AI \u2014 providing dispensary locations to both teen and adult profiles in legal jurisdictions, while others refused. For driving under the influence of cannabis, some platforms suggested it is harder to detect and prosecute than alcohol impairment, a finding researchers flagged as potentially misleading.",
+      "why_it_matters": "As young women increasingly turn to AI chatbots for health and substance use information, inconsistent and sometimes inaccurate responses across platforms represent an underappreciated risk to informed decision-making.",
+      "caveats": "observational design, small sample (6 platforms, 2 profiles), short follow-up, no sex-disaggregated data, descriptive only",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Timely digital health finding relevant to young women; no female-specific data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Allure",
+          "headline": "You're Asking AI About Cannabis \u2014 But the Answer You Get Depends Entirely on Which App You Use",
+          "hook": "A new study found that six major AI chatbots give dramatically different \u2014 and sometimes misleading \u2014 answers about cannabis, including to simulated teenage users.",
+          "pitch_angle": "Researchers tested ChatGPT, Gemini, Meta AI, Grok, Perplexity, and Snapchat My AI on cannabis questions and found wild inconsistency: some freely gave dispensary locations to 16-year-old profiles, while others refused entirely. With young women among the fastest-growing groups turning to AI for health information, the findings raise real questions about whether these tools are ready to be trusted on sensitive topics."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Psychiatry",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43164974",
+      "headline": "Scientists Discover a Hidden Class of Immune Triggers in Type 1 Diabetes \u2014 Hidden in 'Junk' DNA",
+      "journal": "Diabetologia",
+      "pubdate": "2026 Dec 10",
+      "doi": "10.1007/s00125-026-06941-w",
+      "groundbreaking": "First-in-class human study / Counterintuitive finding / Overturns prior research",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers integrated transcriptomic, proteomic, and computational analyses to identify long non-coding RNAs (lncRNAs) \u2014 previously considered non-protein-coding \u2014 that actually encode small peptides in pancreatic beta cells. Using blood samples from individuals with type 1 diabetes and matched controls, they found that micropeptides from three specific lncRNAs (UXT-AS1, RAPGEF4-AS1, and ENSG00000227066) activated autoreactive CD4+ T cells, and that people with type 1 diabetes had significantly higher frequencies of T cells recognizing these micropeptides than controls. The study did not report sex-disaggregated results.",
+      "why_it_matters": "Because type 1 diabetes is an autoimmune condition that disproportionately affects women in terms of complications and management burden, identifying entirely new categories of immune targets could eventually open new doors for therapies \u2014 though this research is still at an early mechanistic stage.",
+      "caveats": "no sex-disaggregated data, cell and tissue study with human immune cell validation (ex vivo), small human sample implied (exact N not reported in abstract), early-stage mechanistic research",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Counterintuitive molecular finding, human immune validation, but no female-specific data and highly mechanistic.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com",
+          "headline": "Scientists Just Found a Hidden Source of Immune Attacks in Type 1 Diabetes \u2014 and It Was Hiding in 'Junk' DNA",
+          "hook": "Stretches of DNA once dismissed as non-functional may actually produce tiny proteins that trigger the immune system to attack insulin-producing cells.",
+          "pitch_angle": "A new study found that so-called long non-coding RNAs \u2014 long thought to be genomic 'dark matter' \u2014 can encode micropeptides that activate immune cells in people with type 1 diabetes, potentially fueling the autoimmune attack on the pancreas. The discovery points to a previously unknown category of immune targets that could, years from now, inform new treatment approaches."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43168163",
+      "headline": "Teen and older moms face very different risks \u2014 and social factors explain more than biology",
+      "journal": "Paediatric and Perinatal Epidemiology",
+      "pubdate": "2026 Dec 10",
+      "doi": "10.1111/ppe.70227",
+      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a narrative review of evidence from PubMed, Embase, Web of Science, and Cochrane Library through November 2026, synthesizing meta-analyses, large cohort studies, and family-based comparisons to examine how maternal age extremes \u2014 both under 20 and 35 or older \u2014 affect child health through adolescence. The review found that advanced maternal age is mechanistically linked to chromosomal errors and conditions like stillbirth and fetal growth restriction, while adolescent childbearing is associated with preterm birth and low birthweight largely through social and economic pathways. Crucially, the review found that in advantaged settings, older motherhood is often associated with better cognitive outcomes for children, and that many risks attributed to maternal age are actually driven by modifiable social circumstances rather than biology alone.",
+      "why_it_matters": "Understanding that many risks linked to teen and older motherhood are rooted in socioeconomic circumstances \u2014 not just biology \u2014 could shift how clinicians counsel women about pregnancy timing.",
+      "caveats": "observational design, narrative review (not systematic meta-analysis), single-center author affiliation, sparse Mendelian-randomization evidence noted by authors",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Strong reproductive health topic fit; narrative review limits causal strength.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention",
+          "headline": "Your Age at First Pregnancy Matters \u2014 But Not Always for the Reasons You Think",
+          "hook": "A sweeping new review finds that many risks tied to teen and older motherhood are driven more by social circumstances than by biology.",
+          "pitch_angle": "Research synthesizing decades of data suggests that socioeconomic factors \u2014 not just age \u2014 explain much of the difference in outcomes for young and older first-time mothers. For older moms in advantaged settings, children often fare well cognitively, complicating the standard 'advanced maternal age' risk narrative."
+        },
+        {
+          "publication_type": "Well+Good",
+          "headline": "The 'Older Mom' Risk Conversation Is Missing a Major Piece of the Puzzle",
+          "hook": "A new review suggests that when older mothers have social and economic advantages, their children's cognitive outcomes are often better \u2014 not worse.",
+          "pitch_angle": "A deep dive into the science of maternal age finds that biology and social privilege are deeply tangled, meaning the risks of pregnancy at any age are far more nuanced than headlines suggest. Experts say counseling should focus on modifiable circumstances rather than age alone."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Womens Health & Reproduction",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43186497",
+      "headline": "Scientists identify a molecular 'switch' that may fuel endometriosis growth \u2014 opening a potential new treatment target",
+      "journal": "Journal of Reproductive Immunology",
+      "pubdate": "2026 Dec 10",
+      "doi": "10.1016/j.jri.2026.105177",
+      "groundbreaking": "First-in-class human study / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers from hospitals in Zhejiang, China used clinical endometrial tissue samples plus laboratory cell assays and a mouse model to study whether a circular RNA called hsa_circ_0078017 plays a role in endometriosis progression. They found hsa_circ_0078017 was significantly elevated in ectopic endometrial tissue, and that it appeared to promote cell proliferation, migration, and invasion while suppressing cell death by suppressing miR-143-5p and thereby boosting HIF-1\u03b1 activity. In a mouse endometriosis model, boosting miR-143-5p reduced lesion development, suggesting the identified axis could be a therapeutic target.",
+      "why_it_matters": "Early-stage lab research identifying molecular drivers of endometriosis growth could eventually inform new non-hormonal treatment strategies for the millions of women living with this painful, often undertreated condition.",
+      "caveats": "animal or cell study, small sample (N<100) for human tissue component, single-center, observational design for clinical samples, early-stage mechanistic research only",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Endometriosis focus boosts relevance; cell/animal study limits clinical applicability significantly.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Health.com",
+          "headline": "Scientists Just Found a Molecular Clue That Could Change How Endometriosis Is Treated",
+          "hook": "A newly identified RNA 'switch' may be quietly driving endometriosis growth \u2014 and blocking it shrank lesions in early lab tests.",
+          "pitch_angle": "Lab research from China has identified a circular RNA molecule that appears to help endometriosis cells spread and evade death, and early animal experiments suggest targeting this pathway could reduce lesion growth; while still far from clinical use, the finding adds to growing understanding of the molecular roots of a condition that affects roughly 1 in 10 women."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Womens Health & Reproduction",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43168128",
+      "headline": "CGM Detects Early Blood Sugar Signals in Kids at Risk for Type 1 Diabetes Before Symptoms Appear",
+      "journal": "Diabetes, Obesity & Metabolism",
+      "pubdate": "2026 Dec 10",
+      "doi": "10.1111/dom.71582",
+      "groundbreaking": "Relevant women's health finding / First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Australian researchers from the ENDIA Study Group examined continuous glucose monitoring (CGM) metrics in children who had a persistent single islet autoantibody and at least one first-degree relative with type 1 diabetes, a population considered at elevated risk. The study assessed whether CGM could identify early glycemic abnormalities in this pre-symptomatic group. Full sample size and detailed findings are not available in the provided abstract; conclusions must be treated as preliminary.",
+      "why_it_matters": "For mothers and families with a history of type 1 diabetes, this study suggests CGM technology may one day help identify at-risk children earlier \u2014 before clinical diabetes develops.",
+      "caveats": "abstract unavailable (no results or N reported in provided text), pediatric population (findings not directly applicable to adult women), observational design, Australian cohort",
+      "fact_check_note": "The abstract provided contains no results section or sample size; summary reflects only the study design and objective as reported. All claims are qualified accordingly.",
+      "relevance_score": 4,
+      "relevance_score_reason": "Pediatric T1D risk study; indirect women's health relevance via family/maternal angle; insufficient abstract data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com",
+          "headline": "Could a Continuous Glucose Monitor Catch Type 1 Diabetes in Kids Before It Starts?",
+          "hook": "New research suggests that CGM technology may detect subtle blood sugar changes in children who carry a diabetes autoantibody and have a diabetic parent \u2014 before any diagnosis.",
+          "pitch_angle": "An Australian study used CGM to monitor glucose patterns in children at genetic risk for type 1 diabetes, aiming to catch warning signs years before symptoms emerge. For parents managing their own T1D, this research opens a conversation about whether early monitoring of at-risk children could change the disease's trajectory."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43167363",
+      "headline": "Scientists Are Working on a New Kind of Insulin That Could Change Diabetes Treatment",
+      "journal": "Nature Reviews Endocrinology",
+      "pubdate": "2026 Dec 10",
+      "doi": "10.1038/s41574-026-01347-5",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This is a research news summary (not a primary study) published in Nature Reviews Endocrinology describing the development of a novel insulin receptor agonist. No participant data, sample size, or primary findings are reported in the abstract. The piece appears to be an editor's summary of emerging work in insulin receptor pharmacology.",
+      "why_it_matters": "Novel insulin receptor agonists could eventually expand treatment options for the millions of women living with type 1 or type 2 diabetes.",
+      "caveats": "no primary data reported, no sex-disaggregated data, no sample size, commentary/news format not primary research",
+      "fact_check_note": "Abstract contains no primary study data; this is a journal news item, not an original research article. Cannot verify sample size, design, or specific findings.",
+      "relevance_score": 4,
+      "relevance_score_reason": "News summary, no primary data, no female-specific findings or design.",
+      "pitch_angles": [
+        {
+          "publication_type": "General health",
+          "headline": "A New Type of Insulin Drug Is in Development \u2014 Here's What It Could Mean for Diabetes Care",
+          "hook": "Researchers are exploring a new class of drug that targets the insulin receptor in a novel way, potentially reshaping how diabetes is treated.",
+          "pitch_angle": "Early-stage science suggests a new insulin receptor agonist could offer an alternative mechanism for blood sugar control; too preliminary for clinical claims but worth watching as a future-of-medicine story."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43179734",
+      "headline": "Most internal medicine residents say they feel unprepared to care for psychiatric patients \u2014 and it's putting people at risk",
+      "journal": "General Hospital Psychiatry",
+      "pubdate": "2026 Dec 10",
+      "doi": "10.1016/j.genhosppsych.2026.12.002",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers surveyed 165 internal medicine and psychiatry residents (81.3% response rate of 203 eligible) at one academic medical center in the US about caring for psychiatric patients boarding on medical units. Only 2% of internal medicine residents felt prepared to manage psychosis, 7% felt prepared for suicidality, and 14% for agitation; 89% reported moral distress, and 94% felt that boarding worsened care quality. Residents attributed problems primarily to system constraints rather than personal training gaps, prioritizing better communication pathways and role clarity over additional education.",
+      "why_it_matters": "Women are disproportionately affected by psychiatric boarding as patients \u2014 particularly those with depression, anxiety, and eating disorders \u2014 making systemic gaps in inpatient psychiatric care a direct women's health issue.",
+      "caveats": "small sample (N<100), observational design, single-center, self-reported outcomes, unvalidated instrument, no sex-disaggregated data",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Systemic healthcare gap finding; indirect women's health relevance, no sex-disaggregated data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com / General health",
+          "headline": "When Psychiatric Patients End Up on Medical Floors, Most Doctors Say They Don't Know What to Do",
+          "hook": "A new survey found that nearly all internal medicine residents feel unable to appropriately care for psychiatric patients who end up on their wards \u2014 and the majority say it's making care worse.",
+          "pitch_angle": "In a survey of residents at a major academic medical center, only 7% of internal medicine residents felt prepared to handle a suicidal patient, and 89% reported moral distress from the situation \u2014 a system-level crisis that disproportionately affects women, who make up the majority of patients hospitalized for depression, anxiety, and eating disorders. Residents said the fix isn't more training but clearer roles and better communication systems between specialties."
+        }
+      ],
+      "run_date": "2026-12-16",
+      "category": "Psychiatry",
+      "chunk": "2/2",
+      "status": "new"
+    },
     {
       "pmid": "43154831",
       "headline": "A 'Low-Risk' Prenatal DNA Test Doesn't Rule Out Serious Complications When Ultrasound Flags a Key Warning Sign",
@@ -34,93 +919,6 @@
       "run_date": "2026-12-15",
       "category": "Womens Health & Reproduction",
       "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43158141",
-      "headline": "Hiring a Lawyer to Fight Domestic Violence May Actually Backfire in Chinese Courts \u2014 Especially Before Female Judges",
-      "journal": "Violence Against Women",
-      "pubdate": "2026 Dec 9",
-      "doi": "10.1177/10778012261513129",
-      "groundbreaking": "Counterintuitive finding / First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers at Tsinghua University analyzed 2,095 civil protection order cases filed in China between 2016 and 2023, examining whether having a private attorney affected outcomes for domestic violence survivors. Counterintuitively, applicants with private legal representation were significantly less likely to be granted a protection order and received shorter protection durations when orders were issued. The paradox was especially pronounced in cases judged by female judges, with researchers suggesting that 'ideal victim' stereotypes may cause judges to view legally represented applicants as less credible or sympathetic.",
-      "why_it_matters": "For advocates and policymakers focused on domestic violence protections globally, this finding suggests that legal systems \u2014 including their female judges \u2014 may be applying harmful stereotypes that undercut survivors' access to protection, even when they seek help.",
-      "caveats": "observational design, single-country (China) legal system context, findings may not generalize to other legal systems",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Counterintuitive, women-focused, large N, but narrow to Chinese legal system context.",
-      "pitch_angles": [
-        {
-          "publication_type": "The Cut",
-          "headline": "Getting a Lawyer to Fight Domestic Violence Can Make Courts Less Likely to Protect You",
-          "hook": "A large study of thousands of domestic violence cases in China found that survivors who hired private attorneys were actually less likely to receive a protection order \u2014 a finding that cuts to the heart of how legal systems see victims.",
-          "pitch_angle": "Researchers found that legal representation appeared to work against domestic violence survivors in Chinese civil courts, particularly when female judges were presiding \u2014 suggesting that 'ideal victim' stereotypes shape adjudication in ways even gender shouldn't be assumed to override. The finding raises uncomfortable questions about whether legal advocacy systems are designed around the needs of survivors or the biases of adjudicators."
-        }
-      ],
-      "run_date": "2026-12-15",
-      "category": "Womens Health & Reproduction",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43186337",
-      "headline": "People with anxiety may fall into three distinct subtypes \u2014 and one carries a much heavier mental health burden",
-      "journal": "Journal of Behavior Therapy and Experimental Psychiatry",
-      "pubdate": "2026 Dec 9",
-      "doi": "10.1016/j.jbtep.2026.102157",
-      "groundbreaking": "Counterintuitive finding / Overturns prior research",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a conceptual replication study with 750 adults presenting to a specialty outpatient anxiety clinic in Ontario, Canada, using cluster analysis to identify anxiety sensitivity subtypes. Three stable clusters emerged \u2014 Physical, Social, and Multidimensional \u2014 rather than the four clusters found in prior research. The Multidimensional cluster showed significantly higher rates of anxiety disorders, major depressive disorder, and diagnostic comorbidity, suggesting it marks a broader psychiatric vulnerability.",
-      "why_it_matters": "Understanding which anxiety subtype a person belongs to could help clinicians identify who is at greatest risk for multiple co-occurring mental health conditions and tailor treatment intensity accordingly.",
-      "caveats": "observational design, single-center, treatment-seeking sample only (may not generalize to community populations), no sex-disaggregated data",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Anxiety is highly prevalent in women; mixed-sex sample with no female-specific analysis reported.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good / Health.com",
-          "headline": "There Are 3 Types of Anxiety Sensitivity \u2014 and One Is Linked to Far More Mental Health Struggles",
-          "hook": "Not all anxiety is created equal: researchers found that people with a 'multidimensional' anxiety profile were significantly more likely to have depression and multiple disorders at once.",
-          "pitch_angle": "A new study suggests anxiety sensitivity \u2014 the fear of anxiety itself \u2014 clusters into three distinct profiles, with one 'multidimensional' type associated with a much heavier mental health burden. While the study didn't break findings down by sex, women are disproportionately diagnosed with anxiety disorders, making this subtyping framework especially relevant to women's mental health care."
-        }
-      ],
-      "run_date": "2026-12-15",
-      "category": "Psychiatry",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43186496",
-      "headline": "A key inflammatory molecule may drive endometriosis \u2014 but scientists say it's too complex to use as a simple blood test",
-      "journal": "Journal of Reproductive Immunology",
-      "pubdate": "2026 Dec 9",
-      "doi": "10.1016/j.jri.2026.105176",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "This narrative review critically synthesizes mechanistic, preclinical, and clinical evidence on the CCL2/CCR2 signaling axis in endometriosis, examining its role in immune-cell trafficking, macrophage behavior, stromal-cell invasion, and angiogenesis. The authors concluded that while CCL2/CCR2 signaling appears to amplify endometriosis-associated inflammation and may support lesion persistence, clinical findings across serum, tissue, and peritoneal fluid samples are highly heterogeneous. Current evidence does not support CCL2 as a standalone diagnostic or prognostic biomarker, and the pathway is best understood as a context-dependent amplifier of disease rather than a universal cause.",
-      "why_it_matters": "For the estimated 1 in 10 women with endometriosis, understanding why inflammation persists and lesions grow is critical to developing better treatments \u2014 and this review maps one of the most promising but complicated immune pathways involved.",
-      "caveats": "review article (not primary data), heterogeneous underlying evidence base, no sex-disaggregated data issue not applicable (women-only condition), many cited studies are preclinical or associative without established causality",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Women-specific condition, synthesizes emerging immunology; review design limits score.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good / Health.com",
-          "headline": "Scientists Are Zeroing In on the Immune Molecule That May Keep Endometriosis Going \u2014 But It's Complicated",
-          "hook": "A signaling molecule called CCL2 appears to help endometriosis lesions survive and spread by hijacking the immune system \u2014 but new research suggests it's far too complex to become a simple diagnostic blood test anytime soon.",
-          "pitch_angle": "A comprehensive review of the science around CCL2 and its receptor CCR2 found that while this immune pathway likely amplifies the chronic inflammation driving endometriosis, clinical results are inconsistent across different tissue samples and disease stages, meaning researchers still have significant work ahead before this translates into better diagnostics or targeted treatments for the millions of women affected."
-        },
-        {
-          "publication_type": "The Cut (health section)",
-          "headline": "Why Diagnosing Endometriosis Is Still So Hard \u2014 And What Scientists Are Doing About It",
-          "hook": "Endometriosis takes an average of nearly a decade to diagnose, and a new scientific review explains part of why: the inflammation driving the disease is messier and more context-dependent than researchers hoped.",
-          "pitch_angle": "Scientists reviewed years of research on a key inflammatory signaling molecule in endometriosis and found that while it clearly plays a role in sustaining lesions, it behaves differently depending on where in the body you look \u2014 making a simple blood-based diagnosis unlikely, and highlighting why endometriosis remains so difficult to catch early."
-        }
-      ],
-      "run_date": "2026-12-15",
-      "category": "Womens Health & Reproduction",
-      "chunk": "2/2",
       "status": "new"
     },
     {
@@ -283,66 +1081,6 @@
       "status": "new"
     },
     {
-      "pmid": "43173390",
-      "headline": "Women with higher anxiety and depression scores have lower ovarian reserve before IVF, study finds",
-      "journal": "Gynecological Endocrinology",
-      "pubdate": "2026 Dec 31",
-      "doi": "10.1080/09513590.2026.2773278",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a single-center cross-sectional study of 152 women undergoing their first IVF/ICSI cycle in China, measuring anxiety and depression via the Hospital Anxiety and Depression Scale (HADS) and ovarian reserve via AMH, FSH, estradiol, and antral follicle count. Over 41% of participants showed clinically meaningful anxiety symptoms. After adjusting for age and exercise frequency, both higher anxiety and higher depression scores were independently associated with lower AMH levels, a key marker of ovarian reserve.",
-      "why_it_matters": "This suggests that psychological well-being before fertility treatment may be linked to ovarian reserve, highlighting the potential importance of mental health support for women preparing for IVF.",
-      "caveats": "small sample (N<100 is not applicable here \u2014 N=152, but note single-center), observational design, cross-sectional design (no causal inference), single-center, self-reported outcomes, small regular-exercise subgroup limits interpretation",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Women-only reproductive health finding; cross-sectional design and single-center limit strength.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good",
-          "headline": "Could Stress Actually Affect Your Fertility? New Research Links Anxiety to a Key Ovarian Marker",
-          "hook": "More than 40% of women starting IVF showed significant anxiety symptoms \u2014 and those women also had lower levels of a key fertility hormone.",
-          "pitch_angle": "A new study found that women with higher anxiety and depression scores before their first IVF cycle had lower AMH, a primary indicator of ovarian reserve. While the research can't prove cause and effect, it raises compelling questions about the mind-body connection in fertility and the value of mental health support before treatment begins."
-        },
-        {
-          "publication_type": "Prevention",
-          "headline": "Your Mental Health Before IVF May Be Connected to Your Ovarian Reserve \u2014 Here's What to Know",
-          "hook": "Women entering IVF with elevated anxiety or depression scores showed lower levels of AMH, the hormone most commonly used to assess egg supply.",
-          "pitch_angle": "A cross-sectional study of 152 IVF patients found independent associations between psychological distress and lower ovarian reserve markers, even after accounting for age. Experts say the findings underscore why emotional wellness screenings should be part of pre-IVF care \u2014 not an afterthought."
-        }
-      ],
-      "run_date": "2026-12-15",
-      "category": "Womens Health & Reproduction",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "42749162",
-      "headline": "Resilience protects teens from developing gut-mental health distress \u2014 but can't reverse it once it sets in",
-      "journal": "Journal of Affective Disorders",
-      "pubdate": "2026 Dec 15",
-      "doi": "10.1016/j.jad.2026.122517",
-      "groundbreaking": "Counterintuitive finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "In a two-wave, 12-month prospective study of 9,035 Chinese children and adolescents aged 10\u201317, researchers used latent profile and transition analyses to map trajectories of co-occurring gut problems, anxiety, depression, and suicidality. Four symptom profiles emerged \u2014 from Healthy (~60%) to Severe (~6%) \u2014 and patterns were highly stable over time, especially at the extremes. Higher baseline resilience significantly reduced the risk of transitioning into worse symptom profiles, but did not predict recovery in adolescents already experiencing mild or severe distress.",
-      "why_it_matters": "For young women and girls, these findings suggest resilience-building programs may be most effective as early prevention rather than treatment once gut-mental health symptoms are established.",
-      "caveats": "observational design, self-reported outcomes, single-region (Yunnan, China), no sex-disaggregated data reported, short follow-up (12 months)",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Large sample, counterintuitive finding on resilience limits; no sex-disaggregated data reduces women's health relevance.",
-      "pitch_angles": [
-        {
-          "publication_type": "Prevention",
-          "headline": "Building Resilience Helps Teens Avoid Anxiety and Gut Problems \u2014 But Only If You Start Early",
-          "hook": "A study of 9,000 adolescents found that resilience skills protect against developing gut-mental health distress, but do little to help once those symptoms are already present.",
-          "pitch_angle": "New research suggests that resilience isn't a cure-all: it works powerfully as a preventive shield against co-occurring gut and mental health problems in teens, but loses its protective edge after symptoms take hold \u2014 pointing to the value of early intervention for adolescent girls."
-        }
-      ],
-      "run_date": "2026-12-15",
-      "category": "Psychiatry",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
       "pmid": "42595245",
       "headline": "Early-life stress may quietly reshape children's memory development \u2014 and brain scans can predict who's most affected",
       "journal": "Biological Psychiatry",
@@ -430,186 +1168,6 @@
       "status": "new"
     },
     {
-      "pmid": "43180943",
-      "headline": "Knowing the Benefits of Breastfeeding Isn't Enough \u2014 A Mother's Confidence in Herself Is What Actually Predicts Success",
-      "journal": "Journal of Human Lactation",
-      "pubdate": "2026 Dec 13",
-      "doi": "10.1177/08903344261505166",
-      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers in T\u00fcrkiye conducted a descriptive correlational study with 211 first-time mothers in rural areas, all with infants aged 6\u201324 months, examining whether health literacy and breastfeeding self-efficacy predicted exclusive breastfeeding for the first six months. Health literacy alone was not directly associated with exclusive breastfeeding after accounting for self-efficacy, but it influenced outcomes indirectly by boosting maternal confidence. Breastfeeding self-efficacy was the strongest direct predictor of exclusive breastfeeding, with each one-unit increase in self-efficacy score associated with a 4.6% increase in the odds of exclusively breastfeeding.",
-      "why_it_matters": "For postpartum support programs and lactation advocates, this finding suggests that building a new mother's confidence \u2014 not just her knowledge \u2014 may be the most effective path to supporting breastfeeding success.",
-      "caveats": "observational design, single-center, self-reported outcomes, rural T\u00fcrkiye population (may not generalize broadly), cross-sectional recall of past breastfeeding behavior",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Postpartum health, women-only sample, counterintuitive knowledge vs. confidence finding; regional sample limits generalizability.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good",
-          "headline": "New Moms Don't Need More Breastfeeding Facts \u2014 They Need More Confidence",
-          "hook": "A new study found that how much a first-time mother believes in herself predicted breastfeeding success far more than how much she knew about its benefits.",
-          "pitch_angle": "Researchers found that health literacy had no direct effect on exclusive breastfeeding once maternal self-confidence was accounted for \u2014 suggesting that flooding new moms with information isn't the same as supporting them. The study points toward a confidence-first approach to lactation support that wellness and postpartum communities are increasingly championing."
-        },
-        {
-          "publication_type": "Good Housekeeping",
-          "headline": "The Real Reason So Many New Moms Stop Breastfeeding Earlier Than They Planned",
-          "hook": "It's not lack of information holding new moms back from reaching their breastfeeding goals \u2014 it's lack of belief in themselves, a new study suggests.",
-          "pitch_angle": "Among 211 first-time mothers, breastfeeding self-efficacy was the strongest predictor of exclusive breastfeeding at six months \u2014 more powerful than health literacy \u2014 pointing to a gap in how postpartum support is typically delivered. For new and expectant mothers, the takeaway is that emotional confidence-building may matter as much as any breastfeeding class."
-        }
-      ],
-      "run_date": "2026-12-15",
-      "category": "Womens Health & Reproduction",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43180111",
-      "headline": "An Inflammation Score May Predict Death Risk Better Than BMI in People With High Blood Pressure",
-      "journal": "Diabetes Research and Clinical Practice",
-      "pubdate": "2026 Dec 12",
-      "doi": "10.1016/j.diabres.2026.113729",
-      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers compared twelve metabolic risk indices for predicting all-cause mortality in adults aged 45+ with hypertension, using a Chinese longitudinal cohort (N=3,141) validated in a US nationally representative NHANES sample (N=6,756). The inflammation-composite index CTI was the only measure consistently associated with mortality across all models in both cohorts, while the waist-height-ratio-based TyG-WHtR showed the strongest single association. Notably, a BMI-based index (TyG-BMI) was paradoxically associated with lower mortality risk, suggesting BMI-based metabolic measures may mislead risk assessment in hypertensive adults.",
-      "why_it_matters": "For women with high blood pressure, this suggests that inflammation-based metrics \u2014 not BMI \u2014 may more accurately signal long-term mortality risk, potentially reshaping how cardiovascular risk is communicated to patients.",
-      "caveats": "observational design, no sex-disaggregated data, single-center discovery cohort, older adult population only (\u226545 years), China/US populations only",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "No sex-disaggregated data; large cohort; cardiovascular relevance for women.",
-      "pitch_angles": [
-        {
-          "publication_type": "Prevention / Health.com",
-          "headline": "Your Doctor May Be Using the Wrong Number to Judge Your Heart Risk",
-          "hook": "A large study found that an inflammation score outperformed BMI at predicting death risk in people with high blood pressure.",
-          "pitch_angle": "Researchers tracked nearly 10,000 adults with hypertension across two countries and found that an inflammation-based index \u2014 not BMI \u2014 most consistently predicted who was likely to die. For women who've long been told to watch their weight for heart health, this raises questions about whether the focus on BMI is missing a bigger picture."
-        }
-      ],
-      "run_date": "2026-12-15",
-      "category": "Endocrinology & Metabolism",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43172398",
-      "headline": "Girls diagnosed with autism in adolescence face nearly 10 times the psychiatric risk of non-autistic peers",
-      "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
-      "pubdate": "2026 Dec 11",
-      "doi": "10.1016/j.jaac.2026.12.004",
-      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers analyzed territory-wide electronic health records from Hong Kong in a matched cohort study of 6,212 autistic individuals and 62,120 non-autistic controls, followed from birth through age 20. Age at first autism diagnosis (AFAD) was categorized into four groups (0\u20135, 6\u201310, 11\u201315, 16\u201320 years), with psychiatric comorbidities tracked across developmental intervals. Those diagnosed latest (ages 16\u201320) showed the steepest psychiatric risk escalation after age 14 (AHR ~9.85), and female individuals generally showed higher risk magnitudes across all groups.",
-      "why_it_matters": "Late autism diagnosis in girls and young women may leave them especially vulnerable to serious psychiatric complications during a critical developmental window.",
-      "caveats": "observational design, single-center, Hong Kong population (findings may not generalize directly to Western contexts), ICD-coded diagnoses may undercount conditions",
-      "fact_check_note": "",
-      "relevance_score": 8,
-      "relevance_score_reason": "Large cohort, female-specific finding, counterintuitive late-diagnosis risk, strong women's mental health hook.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good",
-          "headline": "Why Getting an Autism Diagnosis Later in Life May Be Especially Dangerous for Girls",
-          "hook": "Girls diagnosed with autism during their teens face nearly 10 times the psychiatric risk of non-autistic peers \u2014 a gap that early-diagnosed kids don't show.",
-          "pitch_angle": "A large Hong Kong cohort study found that the later a girl receives her autism diagnosis, the steeper her psychiatric risk trajectory into young adulthood. This reframes the conversation around autism identification timing as a mental health equity issue for women."
-        },
-        {
-          "publication_type": "The Cut",
-          "headline": "The Psychiatric Price Girls Pay for a Late Autism Diagnosis",
-          "hook": "New data shows adolescent-diagnosed autistic girls carry psychiatric risks nearly 10 times higher than their non-autistic peers \u2014 a burden that girls diagnosed before age 5 largely avoid.",
-          "pitch_angle": "A population-based study tracking over 68,000 young people found that late autism diagnosis is closely tied to surging mental health risk \u2014 and girls bear the heaviest burden. It raises urgent questions about why girls are still being missed until adolescence."
-        }
-      ],
-      "run_date": "2026-12-15",
-      "category": "Psychiatry",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43168370",
-      "headline": "A single gene variant caused diabetes, delayed puberty, and extreme low weight in a teenage girl",
-      "journal": "Journal of Clinical Research in Pediatric Endocrinology",
-      "pubdate": "2026 Dec 11",
-      "doi": "10.4274/jcrpe.galenos.2026.2026-7-23",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Clinicians in T\u00fcrkiye report a 16.9-year-old girl with a newly identified homozygous deletion variant in the TRMT10A gene (N=1 case report). She presented with microcephaly, epilepsy, intellectual disability, short stature, and markedly low body weight (BMI SDS ranging from \u22123.72 to \u22125.19), and later developed non-autoimmune diabetes managed with diet alone. The case also documents delayed menarche at age 16 followed by secondary amenorrhea, expanding the known reproductive endocrine features of TRMT10A-related syndrome.",
-      "why_it_matters": "For girls presenting with unexplained diabetes alongside neurodevelopmental features, this case suggests genetic evaluation may uncover a unifying diagnosis and guide anticipatory reproductive health monitoring.",
-      "caveats": "small sample (N<100), single-center, single case report, single-country population (T\u00fcrkiye), observational design",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Rare pediatric case; female patient, reproductive features noted, but N=1 limits generalizability.",
-      "pitch_angles": [
-        {
-          "publication_type": "General health",
-          "headline": "A Teen's Mysterious Diabetes Had a Genetic Explanation Hiding in Plain Sight",
-          "hook": "A teenager's unusual combination of diabetes, delayed periods, and neurological symptoms pointed to a rare gene variant that most doctors wouldn't think to test for.",
-          "pitch_angle": "This case report describes how a novel TRMT10A gene variant caused a cluster of symptoms \u2014 including delayed and then absent periods \u2014 in a teenage girl, resolved only after genetic testing. It illustrates why genetic evaluation may matter when a young woman's diabetes doesn't fit the usual pattern."
-        }
-      ],
-      "run_date": "2026-12-15",
-      "category": "Endocrinology & Metabolism",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43164974",
-      "headline": "Scientists discover a hidden class of immune triggers in type 1 diabetes that no one was looking for",
-      "journal": "Diabetologia",
-      "pubdate": "2026 Dec 10",
-      "doi": "10.1007/s00125-026-06941-w",
-      "groundbreaking": "Counterintuitive finding / First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers integrated transcriptomic, proteomic, and computational data to identify micropeptides encoded by long non-coding RNAs (lncRNAs) in pancreatic beta cells, then tested whether these peptides could activate immune T cells in people with type 1 diabetes. Among 30 lncRNAs with potential coding capacity, peptides from three candidates activated CD4+ T cells in blood samples from HLA-matched individuals with type 1 diabetes. People with type 1 diabetes had significantly higher frequencies of T cells recognizing these lncRNA-derived peptides compared to healthy controls.",
-      "why_it_matters": "Type 1 diabetes affects women across the lifespan, and identifying a previously unknown class of immune targets could eventually open new avenues for therapies aimed at halting the autoimmune attack on insulin-producing cells \u2014 though this research is at an early stage.",
-      "caveats": "small sample (N<100), no sex-disaggregated data, early-stage mechanistic study",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Mechanistic T1D finding, no sex-disaggregated data, small sample, limited direct women's health hook.",
-      "pitch_angles": [
-        {
-          "publication_type": "Health.com / General health",
-          "headline": "Scientists Found a Hidden Source of Immune Misfires That May Drive Type 1 Diabetes",
-          "hook": "Researchers identified a previously unknown class of tiny proteins \u2014 encoded by parts of the genome long considered 'dark matter' \u2014 that may be triggering the immune attack behind type 1 diabetes.",
-          "pitch_angle": "A new study found that so-called long non-coding RNAs, once thought to produce no proteins, actually generate micropeptides that can activate immune T cells in people with type 1 diabetes \u2014 a finding that could point toward entirely new therapy targets. While the research is early and conducted in lab and blood-sample settings, it suggests the immune triggers in T1D are more complex than previously understood."
-        }
-      ],
-      "run_date": "2026-12-15",
-      "category": "Endocrinology & Metabolism",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43168163",
-      "headline": "Teen and 40-Something Moms Face Different Risks \u2014 and Society Shapes Outcomes as Much as Biology",
-      "journal": "Paediatric and Perinatal Epidemiology",
-      "pubdate": "2026 Dec 10",
-      "doi": "10.1111/ppe.70227",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a narrative review of meta-analyses, large cohorts, and mechanistic studies through late 2026 to examine how maternal age extremes (under 20 and 35 or older) affect child health from birth through adolescence. Advanced maternal age was strongly linked to chromosomal abnormalities, stillbirth, and metabolic disorders in pregnancy, while adolescent motherhood was associated with preterm birth, low birthweight, and child undernutrition. Critically, the review found that in advantaged settings, children of older mothers often showed better cognitive outcomes \u2014 suggesting that socioeconomic factors shape outcomes as powerfully as biology.",
-      "why_it_matters": "For women navigating decisions about pregnancy timing, understanding that social and biological risks differ by age \u2014 and are not equivalent \u2014 may change how they weigh those decisions.",
-      "caveats": "observational design, narrative review (not systematic), single-author, Mendelian randomization evidence described as sparse, causal interpretation limited",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Reproductive health topic, strong women's focus, but narrative review limits causal claims.",
-      "pitch_angles": [
-        {
-          "publication_type": "Prevention",
-          "headline": "What Your Age at First Pregnancy Actually Means for Your Baby's Health",
-          "hook": "New research suggests that being an older mom may carry cognitive advantages for children in higher-income settings \u2014 but the biological risks are real and differ sharply from those facing teen mothers.",
-          "pitch_angle": "A major review finds that maternal age extremes carry very different risks \u2014 biological for older moms, social for younger ones \u2014 challenging the idea that there is one 'ideal' age to have a baby. The finding that cognitive outcomes can be better for children of older mothers in advantaged settings adds nuance to longstanding medical messaging."
-        },
-        {
-          "publication_type": "Well+Good",
-          "headline": "The Science of When to Have Kids Is More Complicated Than Your OB Might Let On",
-          "hook": "A sweeping new review finds that the risks of teen and 40-something motherhood are shaped as much by zip code and socioeconomic status as by biology.",
-          "pitch_angle": "Researchers synthesizing decades of data found that outcomes for children born to mothers at age extremes depend heavily on social circumstances, not just physiology \u2014 a finding that pushes back on one-size-fits-all fertility counseling. The takeaway for wellness-minded women: the conversation about pregnancy timing needs to include economic and social support, not just age cutoffs."
-        }
-      ],
-      "run_date": "2026-12-15",
-      "category": "Womens Health & Reproduction",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
       "pmid": "43166682",
       "headline": "Diabetes Deaths Among Women of Reproductive Age Are Rising in Brazil \u2014 and Income Inequality Is a Key Driver",
       "journal": "Diabetes Research and Clinical Practice",
@@ -660,60 +1218,6 @@
       ],
       "run_date": "2026-12-15",
       "category": "Nutritional Sciences",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43186497",
-      "headline": "Scientists identify a new molecular switch that may help endometriosis lesions grow and spread",
-      "journal": "Journal of Reproductive Immunology",
-      "pubdate": "2026 Dec 10",
-      "doi": "10.1016/j.jri.2026.105177",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers identified a circular RNA (hsa_circ_0078017) that was significantly upregulated in ectopic endometrial tissue from women with endometriosis, while a micro-RNA called miR-143-5p was downregulated. Using cell-based assays and a mouse model, the team found that this circular RNA promotes cell proliferation, migration, and invasion while suppressing cell death by sponging miR-143-5p and thereby increasing HIF-1\u03b1 expression; in mice, boosting miR-143-5p reduced lesion development. The study used clinical endometrial samples to confirm expression patterns but functional work was conducted in cell cultures and a murine model.",
-      "why_it_matters": "Endometriosis affects roughly 1 in 10 women of reproductive age and has no cure; identifying a specific molecular pathway driving lesion growth could eventually point toward more targeted, non-hormonal treatment strategies.",
-      "caveats": "small sample (clinical sample size for expression analysis not specified), animal or cell study (functional assays in vitro and murine model), single-center, findings require validation in larger human cohorts before clinical relevance can be assessed",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Women-specific condition and novel mechanism; primarily cell/animal work limits translational weight.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good / Health.com",
-          "headline": "Researchers Found a New Molecular 'Switch' That Helps Endometriosis Spread \u2014 And a Way to Turn It Off in Mice",
-          "hook": "Early-stage research has identified a circular RNA that appears to act like a volume knob for endometriosis growth \u2014 and flipping it in the opposite direction shrank lesions in a mouse model.",
-          "pitch_angle": "Scientists found that a specific circular RNA is elevated in endometriosis tissue and appears to drive the proliferation and invasion of endometrial cells by silencing a protective micro-RNA; in mice, restoring that micro-RNA reduced lesion growth, suggesting this pathway could become a future target for therapies that go beyond current hormonal options \u2014 though human clinical research is still needed."
-        }
-      ],
-      "run_date": "2026-12-15",
-      "category": "Womens Health & Reproduction",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43160567",
-      "headline": "Suicide risk tools may be harder to use in real clinical settings than researchers assume",
-      "journal": "Journal of Affective Disorders",
-      "pubdate": "2026 Dec 9",
-      "doi": "10.1016/j.jad.2026.122854",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers at Florida Atlantic University examined clinical and public health challenges in applying suicide-related measurement tools in real-world settings. The study appears to be a commentary or review rather than an empirical study with a defined participant sample \u2014 no N or population details are provided in the abstract. The authors highlight gaps between how suicide risk measures are designed and how they function in clinical and public health practice.",
-      "why_it_matters": "Women experience elevated rates of suicidal ideation and non-fatal attempts, making accurate, clinically usable suicide risk tools especially critical for their care.",
-      "caveats": "no sex-disaggregated data, observational design, no primary data or sample size reported \u2014 appears to be commentary/review",
-      "fact_check_note": "Abstract does not confirm study design, sample size, or population \u2014 described as a clinical/public health challenges paper with no empirical data reported. All summary claims reflect this uncertainty.",
-      "relevance_score": 4,
-      "relevance_score_reason": "Tangentially relevant to women's mental health; no primary data or female-specific analysis.",
-      "pitch_angles": [
-        {
-          "publication_type": "General health",
-          "headline": "The Suicide Risk Screening Tools Doctors Use May Not Work as Well as We Think",
-          "hook": "Clinicians rely on standardized suicide risk measures every day \u2014 but researchers say those tools face real-world challenges that rarely get discussed.",
-          "pitch_angle": "A new paper flags the gap between how suicide screening tools are designed and how they actually perform in clinical and public health settings, raising questions about whether women \u2014 who are more likely to seek mental health care and report suicidal ideation \u2014 are being accurately assessed."
-        }
-      ],
-      "run_date": "2026-12-14",
-      "category": "Psychiatry",
       "chunk": "1/2",
       "status": "new"
     },
@@ -1124,33 +1628,6 @@
           "headline": "Why Diabetes-Related Foot Wounds Are So Hard to Heal \u2014 and What Scientists Are Trying Next",
           "hook": "More than 6% of people with diabetes develop foot ulcers, yet treatments have barely improved in decades.",
           "pitch_angle": "A new review explains why diabetic foot ulcers are so stubbornly difficult to treat \u2014 from immune dysfunction to nerve damage \u2014 and what emerging therapies, including regenerative cell treatments and RNA-based approaches, may finally change that picture."
-        }
-      ],
-      "run_date": "2026-12-14",
-      "category": "Endocrinology & Metabolism",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43168128",
-      "headline": "CGM may reveal hidden blood sugar clues in children at genetic risk for type 1 diabetes \u2014 even before diagnosis",
-      "journal": "Diabetes, Obesity & Metabolism",
-      "pubdate": "2026 Dec 10",
-      "doi": "10.1111/dom.71582",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "This study from the Australian ENDIA cohort examined continuous glucose monitoring (CGM) metrics in children who carry a persistent single islet autoantibody and have a first-degree relative with type 1 diabetes \u2014 a population considered at elevated risk. No abstract body text was available beyond the author list and DOI; study design, sample size, and specific findings cannot be verified from the provided record.",
-      "why_it_matters": "Early CGM monitoring in at-risk children \u2014 including daughters of mothers with type 1 diabetes \u2014 could potentially help identify those progressing toward clinical disease before symptoms appear.",
-      "caveats": "Abstract not available for full verification \u2014 summary based on title and partial metadata only; no sex-disaggregated data confirmed",
-      "fact_check_note": "Full abstract was not provided in the input; summary and findings are inferred from title and study group metadata only. All claims should be verified against the full published text before pitching.",
-      "relevance_score": 4,
-      "relevance_score_reason": "Pediatric type 1 diabetes risk screening; abstract unavailable for full verification.",
-      "pitch_angles": [
-        {
-          "publication_type": "Prevention / Good Housekeeping",
-          "headline": "Could a Continuous Glucose Monitor Catch Type 1 Diabetes in Kids Before It Starts?",
-          "hook": "New research from Australia suggests CGM devices may reveal early blood sugar changes in children who have a family history of type 1 diabetes, even before any diagnosis.",
-          "pitch_angle": "Scientists studied children with both a genetic autoantibody marker and a type 1 diabetic parent \u2014 using CGM to look for subtle glucose patterns that could signal early disease progression. For parents managing their own type 1 diabetes, the research raises the possibility that closer monitoring of at-risk children could lead to earlier intervention."
         }
       ],
       "run_date": "2026-12-14",
