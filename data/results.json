@@ -1,39 +1,756 @@
 {
-  "last_updated": "2026-12-17T16:28:56.139048+00:00",
-  "total_studies": 1584,
-  "new_this_run": 11,
+  "last_updated": "2026-12-18T16:15:36.322564+00:00",
+  "total_studies": 1598,
+  "new_this_run": 14,
   "studies": [
     {
       "pmid": "43173390",
-      "headline": "Women heading into IVF who have anxiety or depression may also have lower ovarian reserve, study finds",
+      "headline": "Anxiety and depression may be linked to lower egg reserve in women starting IVF",
       "journal": "Gynecological Endocrinology",
       "pubdate": "2026 Dec 31",
       "doi": "10.1080/09513590.2026.2773278",
+      "groundbreaking": "Relevant women's health finding / Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This single-center cross-sectional study recruited 152 women in China undergoing their first IVF/ICSI cycle and assessed anxiety and depression using the Hospital Anxiety and Depression Scale (HADS), with AMH as the primary ovarian reserve marker. Anxiety symptoms were present in 41.4% of participants, and both anxiety and depression scores were independently and negatively associated with AMH levels after adjusting for age and exercise frequency. Regular exercise was positively associated with AMH, adding a lifestyle dimension to the finding.",
+      "why_it_matters": "The finding suggests that psychological wellbeing before fertility treatment may be connected to ovarian reserve, potentially informing how clinicians prepare women for IVF.",
+      "caveats": "small sample (N<100 is not applicable here \u2014 N=152, but borderline), observational design, single-center, cross-sectional design precludes causal inference, self-reported outcomes, study population limited to one region in China",
+      "fact_check_note": "",
+      "relevance_score": 8,
+      "relevance_score_reason": "Fertility + mental health link in female-only sample; cross-sectional design limits score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good",
+          "headline": "Could Stress Actually Affect Your Egg Count? New IVF Research Raises the Question",
+          "hook": "A new study found that women with higher anxiety and depression scores before starting IVF had lower levels of a key egg-reserve hormone.",
+          "pitch_angle": "Researchers found that anxiety and depressive symptoms were independently associated with lower AMH \u2014 a marker of ovarian reserve \u2014 in women beginning IVF. While causation can't be established, the finding adds to growing conversation about mental wellness as part of fertility preparation."
+        },
+        {
+          "publication_type": "Prevention",
+          "headline": "New Research Links Mental Health to Ovarian Reserve in Women Pursuing IVF",
+          "hook": "Women with more anxiety and depression symptoms before IVF had measurably lower egg-reserve hormone levels, a new study suggests.",
+          "pitch_angle": "The cross-sectional study of 152 women also found that regular exercise was positively linked to AMH levels, pointing to lifestyle factors that fertility patients may want to discuss with their doctors \u2014 though experts caution the design can't confirm cause and effect."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Womens Health & Reproduction",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43207381",
+      "headline": "In the Brazilian Amazon, higher maternal education is linked to child obesity risk \u2014 not protection from it",
+      "journal": "British Journal of Nutrition",
+      "pubdate": "2026 Dec 18",
+      "doi": "10.1017/S0007114526110083",
+      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers used latent profile analysis on a population-based birth cohort of 854 mother-child dyads in the Brazilian Amazon, tracking nutritional indicators at 24 months. Three malnutrition profiles emerged: one marked by child iron deficiency and elevated maternal BMI, one largely healthy reference group, and one with high maternal and child BMI. Counterintuitively, higher maternal schooling was associated with lower odds of iron-deficiency profile membership but higher odds of the overweight profile, while adequate pre-pregnancy BMI and exclusive breastfeeding reduced overweight risk.",
+      "why_it_matters": "These findings suggest that nutrition interventions for mothers and young children in low-resource settings must address both undernutrition and obesity simultaneously, since they can coexist even within the same community.",
+      "caveats": "single-center, observational design, narrow regional population (Brazilian Amazon \u2014 findings may not generalize globally), self-reported or clinic-based feeding data",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Maternal nutrition finding, but highly region-specific with limited direct lifestyle hook for US readership.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention",
+          "headline": "Why More Education Doesn't Always Protect Kids From Obesity in Low-Income Communities",
+          "hook": "A new study found that more-educated mothers in the Amazon were actually more likely to have overweight toddlers \u2014 here's what that means for how we think about nutrition interventions.",
+          "pitch_angle": "Researchers tracking 854 Amazon mother-child pairs found that higher maternal education was linked to child overweight, not protection from it, challenging assumptions about education as a shield against poor nutrition. The findings spotlight the 'double burden' of malnutrition \u2014 where obesity and micronutrient deficiency can co-exist \u2014 and raise questions about how food environments, not just knowledge, shape early childhood health."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43207371",
+      "headline": "First-episode depression may come bundled with obsessive and dissociative symptoms that go unrecognized",
+      "journal": "CNS Spectrums",
+      "pubdate": "2026 Dec 18",
+      "doi": "10.1017/S1092852926101394",
       "groundbreaking": "Relevant women's health finding",
       "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "In a single-center cross-sectional study of 152 women undergoing their first IVF/ICSI cycle in China, researchers measured anxiety and depression symptoms using the Hospital Anxiety and Depression Scale (HADS) and assessed ovarian reserve via AMH, basal FSH, basal estradiol, and antral follicle count. Over 41% of participants showed clinically significant anxiety symptoms. After adjusting for age and exercise frequency, both anxiety and depression scores were independently and negatively associated with AMH levels, a key marker of ovarian reserve.",
-      "why_it_matters": "The finding suggests that psychological wellbeing before fertility treatment may be linked to ovarian reserve, adding new dimension to conversations about mental health support in reproductive care \u2014 though the direction of causation remains unclear.",
-      "caveats": "small sample (N<100 for some subgroups), observational design, single-center, cross-sectional design (no causal inference), geographically limited (single hospital in China), small regular-exercise subgroup limits interpretation",
-      "fact_check_note": "Sample is N=152, which exceeds 100; however the abstract itself flags the small regular-exercise subgroup as a limitation. Anxiety prevalence reported as 41.4% (HADS-A \u2265 8), confirmed against abstract.",
+      "summary": "Researchers conducted a cross-sectional study examining obsessional dissociation in previously untreated patients experiencing their first episode of major depressive disorder. The study assessed associations between this symptom cluster and depression severity, anxiety, obsessions, and insomnia. Results suggested that obsessional dissociation co-occurs meaningfully with other symptom domains in first-episode, treatment-naive MDD, potentially complicating clinical recognition.",
+      "why_it_matters": "Women are diagnosed with major depression at roughly twice the rate of men, so understanding the full symptom picture at first presentation may be especially relevant for how their condition is initially assessed and treated.",
+      "caveats": "observational design, cross-sectional design, no sex-disaggregated data, single-center, abstract provides no sample size",
+      "fact_check_note": "Abstract does not report sample size, sex breakdown, or country of study population; all claims hedged accordingly.",
+      "relevance_score": 4,
+      "relevance_score_reason": "Women's mental health topic fit; undercut by no sex-disaggregated data and minimal abstract detail.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com / General health",
+          "headline": "Your First Depression Diagnosis Might Be Missing These Hidden Symptoms",
+          "hook": "New research suggests that when depression strikes for the first time, obsessive thoughts and dissociative experiences may be part of the package \u2014 and doctors may not be looking for them.",
+          "pitch_angle": "A cross-sectional study found that obsessional dissociation clusters with anxiety, insomnia, and obsessive symptoms in first-episode, never-treated depression. Because women are disproportionately diagnosed with MDD, awareness of this broader symptom picture at first presentation is worth exploring."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Psychiatry",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43206171",
+      "headline": "A new CGM-based method could predict how well diabetes patients respond to a popular drug class \u2014 without extra lab tests",
+      "journal": "Diabetes, Obesity & Metabolism",
+      "pubdate": "2026 Dec 17",
+      "doi": "10.1111/dom.71686",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers analyzed data from 7,993 patients with Type 2 diabetes in China who had concurrent 24-hour continuous glucose monitoring (CGM) profiles and urine glucose measurements to develop a new method for estimating the renal threshold for glucose (RTG) \u2014 the blood sugar level at which the kidneys begin spilling glucose into urine. The team found that CGM-derived time above 250 mg/dL was the strongest predictor of RTG, and that estimates using standard eGFR closely matched those from more complex imaging-based kidney function tests. This simplified RTG estimation could help clinicians predict which patients are most likely to respond to SGLT2 inhibitors, a widely used diabetes drug class.",
+      "why_it_matters": "Women with Type 2 diabetes may benefit from more personalized SGLT2 inhibitor prescribing if clinicians can estimate kidney glucose thresholds using existing CGM data rather than additional invasive tests.",
+      "caveats": "no sex-disaggregated data, single-center, single non-US region (China), observational design",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Large human sample; no sex-disaggregated data; technical diabetes finding with limited direct women's health angle.",
+      "pitch_angles": [
+        {
+          "publication_type": "General health",
+          "headline": "Your Continuous Glucose Monitor Could Soon Help Predict Which Diabetes Drug Will Work Best for You",
+          "hook": "A large study suggests that data already collected by CGM devices could be used to predict how well a person with Type 2 diabetes will respond to one of the most commonly prescribed drug classes.",
+          "pitch_angle": "Researchers analyzing CGM data from nearly 8,000 diabetes patients found a way to estimate the kidney's glucose threshold \u2014 a key factor in how SGLT2 inhibitors work \u2014 without additional testing. If validated, this approach could make diabetes treatment more personalized using technology many patients already wear."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43205985",
+      "headline": "A metabolic enzyme in the heart may protect against chemotherapy-induced heart damage \u2014 mouse study reveals unexpected mechanism",
+      "journal": "Antioxidants & Redox Signaling",
+      "pubdate": "2026 Dec 17",
+      "doi": "10.1177/15230864261516962",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Using a mouse model with heart-specific deletion of the enzyme malic enzyme 1 (ME1), researchers found that ME1 deficiency worsened doxorubicin-induced heart damage and fibrosis without triggering full ferroptotic cell death \u2014 instead producing a 'sublethal ferroptotic stress' that rewired heart cell metabolism via HIF1\u03b1. Supplementing with L-malate or blocking HIF1\u03b1 reversed the metabolic changes and reduced cardiac injury in mice. The findings identify ME1 as a previously unrecognized protective factor against chemotherapy-related cardiomyopathy.",
+      "why_it_matters": "Doxorubicin is widely used to treat breast cancer, and cardiotoxicity is a leading long-term concern for women survivors \u2014 this early-stage research may point toward future strategies to protect the heart during chemotherapy.",
+      "caveats": "animal or cell study",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Animal study only; relevant to breast cancer cardiotoxicity but no human data yet.",
+      "pitch_angles": [
+        {
+          "publication_type": "General health",
+          "headline": "Scientists Found a Heart-Protecting Enzyme That Could Help Women Survive Chemo With Less Cardiac Damage",
+          "hook": "A mouse study found that a little-known metabolic enzyme in the heart may shield it from the damaging effects of a chemotherapy drug widely used in breast cancer treatment.",
+          "pitch_angle": "Researchers discovered that mice lacking the enzyme ME1 in heart tissue suffered worse cardiac damage after receiving doxorubicin \u2014 a common breast cancer drug \u2014 and that restoring the metabolic pathway reversed the injury. While this is early animal research, it may lay groundwork for future therapies aimed at protecting the heart in women undergoing chemotherapy."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43205650",
+      "headline": "Prebiotics in baby formula may not do what the label implies \u2014 a large meta-analysis finds little benefit for infant growth or sleep",
+      "journal": "Advances in Nutrition",
+      "pubdate": "2026 Dec 17",
+      "doi": "10.1016/j.advnut.2026.100796",
+      "groundbreaking": "Counterintuitive finding / First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a systematic review and meta-analysis of 53 randomized controlled trials involving 9,533 infants and toddlers aged 0\u201336 months to evaluate the effects of oligosaccharide (prebiotic) supplementation added to infant formula and young child foods. High-certainty evidence found no effect on length, and moderate-certainty evidence found no meaningful effect on weight z-score, head circumference, BMI, dietary intake, or sleep outcomes. The only consistent bowel-related finding was a reduction in fecal pH, but whether this translates to any long-term health benefit remains unclear.",
+      "why_it_matters": "For new and expecting mothers navigating a crowded infant formula market where prebiotic-enriched products command premium prices and health claims, this large meta-analysis suggests those added oligosaccharides may not deliver the growth or sleep benefits often implied.",
+      "caveats": "observational outcomes in some included trials, variable study quality, insufficient sleep data for meta-analysis, clinical significance of fecal pH change unknown",
+      "fact_check_note": "",
+      "relevance_score": 8,
+      "relevance_score_reason": "Large RCT meta-analysis, counterintuitive finding, strong relevance for new mothers' infant feeding decisions.",
+      "pitch_angles": [
+        {
+          "publication_type": "Parents-adjacent / Good Housekeeping / Prevention",
+          "headline": "You're Probably Paying Extra for Prebiotics in Baby Formula \u2014 A Major Study Says They May Not Help",
+          "hook": "A meta-analysis of more than 9,500 infants found that prebiotic-enriched formulas showed no clear benefit for growth, feeding, or sleep compared to standard formula.",
+          "pitch_angle": "Despite widespread marketing claims, oligosaccharide supplements added to infant formula and toddler foods did not meaningfully improve growth, caloric intake, or sleep outcomes across 53 randomized trials. For parents already overwhelmed by formula choices and costs, this high-certainty evidence suggests the prebiotic premium may not be worth it."
+        },
+        {
+          "publication_type": "Well+Good / Health.com",
+          "headline": "The 'Gut-Healthy' Baby Formula Trend Doesn't Have the Science to Back It Up, New Meta-Analysis Finds",
+          "hook": "Prebiotics are everywhere in infant nutrition products \u2014 but a sweeping new review of clinical trials found they don't appear to help babies grow better, eat more, or sleep longer.",
+          "pitch_angle": "Oligosaccharides are added to infant formula and toddler foods with the promise of microbiome and growth benefits, but the largest meta-analysis to date found high-certainty evidence of no effect on length and no meaningful impact on weight, head circumference, or sleep. The findings are a reality check for a booming market in 'gut-healthy' baby products."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43202888",
+      "headline": "Adding a first-trimester anomaly scan shifts pregnancy terminations to earlier, safer gestational ages",
+      "journal": "Prenatal Diagnosis",
+      "pubdate": "2026 Dec 17",
+      "doi": "10.1002/pd.70334",
+      "groundbreaking": "Relevant women's health finding / First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This retrospective cohort study at Amsterdam UMC compared 4,361 pregnancies referred for advanced ultrasound before and after implementation of a first-trimester anomaly scan (FTAS), examining referral timing, gestational age at diagnosis, and pregnancy outcomes. While overall median gestational age at referral did not change significantly, FTAS-driven referrals increased to 13.9% of cases post-implementation, and earlier detection was achieved for facial, spinal, cardiac, and limb anomalies. Terminations of pregnancy occurring at or after 20 weeks dropped from 50.9% to 37.5%, while those occurring between 16 and 20 weeks rose from 6.1% to 19.9%.",
+      "why_it_matters": "Earlier detection of fetal anomalies gives pregnant women more time and more options when facing difficult pregnancy decisions, potentially reducing the medical and emotional burden of later terminations.",
+      "caveats": "observational design, single-center, retrospective cohort, Netherlands-specific screening protocol context",
+      "fact_check_note": "",
       "relevance_score": 7,
-      "relevance_score_reason": "Reproductive health and fertility topic; cross-sectional design and single center limit causal claims.",
+      "relevance_score_reason": "Strong reproductive health relevance; single-center retrospective design limits generalizability.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com",
+          "headline": "An Earlier Pregnancy Ultrasound Is Changing When \u2014 and How \u2014 Women Learn About Fetal Anomalies",
+          "hook": "A new study found that adding a first-trimester anomaly scan shifted the majority of terminations to earlier, safer gestational windows.",
+          "pitch_angle": "When a Dutch hospital introduced a detailed first-trimester scan, far fewer terminations for fetal anomalies occurred after 20 weeks \u2014 a finding that speaks directly to ongoing debates about pregnancy care access and the importance of early screening options for women."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Womens Health & Reproduction",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43205648",
+      "headline": "A minimally invasive nipple-sparing mastectomy technique reaches surgical proficiency faster than expected \u2014 with a complication rate surgeons should know",
+      "journal": "Journal of Gynecology Obstetrics and Human Reproduction",
+      "pubdate": "2026 Dec 17",
+      "doi": "10.1016/j.jogoh.2026.103356",
+      "groundbreaking": "First-in-class human study / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers at Montpellier University Hospital conducted a single-surgeon, single-center retrospective study of 43 prophylactic endoscopic nipple-sparing mastectomies (E-NSM) with immediate implant reconstruction performed in 20 patients between 2018 and 2024. Surgical competency was achieved after the 17th procedure by standard CUSUM analysis, and operative time decreased significantly with experience. At one-month follow-up, the major complication rate was 18% and minor complication rate was 9%.",
+      "why_it_matters": "Early data suggest this less invasive, lower-cost alternative to robotic nipple-sparing mastectomy has a relatively short learning curve, which could matter to women at high genetic risk \u2014 such as BRCA carriers \u2014 who are considering prophylactic surgery.",
+      "caveats": "small sample (N<100), single-center, single-surgeon, retrospective design, short follow-up, no long-term oncologic or patient-reported outcome data",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Women-specific surgical procedure; small sample and single-surgeon limit generalizability.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention / Good Housekeeping",
+          "headline": "A New Minimally Invasive Mastectomy Technique Is Showing Promise \u2014 What Women at High Breast Cancer Risk Should Know",
+          "hook": "Surgeons reached proficiency in a new endoscopic nipple-sparing mastectomy technique faster than expected, raising hopes for broader access to a less invasive option.",
+          "pitch_angle": "An early French study found that endoscopic nipple-sparing mastectomy \u2014 a minimally invasive alternative to conventional or robotic surgery \u2014 had a relatively quick learning curve, with surgeons reaching competency by their 17th procedure. For women at high genetic risk weighing prophylactic mastectomy options, the technique may eventually offer a more accessible and less costly path, though the 18% major complication rate at one month underscores that this is still early-stage evidence."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Womens Health & Reproduction",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43200570",
+      "headline": "A new oral psychedelic produces mild effects with no cognitive impairment in first human trial",
+      "journal": "Journal of Psychopharmacology (Oxford, England)",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1177/02698811261510977",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a first-in-human, randomized, double-blind, placebo-controlled single-ascending-dose study of MSD-001 (5-MeO-MiPT), an oral tryptamine psychedelic, in 47 healthy adults stratified by a liver-enzyme genetic variant (CYP2D6 phenotype). Single oral doses from 0.5 to 10 mg were found to be safe and well tolerated, with side effects described as mild and transient. At the higher doses (6\u201310 mg), participants experienced mild visual effects and positive affect without detectable sedation or cognitive impairment.",
+      "why_it_matters": "Early safety data on this new psychedelic class may be relevant to women considering future psychedelic-assisted therapy trials, given known sex differences in CYP2D6 metabolism.",
+      "caveats": "small sample (N<100), single-center, short follow-up, no sex-disaggregated data",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "First-in-human psychedelic data; no female-specific analysis limits women's health relevance.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good",
+          "headline": "A New Psychedelic Drug Just Passed Its First Human Safety Test \u2014 Here's What That Means",
+          "hook": "A newly tested oral psychedelic produced positive mood effects without cognitive impairment in its first-ever human trial.",
+          "pitch_angle": "Researchers found MSD-001 was safe and well tolerated at all tested doses, suggesting a potentially milder psychedelic option for future therapeutic use. For women interested in emerging mental health treatments, early safety data like this sets the stage for the next wave of psychedelic therapy research."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Psychiatry",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43197143",
+      "headline": "Growth hormone deficiency quietly amplifies cortisol's effects in the body \u2014 and treating it reversed metabolic damage in a small study",
+      "journal": "Endocrine",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1007/s12020-026-04813-2",
+      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a cross-sectional and longitudinal study at a single Chinese center, researchers compared 30 patients with secondary adrenal insufficiency plus growth hormone deficiency (SAI+GHD), 20 patients with primary adrenal insufficiency, and 20 healthy controls, measuring an enzyme called 11\u03b2-HSD1 that converts inactive cortisone to active cortisol in tissues. Patients with SAI+GHD had significantly higher 11\u03b2-HSD1 activity \u2014 meaning their tissues were exposed to more cortisol than their replacement dose would suggest \u2014 along with worse metabolic markers including higher BMI, triglycerides, and abdominal fat. After growth hormone replacement therapy, 11\u03b2-HSD1 activity dropped significantly and metabolic markers improved, suggesting GH deficiency was silently amplifying glucocorticoid effects in tissues.",
+      "why_it_matters": "Women with adrenal insufficiency who also have growth hormone deficiency may be experiencing cortisol overexposure at the tissue level even on standard replacement doses \u2014 a finding that could explain persistent weight gain and metabolic problems in this group.",
+      "caveats": "small sample (N<100), single-center, observational design, single non-US region (China)",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Counterintuitive hormonal finding; relevant to women on steroid replacement; small sample limits confidence.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention",
+          "headline": "If You Have Adrenal Insufficiency and Growth Hormone Deficiency, Your Body May Be Getting More Cortisol Than Your Prescription Says",
+          "hook": "A new study found that patients with both adrenal insufficiency and growth hormone deficiency had significantly higher tissue-level cortisol activity than their replacement dose alone would predict \u2014 and treating the growth hormone deficiency reversed the effect.",
+          "pitch_angle": "Researchers found that an enzyme called 11\u03b2-HSD1 \u2014 which converts inactive cortisol precursors into active cortisol inside tissues \u2014 was dramatically more active in patients who had both adrenal and growth hormone deficiencies. This may explain why some women on standard cortisol replacement still experience weight gain, belly fat, and metabolic problems, and suggests that treating underlying growth hormone deficiency could be part of the solution."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43199506",
+      "headline": "Eating more omega-3s may make cancer immunotherapy work better \u2014 here's the immune mechanism researchers found",
+      "journal": "Nature Metabolism",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1038/s42255-026-01674-x",
+      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers investigated how dietary fat composition affects the immune cells (dendritic cells) that activate the body's cancer-fighting response, using mouse models including metastatic ovarian cancer. They found that an omega-6-rich diet impaired dendritic cell survival and antigen presentation by suppressing a key antioxidant pathway (NRF2) and promoting ferroptotic cell death, while an omega-3-rich diet preserved dendritic cell function. In ovarian cancer mouse models, omega-3 dietary conditioning enhanced the effectiveness of adoptive DC therapy after cisplatin treatment, and also potentiated PD-1 checkpoint blockade in lung cancer models.",
+      "why_it_matters": "Early evidence suggests the balance of omega-3 versus omega-6 fats in a woman's diet may influence how well her immune system responds to ovarian cancer treatments \u2014 a finding with potentially significant implications given ovarian cancer's poor prognosis.",
+      "caveats": "animal or cell study, no human data, single research group",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Ovarian cancer relevance for women; mechanistically novel; animal study only limits score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Allure",
+          "headline": "Could the Fats You Eat Actually Change How Well Your Body Fights Cancer?",
+          "hook": "New research suggests omega-3-rich diets may supercharge the immune cells that help cancer therapies work \u2014 including in ovarian cancer.",
+          "pitch_angle": "Scientists found that dietary omega-3 fats preserved the function of key immune cells in mouse models of ovarian and lung cancer, while omega-6-heavy diets appeared to impair them; though this is early preclinical research, it adds a compelling biological reason why the omega-3/omega-6 ratio in your diet may matter beyond heart health."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43198875",
+      "headline": "Does weedkiller disrupt your hormones by changing gut bacteria? Science says: not yet proven",
+      "journal": "Food and Chemical Toxicology",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1016/j.fct.2026.116565",
+      "groundbreaking": "Counterintuitive finding / Overturns prior research",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This critical narrative review evaluated existing evidence \u2014 from lab, animal, and limited human studies \u2014 linking glyphosate and glyphosate-based herbicides to gut microbiome disruption and potential hormonal effects via the estrobolome (gut bacteria involved in estrogen recycling). The authors found that the most available adult human study actually associated glyphosate excretion with higher, not lower, gut microbial diversity. They concluded that while experimental evidence supports biological plausibility, current human evidence does not establish clinically relevant microbiome-mediated harm, and the estrobolome link remains a hypothesis rather than a demonstrated adverse pathway.",
+      "why_it_matters": "Fears that glyphosate disrupts the gut's estrogen-regulating bacteria \u2014 and therefore women's hormonal health \u2014 are circulating widely, but this review found the human evidence to support that claim is currently insufficient.",
+      "caveats": "narrative review (not systematic), sparse human data, no randomized trials, animal and cell study data included, no sex-disaggregated analysis in cited human studies",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Counterintuitive finding on a high-interest women's health topic; limited by lack of robust human data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / The Cut",
+          "headline": "The 'Glyphosate Destroys Your Gut Hormones' Claim Is Everywhere \u2014 Here's What the Science Actually Says",
+          "hook": "A major review found that the most available human study on glyphosate actually linked it to greater gut microbial diversity \u2014 the opposite of what's widely claimed online.",
+          "pitch_angle": "Despite viral wellness narratives warning that the common herbicide glyphosate disrupts the gut bacteria responsible for cycling estrogen, a new critical review found that human evidence for this claim is thin and mixed. Researchers say the estrobolome-glyphosate connection is a research hypothesis worth studying \u2014 not an established health risk \u2014 which matters for women parsing conflicting advice about organic food and hormonal health."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43197951",
+      "headline": "Scratched cast iron pans may release far more iron into food than you'd expect, lab tests suggest",
+      "journal": "Food Additives & Contaminants: Part A",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1080/19440049.2026.2773067",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Brazilian researchers tested five types of frying pans \u2014 stainless steel, aluminum, cast iron, PTFE-coated aluminum, and ceramic-coated aluminum \u2014 for metal migration under regulatory and wear (abrasion) conditions using standardized acid and water simulants. After abrasion, cast iron pans released approximately 6,160 mg of iron per kilogram of simulant during the third migration cycle, while uncoated aluminum released up to 26.8 mg/kg of aluminum. The authors cautioned that these laboratory simulant results represent conservative worst-case scenarios and should not be directly equated to real-world dietary exposure from home cooking.",
+      "why_it_matters": "For women of reproductive age monitoring iron intake \u2014 including those with iron-deficiency anemia or hemochromatosis \u2014 understanding how much iron their cookware may add to food, especially from worn pans, is a practically relevant, underexplored piece of the dietary puzzle.",
+      "caveats": "small sample (N<100), single-center, Brazil-specific regulatory context, laboratory simulants not equivalent to food, results not from independent commercial replicates, no human dietary exposure measured",
+      "fact_check_note": "The abstract explicitly states these results should not be interpreted as habitual dietary exposure; any coverage must reflect this important limitation.",
+      "relevance_score": 5,
+      "relevance_score_reason": "Practical women's health hook on cookware safety; heavily limited by lab-only design and no human data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com / Good Housekeeping",
+          "headline": "Is Your Old Cast Iron Pan Leaching Surprising Amounts of Iron Into Your Food?",
+          "hook": "Lab tests found that scratched cast iron pans released dramatically more iron into acidic simulants than any other cookware material tested.",
+          "pitch_angle": "A new study found that worn or scratched cast iron cookware released far higher levels of iron under laboratory conditions than stainless steel, aluminum, or coated pans \u2014 a nuanced finding for women managing iron levels through diet. Experts caution that lab simulants don't directly mirror cooking, but the results highlight why cookware condition and material matter more than most people realize."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43200566",
+      "headline": "Latina women start breastfeeding at high rates \u2014 then cultural and structural barriers push them toward formula",
+      "journal": "Journal of Midwifery & Women's Health",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1111/jmwh.70209",
+      "groundbreaking": "Relevant women's health finding / Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This qualitative study used four focus groups with 24 Latina women in the United States who had given birth in the previous year to explore cultural barriers to exclusive breastfeeding, a gap given that Latinas initiate breastfeeding at above-average rates but have disproportionately low exclusive breastfeeding rates. Six barrier themes emerged, including the belief that a chunkier baby signals health (supporting formula supplementation), concerns about insufficient milk supply, formula being seen as beneficial, returning to work, and discomfort breastfeeding in public. Data were collected via Zoom and analyzed using qualitative content analysis.",
+      "why_it_matters": "Understanding the specific cultural beliefs that drive early formula supplementation among Latina women in the US could help clinicians and policymakers design more culturally responsive lactation support that addresses a documented maternal-child health disparity.",
+      "caveats": "small sample (N=24), qualitative design, self-reported outcomes, convenience and social media sampling, may not represent all Latina subgroups or regions",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Clear health equity and postpartum angle for US Latina women; small qualitative sample.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com",
+          "headline": "Latina Moms Start Breastfeeding at High Rates. Why Do So Many Stop Early?",
+          "hook": "A new qualitative study uncovered the specific cultural beliefs \u2014 including the idea that a chubbier baby is a healthier baby \u2014 that push Latina women away from exclusive breastfeeding.",
+          "pitch_angle": "Researchers found that six deeply held cultural and structural barriers, from worries about milk supply to workplace pressures, explain why Latinas' high breastfeeding initiation rates don't translate into exclusive breastfeeding \u2014 findings that could reshape culturally tailored maternal care."
+        },
+        {
+          "publication_type": "Well+Good",
+          "headline": "The 'Chunky Baby Is a Healthy Baby' Belief and 5 Other Reasons Latina Moms Shift Away From Exclusive Breastfeeding",
+          "hook": "A new focus-group study with Latina mothers identified six cultural and structural barriers driving early formula supplementation \u2014 even among women who intended to exclusively breastfeed.",
+          "pitch_angle": "From family pressure rooted in the idea that formula-fed babies look healthier, to a lack of public breastfeeding support, the study maps the specific pressures Latina women navigate \u2014 and points to where culturally responsive care could make a real difference."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Womens Health & Reproduction",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43187795",
+      "headline": "Brain scans reveal distinct reward-circuit patterns that could tell two types of depression apart",
+      "journal": "European Archives of Psychiatry and Clinical Neuroscience",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1007/s00406-026-02457-x",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Using resting-state fMRI, researchers examined reward-network brain connectivity in 31 patients with melancholic major depressive disorder (MDD), 28 with non-melancholic MDD, and 32 healthy controls \u2014 all first-episode, drug-na\u00efve \u2014 recruited from hospitals in China. Melancholic MDD patients showed reduced connectivity between the left prefrontal cortex and left striatum and increased connectivity between the right prefrontal cortex and the right temporal lobe compared to the non-melancholic group. These connectivity patterns distinguished the two depression subtypes with roughly 74\u201378% accuracy on ROC analysis.",
+      "why_it_matters": "Because women are diagnosed with MDD at nearly twice the rate of men and melancholic depression often requires different treatment, brain-based biomarkers that can distinguish subtypes early could eventually improve how women's depression is diagnosed and treated.",
+      "caveats": "small sample (N<100), single-center, observational design, no sex-disaggregated data, study population in China",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Depression highly relevant to women; small mixed-sex sample with no female-specific analysis limits score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com",
+          "headline": "Your Brain Scans Could Soon Reveal Which Type of Depression You Have",
+          "hook": "New research suggests brain imaging may be able to tell two major subtypes of depression apart \u2014 a step toward more personalized treatment.",
+          "pitch_angle": "Scientists found that people with melancholic depression show a distinct pattern of brain connectivity in reward circuits compared to those with non-melancholic depression, even before any medication is started. For the millions of women living with treatment-resistant or misdiagnosed depression, findings like this hint at a future where brain biology, not just symptoms, guides care."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Psychiatry",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43189223",
+      "headline": "Cancer survivors with intellectual disabilities say they were left out of their own care \u2014 and barely understood what was happening",
+      "journal": "Journal of Intellectual & Developmental Disability",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.3109/13668250.2026.2762416",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This scoping review and thematic synthesis searched four major databases and identified 12 studies reporting first-person accounts from adults with intellectual disabilities who had experienced cancer, synthesizing the perspectives of 24 individuals. Three themes emerged: wanting to be meaningfully included in care decisions, wanting space to express authentic emotions, and needing tailored medical and social support. Participants across studies described confusion about medical communication and a sense of exclusion from their own treatment process.",
+      "why_it_matters": "Women with intellectual disabilities face compounding health inequities \u2014 including higher rates of certain cancers and lower rates of cancer screening \u2014 making their inclusion in survivorship research and care planning a pressing equity issue.",
+      "caveats": "small sample (N<100), observational design, scoping review (not systematic review), self-reported outcomes",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Important health equity finding; very small synthesized sample and no sex-disaggregated data limit score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Good Housekeeping",
+          "headline": "Cancer Patients With Intellectual Disabilities Say They Can't Understand Their Doctors \u2014 And No One Is Listening",
+          "hook": "Adults with intellectual disabilities who survived cancer say they were routinely excluded from decisions about their own care and left confused by medical jargon.",
+          "pitch_angle": "A new review of first-person accounts found that cancer survivors with intellectual disabilities overwhelmingly want to be included in their care, understood emotionally, and given support tailored to their needs \u2014 but rarely receive any of these things. The finding puts a human face on a persistent health equity gap that affects a vulnerable population often overlooked in cancer survivorship research."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Psychiatry",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43191352",
+      "headline": "Skipping the ultrasound before a first-trimester abortion may be just as safe \u2014 and gets women care a week sooner",
+      "journal": "Acta Obstetricia et Gynecologica Scandinavica",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1111/aogs.70402",
+      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers at Helsinki University Hospital compared outcomes for 1,439 women seeking first-trimester medical abortion: 699 received standard care with pre-abortion ultrasound (2024 cohort) and 740 were assessed by structured interview only without ultrasound (2025 cohort). Women screened by interview alone had a higher complete abortion rate (95.0% vs. 88.8%), fewer complications (5.0% vs. 11.2%), and received care nearly nine days earlier on average. Rates of serious adverse events including ectopic pregnancy and emergency surgery did not differ significantly, though two of four ectopic pregnancies in the interview-only group required emergency surgery after tubal rupture.",
+      "why_it_matters": "These findings suggest that a structured interview-based screening model could reduce barriers to timely abortion care without increasing serious risk for women who qualify under established decision criteria.",
+      "caveats": "observational design, single-center, retrospective, Nordic public health system context may limit generalizability, slightly higher ongoing pregnancy rate in interview-only group",
+      "fact_check_note": "",
+      "relevance_score": 8,
+      "relevance_score_reason": "Directly relevant reproductive health finding; large female-only sample; counterintuitive; clean comparative design.",
       "pitch_angles": [
         {
           "publication_type": "Well+Good / Health.com",
-          "headline": "Could Stress Before IVF Be Linked to Lower Egg Supply? A New Study Raises the Question",
-          "hook": "A new study found that women with higher anxiety and depression symptoms before starting IVF had significantly lower levels of AMH \u2014 a key marker of ovarian reserve.",
-          "pitch_angle": "Researchers studying over 150 women at a fertility clinic found that both anxiety and depressive symptoms were independently associated with lower egg reserve, even after accounting for age and exercise habits. The study can't prove that stress causes lower ovarian reserve \u2014 it may be the other way around \u2014 but it adds urgency to calls for mental health support as a standard part of fertility care."
+          "headline": "Skipping the Pre-Abortion Ultrasound Could Actually Mean Safer, Faster Care \u2014 Here's What New Research Found",
+          "hook": "A structured phone and in-person interview got women to abortion care nearly nine days sooner than the traditional ultrasound-first approach \u2014 with fewer complications.",
+          "pitch_angle": "A Finnish hospital study found that women screened by interview rather than routine ultrasound before a first-trimester medical abortion had higher success rates and fewer complications, while getting care significantly earlier. The finding challenges the assumption that ultrasound is always necessary upfront, with implications for access and timeliness of care."
         },
         {
-          "publication_type": "Shape / Allure",
-          "headline": "New Research Links Anxiety and Depression to Lower Ovarian Reserve in Women Pursuing IVF",
-          "hook": "More than 4 in 10 women starting IVF showed clinically significant anxiety \u2014 and those women also tended to have lower levels of a key fertility hormone.",
-          "pitch_angle": "A study of women beginning their first IVF cycle found that anxiety and depression scores were negatively linked to AMH, a hormone used to gauge ovarian reserve, independent of age. Experts say this doesn't mean stress is draining your egg supply, but it does highlight how mental and reproductive health are deeply intertwined."
+          "publication_type": "The Cut",
+          "headline": "New Research Suggests Routine Pre-Abortion Ultrasounds May Not Be Necessary \u2014 and Skipping Them Gets Care to Women Faster",
+          "hook": "Women who skipped the standard pre-abortion ultrasound and were assessed by structured interview instead got care about nine days earlier and had better outcomes in a new study.",
+          "pitch_angle": "At a time when abortion access and logistical barriers are under intense scrutiny, a large Finnish study found that eliminating routine ultrasound before first-trimester medical abortion was both safe and more efficient. The research adds evidence to ongoing debates about which pre-procedure steps are medically necessary versus procedurally conventional."
         }
       ],
-      "run_date": "2026-12-17",
+      "run_date": "2026-12-18",
+      "category": "Womens Health & Reproduction",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43189087",
+      "headline": "A rare ovarian tumor that causes unexpected bleeding and hormonal changes is being diagnosed in women across all life stages \u2014 here's what clinicians are missing",
+      "journal": "International Journal of Gynaecology and Obstetrics",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1002/ijgo.71539",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers at AIIMS Nagpur, India conducted a retrospective case series of eight women diagnosed with ovarian granulosa cell tumors (GCTs) at a tertiary care center between 2021 and 2023, including six adult GCTs (four postmenopausal, one perimenopausal, one younger) and two juvenile GCTs. Common presentations included postmenopausal bleeding, heavy menstrual bleeding, and abdominal pain or mass; all four postmenopausal cases showed endometrial simple hyperplasia without atypia. The study emphasizes that tumor stage is the key prognostic factor and that endometrial biopsy is essential to rule out concurrent endometrial carcinoma.",
+      "why_it_matters": "Because granulosa cell tumors produce estrogen and can cause abnormal uterine bleeding at any reproductive stage, awareness of their presentation \u2014 particularly the link to endometrial changes \u2014 could support earlier diagnosis in women who might otherwise be evaluated only for more common causes of bleeding.",
+      "caveats": "small sample (N<100), single-center, retrospective, observational design, single country (India)",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Women-specific rare cancer; very small case series limits broader applicability.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention / Health.com",
+          "headline": "This Rare Ovarian Tumor Can Cause Abnormal Bleeding at Any Age \u2014 and It's Often Mistaken for Something Else",
+          "hook": "Ovarian granulosa cell tumors produce estrogen and can trigger postmenopausal bleeding, heavy periods, or even hormonal changes that mimic other conditions \u2014 making them easy to overlook.",
+          "pitch_angle": "A small Indian case series highlights that granulosa cell tumors \u2014 a rare but estrogen-secreting ovarian cancer \u2014 can appear across all life stages, from young women to postmenopausal, often masquerading as more common hormonal conditions. Experts stress that any unexplained abnormal bleeding warrants thorough evaluation, including an endometrial biopsy, since these tumors can simultaneously cause endometrial changes that need to be ruled out."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Womens Health & Reproduction",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43194316",
+      "headline": "Low-wage food service workers face a wall of barriers when trying to breastfeed after returning to work",
+      "journal": "Journal of Human Lactation",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1177/08903344261505865",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This qualitative study recruited 12 mothers employed in low-wage food service jobs in northern Ohio to explore workplace barriers to breastmilk expression via semi-structured virtual interviews. Four barrier categories emerged: structural demands of food service work, unsupportive workplace environments, lack of protective policies for lactating employees, and inadequate or nonexistent pumping spaces. The study used Theory of Planned Behavior as a framework and highlighted how attitudes, social norms, and perceived control interact with these structural conditions.",
+      "why_it_matters": "The findings point to a gap in workplace lactation protections that disproportionately affects low-income women, underscoring an equity issue in maternal and infant health.",
+      "caveats": "small sample (N=12), qualitative design, self-reported outcomes, single region (northern Ohio), purposive sampling limits generalizability",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Important equity angle for postpartum women; very small qualitative sample limits score.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Cut",
+          "headline": "If You Work a Fast-Food Job, Breastfeeding After Going Back to Work May Be Nearly Impossible",
+          "hook": "A new qualitative study found that low-wage food service workers face a stacked deck of structural, cultural, and policy barriers when trying to continue breastfeeding.",
+          "pitch_angle": "While workplace breastfeeding protections exist on paper, mothers in food service jobs reported no real space to pump, no policy enforcement, and an unsupportive culture \u2014 a finding that highlights how labor conditions intersect with maternal health inequity."
+        }
+      ],
+      "run_date": "2026-12-18",
       "category": "Womens Health & Reproduction",
       "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43180943",
+      "headline": "It's not what first-time moms know about breastfeeding \u2014 it's how confident they feel doing it",
+      "journal": "Journal of Human Lactation",
+      "pubdate": "2026 Dec 13",
+      "doi": "10.1177/08903344261505166",
+      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This descriptive correlational study of 211 primiparous women in rural T\u00fcrkiye examined whether health literacy and breastfeeding self-efficacy predicted exclusive breastfeeding (EBF) for the first six months, using validated scales and mediation analysis. Health literacy was not directly associated with EBF after accounting for self-efficacy, but it did exert a significant indirect effect \u2014 meaning its influence operated entirely through boosting maternal confidence. Each one-unit increase in breastfeeding self-efficacy score was associated with a 4.6% increase in the odds of exclusively breastfeeding.",
+      "why_it_matters": "The finding suggests that breastfeeding support programs may be more effective when they focus on building mothers' confidence rather than simply providing information.",
+      "caveats": "observational design, single-center, self-reported outcomes, rural T\u00fcrkiye population may limit generalizability to US context, cross-sectional elements",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Counterintuitive confidence-over-knowledge finding; postpartum female sample; regional generalizability caveat.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good",
+          "headline": "Teaching New Moms Facts About Breastfeeding Isn't Enough \u2014 Here's What Actually Helps",
+          "hook": "A new study found that health literacy alone didn't predict whether first-time mothers exclusively breastfed \u2014 but their confidence did.",
+          "pitch_angle": "Researchers found that how much first-time mothers knew about breastfeeding only mattered if that knowledge translated into self-belief, suggesting lactation support should center empowerment and hands-on confidence building over information overload."
+        },
+        {
+          "publication_type": "Good Housekeeping",
+          "headline": "New Research Says This One Thing Predicts Breastfeeding Success More Than Knowledge",
+          "hook": "It turns out breastfeeding confidence \u2014 not health literacy \u2014 is the strongest predictor of whether new moms exclusively breastfeed for six months.",
+          "pitch_angle": "A study of 211 first-time mothers found that self-efficacy directly predicted exclusive breastfeeding outcomes, while health literacy only helped when it boosted a mother's belief in her own ability \u2014 a finding that could reshape how postpartum support is designed."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Womens Health & Reproduction",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43180111",
+      "headline": "Two metabolic ratios beat BMI alone at predicting death risk in people with high blood pressure",
+      "journal": "Diabetes Research and Clinical Practice",
+      "pubdate": "2026 Dec 12",
+      "doi": "10.1016/j.diabres.2026.113729",
+      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers compared twelve novel metabolic indices for predicting all-cause mortality in hypertensive adults, using a Chinese discovery cohort (N=3,141, ages 45+, 560 deaths) and a US NHANES validation cohort (N=6,756, 1,570 deaths). The inflammation-composite index CTI was the only measure consistently associated with mortality across all models in both cohorts, while TyG-WHtR (a ratio combining triglycerides, glucose, and waist-to-height ratio) showed the strongest single association. Notably, TyG-BMI showed a paradoxically protective association in the US cohort, suggesting BMI-based indices may mislead risk assessment.",
+      "why_it_matters": "Women with hypertension may be better served by waist-to-height-based metabolic measures than by BMI alone when assessing their long-term cardiovascular risk.",
+      "caveats": "observational design, no sex-disaggregated data, secondary analysis, single-center (discovery cohort from China)",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Cardiovascular risk in women; large cohorts but no sex-disaggregated data reported.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention / Health.com",
+          "headline": "Your Doctor May Be Using the Wrong Number to Gauge Your Heart Risk",
+          "hook": "A large study found that two lesser-known metabolic ratios outperformed BMI at predicting death risk in people with high blood pressure.",
+          "pitch_angle": "Researchers found that waist-to-height ratio combined with blood sugar and triglyceride levels predicted mortality better than BMI in hypertensive adults across two large cohorts; since women often carry more metabolic risk than BMI suggests, this finding could reshape how their cardiovascular health is assessed."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43172398",
+      "headline": "Girls diagnosed with autism in adolescence face nearly 10 times the psychiatric risk of their peers \u2014 far more than boys",
+      "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
+      "pubdate": "2026 Dec 11",
+      "doi": "10.1016/j.jaac.2026.12.004",
+      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a territory-wide population-based cohort study using electronic health records from Hong Kong, researchers followed 6,212 autistic individuals and 62,120 matched non-autistic controls from birth to age 20, categorizing participants by age at first autism diagnosis (AFAD). By age 20, 15.4% of autistic individuals had at least one psychiatric comorbidity compared with 6.0% of controls, and those diagnosed in adolescence (ages 16\u201320) showed the steepest escalation in risk \u2014 with adjusted hazard ratios of 9.85 and 8.51 for psychiatric comorbidity during ages 14\u201317 and 17\u201320, respectively. Females diagnosed late generally showed higher psychiatric risk magnitudes than males, despite similar overall trajectory patterns.",
+      "why_it_matters": "Because autistic girls are frequently diagnosed years later than boys \u2014 often masking symptoms until adolescence \u2014 this study suggests the diagnostic delay itself may be compounding mental health risk in young women, underscoring the urgency of earlier, sex-informed autism screening.",
+      "caveats": "observational design, single-center, ICD-coded diagnoses (potential undercoding), study population in Hong Kong",
+      "fact_check_note": "",
+      "relevance_score": 8,
+      "relevance_score_reason": "Large cohort; counterintuitive female-specific risk magnitude; strong women's health pitch angle.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Cut",
+          "headline": "Girls Diagnosed With Autism Late Are at Staggering Mental Health Risk. We Keep Missing Them.",
+          "hook": "Young women who weren't identified as autistic until their teens face nearly 10 times the psychiatric risk of their non-autistic peers \u2014 and the diagnostic delay itself may be part of the problem.",
+          "pitch_angle": "A large Hong Kong cohort study found that autistic females diagnosed in late adolescence had the highest psychiatric risk of any group studied, with risk escalating steeply after age 14. The finding underscores a well-documented but underaddressed crisis: autism in girls is chronically missed, and the consequences are showing up in mental health data."
+        },
+        {
+          "publication_type": "Prevention",
+          "headline": "If Your Daughter Was Diagnosed With Autism as a Teen, Her Mental Health Risk May Be Much Higher Than You Know",
+          "hook": "New research finds that autistic teens diagnosed late face dramatically higher rates of psychiatric conditions compared to those identified early in childhood.",
+          "pitch_angle": "A population-based study of over 6,000 autistic young people found that those diagnosed in adolescence \u2014 especially girls \u2014 showed the steepest climb in depression, anxiety, and other psychiatric diagnoses by age 20. Experts say the findings highlight why early, gender-informed autism screening is a critical but underutilized mental health tool."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Psychiatry",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43168370",
+      "headline": "A single gene variant caused diabetes, delayed puberty, and neurological symptoms in a teenage girl \u2014 expanding what doctors know about a rare syndrome",
+      "journal": "Journal of Clinical Research in Pediatric Endocrinology",
+      "pubdate": "2026 Dec 11",
+      "doi": "10.4274/jcrpe.galenos.2026.2026-7-23",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers report a case study of a 16.9-year-old girl in T\u00fcrkiye who carried a novel homozygous deletion in the TRMT10A gene, a rare genetic variant first described in 2013. The patient (N=1) presented with microcephaly, epilepsy, intellectual disability, short stature, delayed menarche, and eventually developed non-autoimmune diabetes managed with diet alone. The case expands the known clinical picture of TRMT10A-related syndrome to include reproductive delay and secondary amenorrhea, highlighting the importance of genetic testing when diabetes co-occurs with neurodevelopmental features.",
+      "why_it_matters": "For girls and young women with unexplained combinations of neurological symptoms, growth delays, and menstrual irregularities, genetic evaluation may reveal a unifying diagnosis that changes management.",
+      "caveats": "small sample (N<100), single-center, single case report",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Rare pediatric genetic case; women-specific features noted but N=1 limits generalizability.",
+      "pitch_angles": [
+        {
+          "publication_type": "General health",
+          "headline": "One Rare Gene Variant Caused Diabetes, Missed Periods, and Seizures in a Teen \u2014 Here's What Doctors Learned",
+          "hook": "A single missing stretch of DNA triggered a cascade of symptoms in a teenage girl that took years to fully connect.",
+          "pitch_angle": "A case report from T\u00fcrkiye describes how a rare genetic mutation caused a teenager to develop epilepsy, intellectual disability, delayed first period, and eventually diabetes \u2014 all linked to one gene. The case suggests that when young women present with multiple unexplained endocrine and neurological symptoms, genetic testing may be the key to tying them together."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43172513",
+      "headline": "That smart scale tracking your muscle mass may be wildly off \u2014 especially if you're over 60",
+      "journal": "Clinical Nutrition ESPEN",
+      "pubdate": "2026 Dec 11",
+      "doi": "10.1016/j.clnesp.2026.105286",
+      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers compared three consumer bioelectrical impedance analysis (BIA) scales against gold-standard DXA scans in 70 community-dwelling adults aged 60 and older (50 women; mean age 75), measuring body composition before and after a weighed meal. Mean absolute differences between BIA and DXA were 2.64\u20133.49 kg for muscle mass and 2.68\u20133.28 kg for fat mass, with wide individual variation. The study found that BIA outputs are not interchangeable with DXA at the individual level, and the single-frequency system added no meaningful explanatory information beyond basic body measurements like height and weight.",
+      "why_it_matters": "For older women \u2014 who face elevated risk of muscle loss and are increasingly using consumer scales to monitor body composition \u2014 this suggests those readings may be too inaccurate to guide personal health decisions.",
+      "caveats": "small sample (N<100), single-center, cross-sectional design, Singapore/Australian population (may limit generalizability)",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Majority-female sample, clear wellness hook for older women, clean comparison design; small N limits score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention / Good Housekeeping",
+          "headline": "Your Body-Fat Scale Is Probably Lying to You \u2014 Here's What to Know If You're Over 60",
+          "hook": "Consumer smart scales showed errors of nearly 3 kilograms compared to medical-grade body scans \u2014 and the gap was especially wide for individual users.",
+          "pitch_angle": "A new study found that popular bioelectrical impedance scales can't reliably replace clinical body-composition testing in older adults, with muscle and fat readings often several pounds off. For women over 60 who rely on these devices to track muscle health or weight loss, the findings suggest a healthy dose of skepticism is warranted."
+        },
+        {
+          "publication_type": "Well+Good",
+          "headline": "Wellness Tech Reality Check: Your Smart Scale's Muscle-Mass Reading May Mean Very Little",
+          "hook": "Researchers found that even pricier multifrequency smart scales diverged dramatically from gold-standard DXA scans on an individual level.",
+          "pitch_angle": "As body-composition tracking becomes a staple of wellness culture, a new comparison study suggests the numbers your bathroom scale shows for muscle and fat may be far less precise than marketed \u2014 particularly for women in their 60s and beyond. The findings raise questions about how much weight (pun intended) we should give to wearable and consumer health-tech data."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43171015",
+      "headline": "Being breastfed as a baby is linked to lower anemia risk decades later in adulthood \u2014 even though it raises risk in infancy",
+      "journal": "European Journal of Nutrition",
+      "pubdate": "2026 Dec 11",
+      "doi": "10.1007/s00394-026-04188-0",
+      "groundbreaking": "Counterintuitive finding / First-in-class human study / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a two-stage life-course analysis: first a meta-analysis of observational studies in children aged 0\u20135 years, then a cross-sectional and longitudinal analysis of 383,424 UK Biobank adults aged 40\u201373. While breastfeeding was associated with nearly four times the anemia risk in infants under 10 months, adults who were breastfed had a 5\u20136% lower odds or hazard of anemia, with the protective effect strongest in those aged 60 and under. The finding suggests breastfeeding's nutritional impact on iron metabolism may extend far beyond infancy.",
+      "why_it_matters": "For women \u2014 who face higher lifetime anemia risk due to menstruation, pregnancy, and perimenopause \u2014 this life-course evidence adds a new dimension to the well-established case for breastfeeding, suggesting early-life feeding may have lasting hematological benefits.",
+      "caveats": "observational design, secondary analysis (UK Biobank), self-reported breastfeeding status (recalled in adulthood), no sex-disaggregated data reported for the adult anemia outcome, cross-sectional component limits causal inference",
+      "fact_check_note": "",
+      "relevance_score": 8,
+      "relevance_score_reason": "Counterintuitive lifespan finding, large cohort N=383,424, strong women's health hook.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good",
+          "headline": "Being Breastfed Could Protect You From Anemia in Your 40s and 50s, a Massive New Study Suggests",
+          "hook": "What your mom did when you were a newborn might still be influencing your blood health today.",
+          "pitch_angle": "A large analysis of nearly 400,000 adults found that people who were breastfed as infants had meaningfully lower anemia risk in midlife \u2014 the opposite of what breastfeeding does in infancy, where it actually raises iron-deficiency risk. For women already navigating anemia risk from periods, pregnancy, or perimenopause, the finding raises fascinating questions about how early nutrition shapes lifelong health."
+        },
+        {
+          "publication_type": "Prevention",
+          "headline": "New Research Links Being Breastfed as a Baby to Lower Anemia Risk Decades Later",
+          "hook": "Anemia affects millions of women \u2014 and a surprising new study suggests that how you were fed as an infant may still matter in your 40s, 50s, and 60s.",
+          "pitch_angle": "Researchers analyzing nearly 400,000 UK adults found a 6% lower risk of developing anemia in those who were breastfed, despite breastfeeding being associated with higher anemia risk in infancy \u2014 a paradox that underscores the importance of iron supplementation for breastfed babies alongside the long-term push to support breastfeeding. For women managing fatigue and low iron at midlife, this life-course perspective adds a fresh angle to a familiar health issue."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43168254",
+      "headline": "Cholesterol levels may predict how well psychiatric inpatients respond to treatment, early data suggest",
+      "journal": "European Psychiatry",
+      "pubdate": "2026 Dec 11",
+      "doi": "10.1192/j.eurpsy.2026.12295",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers examined the relationship between lipid profiles (cholesterol and related markers) and treatment outcomes in forensic mental health inpatients in the United Kingdom. The study design and sample size are not fully detailed in the available abstract. Early findings suggest an association between lipid levels and how patients respond to psychiatric treatment in a secure inpatient setting.",
+      "why_it_matters": "Women's lipid profiles shift significantly across the lifespan \u2014 especially around menopause \u2014 making any link between lipids and psychiatric treatment response a potentially important area for future women-focused research.",
+      "caveats": "observational design, forensic inpatient population limits generalizability, no sex-disaggregated data confirmed, abstract provides insufficient detail on sample size or design, single-center likely",
+      "fact_check_note": "Abstract provides very limited detail; sample size, sex breakdown, specific lipids studied, and direction of effect could not be verified from available text. All claims hedged accordingly.",
+      "relevance_score": 4,
+      "relevance_score_reason": "Lipid-mental health link has women's health relevance; undercut by sparse abstract and unconfirmed sex-disaggregated data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention / General health",
+          "headline": "Could Your Cholesterol Numbers Affect How Well Mental Health Treatment Works?",
+          "hook": "New research from a UK psychiatric unit suggests that lipid levels \u2014 the same markers checked at your annual physical \u2014 may be linked to how well patients respond to mental health treatment.",
+          "pitch_angle": "A study of forensic mental health inpatients found associations between lipid profiles and treatment outcomes, raising questions about whether metabolic health influences psychiatric recovery. Because women's cholesterol changes dramatically with age and hormonal shifts, researchers say this connection warrants further study in broader, female-inclusive populations."
+        }
+      ],
+      "run_date": "2026-12-18",
+      "category": "Psychiatry",
+      "chunk": "2/2",
       "status": "new"
     },
     {
@@ -157,33 +874,6 @@
       "status": "new"
     },
     {
-      "pmid": "43200570",
-      "headline": "A new oral psychedelic compound produces mild effects and no cognitive impairment in first human trial",
-      "journal": "Journal of Psychopharmacology (Oxford, England)",
-      "pubdate": "2026 Dec 16",
-      "doi": "10.1177/02698811261510977",
-      "groundbreaking": "First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a first-in-human, randomized, double-blind, placebo-controlled, single-ascending-dose trial of MSD-001 (5-MeO-MiPT), a new oral tryptamine psychedelic, in 47 healthy adults stratified by a liver-enzyme gene variant (CYP2D6 phenotype). Single doses from 0.5 to 10 mg were found to be safe and well tolerated, with side effects described as mild and temporary. At the higher doses (6\u201310 mg), participants experienced mild visual effects and positive mood without detectable sedation, cognitive impairment, or significant cardiovascular changes.",
-      "why_it_matters": "As psychedelic-assisted therapy research accelerates, understanding how individual genetic differences in drug metabolism affect safety and dosing is especially relevant for women, who are disproportionately affected by the depression and anxiety disorders these compounds aim to treat.",
-      "caveats": "small sample (N<100), short follow-up, no sex-disaggregated data, single-center",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Psychedelic safety data relevant to mental health, but no female-specific analysis.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good",
-          "headline": "A New Psychedelic Drug Just Passed Its First Human Safety Test \u2014 Here's What Researchers Found",
-          "hook": "A tryptamine compound that produces mild, brief psychedelic effects without cognitive impairment just cleared its first human trial \u2014 a step forward for the growing field of psychedelic medicine.",
-          "pitch_angle": "MSD-001 produced positive mood and mild visual effects at higher doses with no dangerous side effects in a small trial, suggesting it could be worth studying as a mental health treatment. Worth noting: individual genetics (specifically a liver enzyme variant) influenced how the drug was processed, raising future questions about personalized dosing."
-        }
-      ],
-      "run_date": "2026-12-17",
-      "category": "Psychiatry",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
       "pmid": "43192769",
       "headline": "A Protein-Energy Supplement During Pregnancy Helped Women in Rural Nepal Gain the Right Amount of Weight \u2014 Not Too Little, Not Too Much",
       "journal": "The Journal of Nutrition",
@@ -213,153 +903,6 @@
       ],
       "run_date": "2026-12-17",
       "category": "Nutritional Sciences",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43187795",
-      "headline": "Brain scans reveal distinct reward-circuit differences between two subtypes of depression \u2014 even before any treatment begins",
-      "journal": "European Archives of Psychiatry and Clinical Neuroscience",
-      "pubdate": "2026 Dec 15",
-      "doi": "10.1007/s00406-026-02457-x",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers used resting-state fMRI to compare brain connectivity patterns in 31 people with melancholic depression, 28 with non-melancholic depression, and 32 healthy volunteers \u2014 all first-episode, drug-na\u00efve patients recruited at Chinese psychiatric centers. Melancholic depression was associated with weaker connectivity between a reward-related prefrontal region and the striatum, while non-melancholic depression showed a different connectivity pattern. These brain signatures discriminated the two subtypes with roughly 74\u201378% accuracy, suggesting potential imaging biomarkers for more precise depression diagnosis.",
-      "why_it_matters": "Because depression affects women at roughly twice the rate of men and often goes undertreated or misclassified, identifying biological brain signatures that distinguish depression subtypes before treatment could eventually help women receive more targeted care.",
-      "caveats": "small sample (N<100), single-center, observational design, no sex-disaggregated data, single region (China)",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Relevant depression subtyping finding, but very small sample and no female-specific analysis.",
-      "pitch_angles": [
-        {
-          "publication_type": "Health.com",
-          "headline": "Your Brain Scans Could One Day Tell Doctors Which Type of Depression You Have",
-          "hook": "New research suggests that two subtypes of depression show measurably different brain wiring patterns \u2014 even before a person takes a single medication.",
-          "pitch_angle": "A brain imaging study found distinct reward-circuit differences between melancholic and non-melancholic depression in treatment-na\u00efve patients, hinting that brain scans could eventually guide more personalized antidepressant choices. The finding is early-stage and was conducted in a small Chinese clinical sample, but it adds to growing evidence that 'depression' is not one-size-fits-all."
-        }
-      ],
-      "run_date": "2026-12-17",
-      "category": "Psychiatry",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43189223",
-      "headline": "Cancer survivors with intellectual disabilities say they feel excluded from their own care \u2014 and researchers are finally listening",
-      "journal": "Journal of Intellectual & Developmental Disability",
-      "pubdate": "2026 Dec 15",
-      "doi": "10.3109/13668250.2026.2762416",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a scoping review and thematic synthesis of published literature reporting first-person accounts from adults with intellectual disabilities who had experienced cancer, identifying 12 eligible studies representing the perspectives of only 24 individuals. Three themes emerged: wanting meaningful inclusion in medical decisions, wanting space to express authentic emotions, and wanting tailored medical and social support. The review, which followed PRISMA-ScR guidelines, found a stark lack of first-person evidence in this population.",
-      "why_it_matters": "Women with intellectual disabilities face compounded barriers in cancer care \u2014 including higher rates of late-stage diagnosis \u2014 making their inclusion in survivorship research and care planning a pressing equity issue.",
-      "caveats": "small sample (N<100), observational design, self-reported outcomes, secondary analysis",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Important health equity topic; very limited primary data (N=24); no female-specific analysis.",
-      "pitch_angles": [
-        {
-          "publication_type": "Prevention",
-          "headline": "People With Intellectual Disabilities Are Surviving Cancer \u2014 But Feel Invisible in Their Own Recovery",
-          "hook": "A new review of first-person accounts finds that cancer survivors with intellectual disabilities overwhelmingly feel excluded from conversations about their own care.",
-          "pitch_angle": "Despite persistent inequities in cancer diagnosis and treatment for people with intellectual disabilities, their direct voices are almost entirely absent from survivorship research \u2014 just 24 people's perspectives were captured across 12 studies. Advocates say that designing care around patients' actual expressed needs, not assumptions, is long overdue."
-        }
-      ],
-      "run_date": "2026-12-17",
-      "category": "Psychiatry",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43191352",
-      "headline": "Skipping the pre-abortion ultrasound is safe for carefully screened patients \u2014 and gets them care a full week earlier",
-      "journal": "Acta Obstetricia et Gynecologica Scandinavica",
-      "pubdate": "2026 Dec 15",
-      "doi": "10.1111/aogs.70402",
-      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Finnish researchers retrospectively compared outcomes for 1,439 women seeking first-trimester medical abortion at Helsinki University Hospital, contrasting a 2024 cohort that received routine pre-abortion ultrasound (n=699) with a 2025 cohort that qualified for care using only an interview-based RCOG decision aid and received no ultrasound (n=740). Women in the interview-only group had a higher complete abortion rate (95.0% vs. 88.8%), fewer complications (5.0% vs. 11.2%), and received care about 9 days earlier on average. Rates of serious adverse events including ectopic pregnancy requiring emergency surgery did not differ significantly, though ongoing pregnancies were slightly more common in the no-ultrasound group (1.4% vs. 0.3%).",
-      "why_it_matters": "For women in settings where ultrasound access is limited or delayed, evidence that a structured interview-based screening model can safely replace routine ultrasound for most first-trimester abortions has significant implications for equitable reproductive care.",
-      "caveats": "observational design, single-center, retrospective, Nordic healthcare context may limit generalizability to lower-resource settings, short follow-up",
-      "fact_check_note": "",
-      "relevance_score": 8,
-      "relevance_score_reason": "Counterintuitive reproductive health finding; large female-only sample, clean comparative design.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good / The Cut",
-          "headline": "You Might Not Need an Ultrasound Before a Medication Abortion \u2014 New Research Explains Why",
-          "hook": "A large Finnish study found that women who skipped the pre-abortion ultrasound and used an interview-based screening tool instead had fewer complications and got care a full week sooner.",
-          "pitch_angle": "Routine pre-abortion ultrasound has long been standard practice, but this comparative study suggests a structured phone-and-in-person interview can safely replace it for eligible patients \u2014 a finding with real implications for abortion access and wait times."
-        },
-        {
-          "publication_type": "Prevention / Health.com",
-          "headline": "Skipping This Routine Step Before a Medication Abortion Was Actually Safer in a New Study",
-          "hook": "Women who were screened by interview rather than ultrasound before a medication abortion had a 95% complete abortion rate and half the complication rate of those who had the scan.",
-          "pitch_angle": "Pre-abortion ultrasound has been considered a safety standard, but new data from Finland suggest that for carefully selected patients, skipping it results in earlier care and better outcomes \u2014 though the approach requires validated clinical screening tools."
-        }
-      ],
-      "run_date": "2026-12-17",
-      "category": "Womens Health & Reproduction",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43189087",
-      "headline": "A rare hormone-producing ovarian tumor often looks like a bleeding problem first \u2014 here's what clinicians are missing",
-      "journal": "International Journal of Gynaecology and Obstetrics",
-      "pubdate": "2026 Dec 15",
-      "doi": "10.1002/ijgo.71539",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers at a tertiary care hospital in central India conducted a retrospective review of 8 cases of ovarian granulosa cell tumor (GCT) treated between 2021 and 2023, spanning postmenopausal, perimenopausal, and younger patients, as well as two juvenile cases. The most common presenting symptoms were postmenopausal bleeding and heavy menstrual bleeding, and all four postmenopausal cases had simple endometrial hyperplasia without atypia. The study emphasizes that tumor stage is the key prognostic factor and that endometrial biopsy is essential to rule out concurrent endometrial cancer.",
-      "why_it_matters": "Because granulosa cell tumors can mimic common gynecologic complaints like abnormal bleeding, understanding their clinical patterns may help women and clinicians pursue timely, accurate diagnosis.",
-      "caveats": "small sample (N<100), observational design, single-center, retrospective, India-specific tertiary referral population",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Women-specific cancer, reproductive health relevance; very small case series limits generalizability.",
-      "pitch_angles": [
-        {
-          "publication_type": "Prevention / Good Housekeeping",
-          "headline": "This Rare Ovarian Tumor Often Hides Behind Abnormal Bleeding \u2014 What Women Should Know",
-          "hook": "A rare ovarian cancer that produces sex hormones is frequently first flagged by postmenopausal or heavy menstrual bleeding \u2014 symptoms women are often told not to worry about.",
-          "pitch_angle": "Granulosa cell tumors are uncommon but can go undetected because their symptoms resemble everyday hormonal changes. This case series highlights why unexplained bleeding warrants a thorough gynecologic workup, including endometrial biopsy."
-        }
-      ],
-      "run_date": "2026-12-17",
-      "category": "Womens Health & Reproduction",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43194316",
-      "headline": "Low-wage food service workers face nearly impossible odds when trying to breastfeed after returning to work",
-      "journal": "Journal of Human Lactation",
-      "pubdate": "2026 Dec 15",
-      "doi": "10.1177/08903344261505865",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted in-depth virtual interviews with 12 mothers (mean age 27, 75% White, 17% Black) employed in low-wage food service jobs in northern Ohio to understand breastfeeding barriers after returning to work. Four major barrier categories emerged: structural demands of food service work, unsupportive workplace environments, missing policy protections for lactating employees, and lack of adequate private spaces for milk expression. Findings suggest that workplace conditions in this sector systematically undermine breastfeeding intention and behavior among a population largely overlooked by existing research.",
-      "why_it_matters": "Women in low-wage food service jobs \u2014 one of the largest U.S. employment sectors \u2014 face compounding structural barriers to breastfeeding that higher-income workers rarely encounter, highlighting a significant health equity gap.",
-      "caveats": "small sample (N<100), qualitative design, single-center, self-reported outcomes, geographically limited (northern Ohio)",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Strong equity and postpartum health hook; very small qualitative sample limits generalizability.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good / Health.com",
-          "headline": "Why Breastfeeding Is Nearly Impossible If You Work in a Restaurant or Fast-Food Job",
-          "hook": "New research finds that low-wage food service workers face a perfect storm of structural barriers that make pumping at work nearly unworkable.",
-          "pitch_angle": "A new qualitative study found that mothers in fast-food and food service roles contend with no break time, no private spaces, and zero workplace policy protections for breastfeeding \u2014 problems that office workers rarely face. The findings spotlight a major health equity gap affecting one of the country's largest groups of working mothers."
-        },
-        {
-          "publication_type": "First for Women / Woman's World",
-          "headline": "The Hidden Breastfeeding Crisis Facing Working Moms in Food Service Jobs",
-          "hook": "If you work a shift job in a restaurant or cafeteria, the deck is stacked against breastfeeding \u2014 and new research is finally documenting why.",
-          "pitch_angle": "Researchers interviewed food service moms and found four systemic barriers \u2014 from no pumping breaks to no private rooms \u2014 that make sustained breastfeeding nearly impossible for this overlooked group of working mothers. Experts say better policies are urgently needed to close the gap between what the law promises and what actually happens on the job."
-        }
-      ],
-      "run_date": "2026-12-17",
-      "category": "Womens Health & Reproduction",
       "chunk": "1/2",
       "status": "new"
     },
@@ -502,120 +1045,6 @@
       "run_date": "2026-12-17",
       "category": "Nutritional Sciences",
       "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43180943",
-      "headline": "Knowing the facts about breastfeeding isn't enough \u2014 a mother's confidence in herself is what actually predicts success",
-      "journal": "Journal of Human Lactation",
-      "pubdate": "2026 Dec 13",
-      "doi": "10.1177/08903344261505166",
-      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers surveyed 211 first-time mothers in a rural area of T\u00fcrkiye who had infants aged 6\u201324 months, measuring health literacy and breastfeeding self-efficacy to examine what predicts exclusive breastfeeding (EBF) through 6 months. About half (49.8%) of participants exclusively breastfed for the full six months, and breastfeeding self-efficacy \u2014 not health literacy alone \u2014 was the strongest direct predictor of EBF, with each one-unit increase in self-efficacy scores associated with a 4.6% increase in the odds of exclusive breastfeeding. Health literacy only influenced EBF indirectly, through its effect on self-efficacy, suggesting that confidence matters more than information alone.",
-      "why_it_matters": "For first-time mothers, feeling capable of breastfeeding may matter more than knowing the facts about it \u2014 a finding that could reshape how postpartum support programs are designed.",
-      "caveats": "observational design, single-center, self-reported outcomes, geographically limited (rural T\u00fcrkiye), cross-sectional elements, findings may not generalize to U.S. or high-income populations",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Counterintuitive finding with clear postpartum wellness hook; regional sample limits generalizability.",
-      "pitch_angles": [
-        {
-          "publication_type": "Prevention / Health.com",
-          "headline": "Breastfeeding Success Isn't About What You Know \u2014 It's About How Much You Believe in Yourself",
-          "hook": "A new study found that a first-time mom's confidence in her ability to breastfeed predicts whether she'll stick with it far more than her knowledge about breastfeeding does.",
-          "pitch_angle": "Researchers studying over 200 first-time mothers found that health literacy had no direct effect on exclusive breastfeeding \u2014 it only mattered when it boosted a mother's self-belief. The findings suggest that postpartum support programs focused on information alone may be missing the most powerful lever: building maternal confidence."
-        }
-      ],
-      "run_date": "2026-12-17",
-      "category": "Womens Health & Reproduction",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43180111",
-      "headline": "One inflammation-based metabolic score consistently predicts death risk in people with high blood pressure \u2014 across two large cohorts",
-      "journal": "Diabetes Research and Clinical Practice",
-      "pubdate": "2026 Dec 12",
-      "doi": "10.1016/j.diabres.2026.113729",
-      "groundbreaking": "First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers compared twelve metabolic indices for predicting all-cause mortality in hypertensive adults aged 45 and older, using a Chinese discovery cohort (CHARLS; N=3,141) and a US validation cohort (NHANES 1999\u20132018; N=6,756). The inflammation-composite index CTI was the only measure consistently associated with higher mortality risk across all analytical models in both cohorts (HR 1.25 in CHARLS; HR 1.18 in NHANES). A waist-to-height-ratio\u2013based triglyceride index (TyG-WHtR) also replicated, while a BMI-based version paradoxically appeared protective in the US sample.",
-      "why_it_matters": "Hypertension is the leading cardiovascular risk factor in women over 50, and identifying which metabolic markers best predict mortality could eventually help refine risk conversations at routine check-ups.",
-      "caveats": "observational design, no sex-disaggregated data, self-reported hypertension diagnosis in some participants, limited to adults 45+",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Large dual-cohort design, cardiovascular relevance for women, but no female-specific analysis.",
-      "pitch_angles": [
-        {
-          "publication_type": "Prevention / Good Housekeeping",
-          "headline": "Doctors Have Dozens of Metabolic Scores\u2014Here's the One That Actually Predicts Heart Risk in People With High Blood Pressure",
-          "hook": "Out of twelve competing metabolic indexes, only one\u2014a measure combining inflammation markers\u2014consistently predicted risk of death in hypertensive adults across two large international studies.",
-          "pitch_angle": "The finding suggests that inflammation, not just weight or blood sugar, may be the key metabolic signal to watch in people managing high blood pressure. For women over 50, whose cardiovascular risk rises sharply after menopause, this research hints that future check-ups might focus on a broader picture of metabolic health."
-        }
-      ],
-      "run_date": "2026-12-17",
-      "category": "Endocrinology & Metabolism",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43172398",
-      "headline": "Autistic girls face disproportionately higher psychiatric risks when diagnosis comes late, large cohort study finds",
-      "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
-      "pubdate": "2026 Dec 11",
-      "doi": "10.1016/j.jaac.2026.12.004",
-      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Using territory-wide electronic health records from Hong Kong, researchers followed 6,212 autistic individuals and 62,120 matched non-autistic controls from birth to age 20, examining how age at first autism diagnosis related to later psychiatric comorbidities and self-harm risk. By age 20, 15.4% of autistic individuals had at least one psychiatric diagnosis versus 6.0% of controls, and those diagnosed in adolescence (ages 16\u201320) faced the steepest escalation in psychiatric risk \u2014 nearly 10 times the hazard of their non-autistic peers during ages 14\u201317. Critically, female autistic individuals showed higher risk magnitudes than males across diagnostic age groups, despite broadly similar developmental patterns.",
-      "why_it_matters": "Because autistic girls are frequently diagnosed later than boys \u2014 often missing early-intervention windows \u2014 this large longitudinal study suggests that diagnostic delays may carry especially serious mental health consequences for females specifically.",
-      "caveats": "observational design, single-center, single region (Hong Kong), ICD-coded outcomes (potential under-ascertainment)",
-      "fact_check_note": "",
-      "relevance_score": 8,
-      "relevance_score_reason": "Large cohort, female-specific finding on autism and psychiatric risk; clear women's health relevance.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good",
-          "headline": "Late Autism Diagnosis Is Linked to Far Higher Mental Health Risks \u2014 Especially for Girls",
-          "hook": "A landmark study of over 68,000 people found that autistic individuals diagnosed in their teens face mental health risks nearly 10 times those of their non-autistic peers \u2014 and girls bear a disproportionate burden.",
-          "pitch_angle": "The research, following participants from birth to age 20, found that early diagnosis was associated with far lower psychiatric risk, while adolescent diagnosis correlated with dramatically elevated rates of depression, anxiety, and self-harm \u2014 with females showing even higher risk magnitudes. The findings add urgency to growing conversations about why autistic girls are so often identified late."
-        },
-        {
-          "publication_type": "The Cut",
-          "headline": "Girls Are Being Diagnosed With Autism Too Late \u2014 and It's Harming Their Mental Health",
-          "hook": "New data suggest that for autistic girls, a delayed diagnosis isn't just a missed label \u2014 it's associated with dramatically worse mental health outcomes through early adulthood.",
-          "pitch_angle": "A population-based study tracking more than 6,000 autistic young people to age 20 found that those diagnosed in adolescence faced nearly 10 times the psychiatric risk of non-autistic peers, with female individuals showing even higher risk magnitudes than males. The finding underscores a systemic failure to recognize autism in girls, whose presentations are frequently masked or misread by clinicians."
-        }
-      ],
-      "run_date": "2026-12-17",
-      "category": "Psychiatry",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43168370",
-      "headline": "A teenage girl's rare genetic diabetes resolved with diet alone \u2014 her case may reshape how doctors think about unusual diabetes presentations",
-      "journal": "Journal of Clinical Research in Pediatric Endocrinology",
-      "pubdate": "2026 Dec 11",
-      "doi": "10.4274/jcrpe.galenos.2026.2026-7-23",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Clinicians in Turkey reported a case of a 16.9-year-old girl with a novel homozygous deletion variant in the TRMT10A gene \u2014 a rare cause of a syndrome involving microcephaly, epilepsy, intellectual disability, short stature, and glucose abnormalities. The patient developed diabetes at age 16 without ketosis or autoantibodies, was briefly treated with insulin, and achieved good glycemic control through dietary management alone within three months; she also experienced delayed menarche and secondary amenorrhea. The case illustrates that in patients with neurodevelopmental conditions and atypical diabetes features, genetic testing may reveal a monogenic cause requiring a different management approach than standard type 1 or type 2 diabetes.",
-      "why_it_matters": "For clinicians and patients, this case underscores that diabetes accompanied by neurodevelopmental features and menstrual irregularities in young women may warrant genetic evaluation rather than a default diabetes diagnosis.",
-      "caveats": "small sample (N<100), single-center, single case report",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Female patient, reproductive health features noted; single case report severely limits generalizability.",
-      "pitch_angles": [
-        {
-          "publication_type": "Health.com",
-          "headline": "Her Diabetes Disappeared With Just Diet Changes \u2014 Her Rare Gene Variant Explains Why",
-          "hook": "A teenage girl whose diabetes resolved without medication turned out to have a rare genetic syndrome \u2014 and her case is a reminder that not all diabetes is the same.",
-          "pitch_angle": "Doctors in Turkey report a 16-year-old girl whose diabetes, delayed puberty, and neurological symptoms were all traced to a single rare gene mutation called TRMT10A. Her case suggests that when diabetes appears alongside unusual features like menstrual delays or developmental differences, genetic testing could point to a completely different \u2014 and more manageable \u2014 underlying cause."
-        }
-      ],
-      "run_date": "2026-12-17",
-      "category": "Endocrinology & Metabolism",
-      "chunk": "1/2",
       "status": "new"
     },
     {
@@ -2636,33 +3065,6 @@
           "headline": "Is Soy Milk Actually Better for Your Heart Than Dairy? New Research Makes a Case",
           "hook": "A new meta-analysis suggests your plant-milk choice at the coffee counter might have a real (if modest) effect on your heart health.",
           "pitch_angle": "Eighteen RCTs pooled together found soy milk was linked to lower LDL cholesterol and reduced insulin resistance, adding scientific weight to the plant-based milk switch \u2014 though experts caution the effects are modest and results weren't broken down by sex."
-        }
-      ],
-      "run_date": "2026-12-13",
-      "category": "Nutritional Sciences",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43172513",
-      "headline": "Those Smart Bathroom Scales Can't Replace a Bone-Density Scan for Measuring Body Fat and Muscle \u2014 Even in Older Women",
-      "journal": "Clinical Nutrition ESPEN",
-      "pubdate": "2026 Dec 11",
-      "doi": "10.1016/j.clnesp.2026.105286",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "In a cross-sectional method-comparison study, 70 community-dwelling adults aged 60 and older (50 women; mean age 75) were measured using three consumer bioelectrical impedance analysis (BIA) smart scales and compared against DXA \u2014 the gold standard for body composition. BIA readings differed from DXA by 2.64\u20133.49 kg for muscle mass and 2.68\u20133.28 kg for fat mass at the individual level, with wide variation. Multifrequency BIA systems added some explanatory information beyond basic body measurements, but the single-frequency device added none, and no consumer scale was interchangeable with DXA at the individual level.",
-      "why_it_matters": "For older women \u2014 who face elevated risks of muscle loss (sarcopenia) and osteoporosis \u2014 this study suggests that popular home smart scales may not reliably track the body composition changes that matter most for healthy aging.",
-      "caveats": "small sample (N<100), single-center, cross-sectional design, majority female but sex-disaggregated data not separately reported",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Majority older women; practical wellness finding; small single-center sample limits strength.",
-      "pitch_angles": [
-        {
-          "publication_type": "Prevention / Health.com",
-          "headline": "Your Smart Scale Is Probably Wrong About Your Body Fat and Muscle \u2014 Especially After 60",
-          "hook": "A new study found that even pricey multifrequency smart scales can be off by more than 3 pounds of fat or muscle compared to clinical-grade body scans \u2014 and the gap is widest for individuals.",
-          "pitch_angle": "Researchers tested three popular consumer BIA scales against DXA in 70 adults over 60 (most of them women) and found none were interchangeable with the medical standard at the individual level. For older women trying to track muscle loss or fat gain, the finding suggests home scales may offer a false sense of precision."
         }
       ],
       "run_date": "2026-12-13",
