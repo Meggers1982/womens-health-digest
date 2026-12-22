@@ -1,92 +1,989 @@
 {
-  "last_updated": "2026-12-21T19:55:41.328191+00:00",
-  "total_studies": 1614,
-  "new_this_run": 16,
+  "last_updated": "2026-12-22T17:38:01.226620+00:00",
+  "total_studies": 1625,
+  "new_this_run": 11,
   "studies": [
     {
+      "pmid": "43216098",
+      "headline": "A prebiotic fiber supplement cut sick days nearly in half and improved sleep in female athletes",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "pubdate": "2026 Dec 30",
+      "doi": "10.1080/15502783.2026.2780122",
+      "groundbreaking": "First-in-class human study / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a randomized, double-blind, placebo-controlled trial, 27 elite and highly trained female team sport athletes (mean age 23) took either a prebiotic galactooligosaccharide (GOS) supplement or a placebo for 8 weeks during a competitive winter season. Athletes taking GOS had upper respiratory symptom episodes that were on average five days shorter and reported roughly eight more symptom-free days than those on placebo. GOS supplementation was also associated with higher salivary IgA (a marker of mucosal immunity) and significant improvements in self-reported sleep quality at weeks 4 and 8.",
+      "why_it_matters": "For active women, early evidence suggests a prebiotic fiber supplement may meaningfully reduce the duration of common winter illnesses and support sleep quality during high-training periods \u2014 two factors that directly affect performance and recovery.",
+      "caveats": "small sample (N<100), single-center, self-reported outcomes (sleep quality, symptom severity), short follow-up, subsample for blood biomarkers (n=19)",
+      "fact_check_note": "",
+      "relevance_score": 8,
+      "relevance_score_reason": "All-female RCT; counterintuitive sleep finding; clear wellness hook; small sample limits score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good",
+          "headline": "Could a Prebiotic Fiber Supplement Be the Sleep and Immunity Hack Female Athletes Need This Winter?",
+          "hook": "Female athletes who took a daily prebiotic supplement were sick for five fewer days on average \u2014 and slept noticeably better \u2014 compared to those on a placebo.",
+          "pitch_angle": "A small but rigorous trial found that GOS, a prebiotic fiber found in some foods and supplements, boosted immune markers and improved sleep scores in competitive female athletes over eight weeks. The gut-immunity-sleep connection is a hot area in women's wellness, and this is one of the first trials to study it exclusively in female athletes."
+        },
+        {
+          "publication_type": "Shape",
+          "headline": "This Prebiotic Supplement Helped Female Athletes Stay Healthier and Sleep Better All Winter",
+          "hook": "Elite female athletes taking a prebiotic fiber supplement had upper respiratory illnesses that cleared up nearly a week faster than those taking a placebo.",
+          "pitch_angle": "New research suggests that feeding your gut bacteria the right fiber could mean fewer sick days and better sleep during intense training seasons. The study is small, but it's one of very few to test prebiotic supplementation specifically in female athletes \u2014 a historically understudied group."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43226095",
+      "headline": "Autism nutrition research has exploded since 2020 \u2014 but gut microbiome findings still lack strong clinical proof",
+      "journal": "Nutrition and Health",
+      "pubdate": "2026 Dec 22",
+      "doi": "10.1177/02601060261519155",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Turkish researchers conducted a bibliometric review and thematic analysis of 5,781 publications on nutrition and autism spectrum disorder indexed between 2010 and 2025, finding a 16.91% annual publication growth rate with marked acceleration after 2020. Gut microbiota-related topics and child-centered research emerged as dominant themes. The authors caution that bibliometric prominence does not confirm clinical effectiveness, and that stronger integration of biological findings with meaningful outcomes is still needed.",
+      "why_it_matters": "For the many women who are primary caregivers or parents of autistic children, understanding where the nutrition-ASD science actually stands \u2014 versus where the hype is \u2014 has real practical value.",
+      "caveats": "bibliometric study only (no primary data), no sex-disaggregated data, single-region authorship (Turkey), no clinical outcomes assessed",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "No primary data, bibliometric design only, limited direct clinical relevance for women.",
+      "pitch_angles": [
+        {
+          "publication_type": "Good Housekeeping",
+          "headline": "Autism and Diet: What the Science Actually Says (and What's Still Just Hype)",
+          "hook": "A sweeping analysis of nearly 6,000 studies found that nutrition research in autism has surged \u2014 but researchers warn the evidence is far ahead of what's clinically proven.",
+          "pitch_angle": "The review found gut microbiome research is dominating the autism-nutrition conversation, yet the authors stress that publication volume doesn't equal proven treatments. For parents navigating a noisy supplement market, this offers a grounding reality check on what the science can and can't yet tell us."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
       "pmid": "42985905",
-      "headline": "New quality metric proposed to balance patient comfort against procedural success in office-based uterine exams",
+      "headline": "A new scoring system aims to make in-office uterine procedures both more successful and less painful \u2014 but it's still just a proposal",
       "journal": "Facts, Views & Vision in ObGyn",
       "pubdate": "2026 Dec 21",
       "doi": "10.52054/FVVO.2026.454",
       "groundbreaking": "Relevant women's health finding",
       "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "A UK-based gynecologist proposed a new clinical metric called the 'Clark ratio' \u2014 defined as patient acceptability divided by procedural failure rate \u2014 to better measure quality in outpatient hysteroscopy, where current reporting practices focus on either success rates or tolerability in isolation. The paper argues that neither outcome alone captures the true patient experience and procedural quality of this common in-office uterine examination. The author calls for real-world evidence and standardized outcome measures to validate the metric.",
-      "why_it_matters": "Outpatient hysteroscopy is widely performed in women for diagnosing abnormal bleeding and other uterine conditions, and a standardized quality metric could help ensure that patient comfort is weighted alongside procedural success in clinical practice.",
-      "caveats": "No primary data presented; opinion/methodology paper only; single author; potential conflict of interest (author is Editor-in-Chief of publishing journal and founder of related professional network)",
+      "summary": "A UK gynecologist proposed a new quality metric called the 'Clark ratio' \u2014 patient acceptability divided by procedural failure rate \u2014 to better evaluate how well outpatient hysteroscopy (an in-office uterine camera exam) is performed, since current reporting focuses on either success or pain tolerance alone. The metric is conceptual and has not yet been validated in a clinical study or trial. The author argues it could serve as a standardized benchmark for quality assurance and research.",
+      "why_it_matters": "Outpatient hysteroscopy is a common but often painful procedure for investigating abnormal uterine bleeding and other gynecologic issues, and a standardized way to measure both patient comfort and procedural success could eventually push care quality higher.",
+      "caveats": "No primary data \u2014 opinion/proposal piece only, no sample, not yet validated",
       "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Relevant women's health procedure topic; no primary data, methodology/opinion paper only.",
+      "relevance_score": 4,
+      "relevance_score_reason": "Women-specific procedure relevance; no data, unvalidated proposal limits pitch value.",
       "pitch_angles": [
         {
-          "publication_type": "Well+Good / Health.com",
-          "headline": "Doctors Have Long Tracked Whether a Uterine Exam 'Worked' \u2014 A New Metric Finally Counts How Painful It Was Too",
-          "hook": "A gynecologist is pushing for a new quality standard that measures whether office uterine exams are both successful and tolerable \u2014 not just one or the other.",
-          "pitch_angle": "The proposed 'Clark ratio' would formally factor patient acceptability into how outpatient hysteroscopy procedures are evaluated, addressing longstanding criticism that clinical quality measures ignore women's pain and discomfort. If validated, it could shift how gynecologists and hospitals assess and improve care for one of the most commonly performed in-office procedures."
+          "publication_type": "General health",
+          "headline": "In-Office Uterine Exams Are Often Painful \u2014 A New Scoring System Wants to Hold Doctors Accountable for That",
+          "hook": "A UK gynecologist is proposing a new standard that would score outpatient uterine procedures on both success rate and how much discomfort patients experience \u2014 not just whether the camera got where it needed to go.",
+          "pitch_angle": "The 'Clark ratio' would require clinicians to weigh procedural completion against patient acceptability, pushing back against a culture where painful office procedures are tolerated as long as they technically succeed. The concept is still unvalidated, but it opens a conversation about centering women's experience in routine gynecologic care metrics."
         }
       ],
-      "run_date": "2026-12-21",
+      "run_date": "2026-12-22",
       "category": "Womens Health & Reproduction",
       "chunk": "2/2",
       "status": "new"
     },
     {
       "pmid": "42592844",
-      "headline": "Birth control pills suppress a lesser-known type of androgen in PCOS \u2014 but lifestyle changes don't",
+      "headline": "Birth control pills beat metformin and lifestyle changes at suppressing a hidden type of androgen in PCOS",
       "journal": "The Journal of Clinical Endocrinology and Metabolism",
       "pubdate": "2026 Dec 21",
       "doi": "10.1210/clinem/dgag329",
       "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
       "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers analyzed residual serum samples from three clinical trials to measure both classic and adrenal-derived 11-oxygenated androgens in 276 women with PCOS and 97 controls. Women with PCOS had significantly higher levels of 11-ketotestosterone and 11-hydroxytestosterone compared to controls, with elevations varying by PCOS phenotype. Oral contraceptive pills strongly suppressed these androgens, metformin produced only modest reductions, and lifestyle modification had no short-term effect.",
-      "why_it_matters": "For the millions of women with PCOS, this suggests that a commonly overlooked class of adrenal androgens may need to be measured and monitored to fully understand \u2014 and treat \u2014 androgen excess.",
-      "caveats": "secondary analysis, two-center study, short follow-up (4\u20136 months), predominantly academic medical center population",
+      "summary": "Researchers conducted a secondary analysis of three clinical trials comparing oral contraceptive pills (OCPs), metformin, and lifestyle modification in 276 women with PCOS and 97 controls. They measured a category of adrenal-derived androgens called 11-oxygenated androgens\u2014rarely tested in clinical practice\u2014that were significantly elevated in women with PCOS compared to controls. OCPs strongly suppressed these androgens, metformin produced only modest reductions, and lifestyle modification had no short-term effect.",
+      "why_it_matters": "For women with PCOS whose androgen levels appear normal on standard tests, measuring 11-oxygenated androgens may reveal hidden hormonal excess that responds differently to common first-line treatments.",
+      "caveats": "secondary analysis, two-center study, short follow-up (4\u20136 months), phenotype-specific results may not generalize across all PCOS presentations",
       "fact_check_note": "",
-      "relevance_score": 8,
-      "relevance_score_reason": "PCOS-specific, majority-female human sample, clean intervention design, clear wellness hook.",
+      "relevance_score": 9,
+      "relevance_score_reason": "PCOS-specific, majority-female sample, counterintuitive treatment hierarchy, clean trial data.",
       "pitch_angles": [
         {
           "publication_type": "Women's Health Magazine / Shape",
-          "headline": "Your PCOS Androgen Levels Might Be Higher Than Your Doctor Realizes \u2014 Here's Why",
-          "hook": "A key class of androgens linked to PCOS symptoms is often not tested \u2014 and birth control pills suppress them far better than diet and exercise, new research suggests.",
-          "pitch_angle": "Researchers found that adrenal-derived androgens called 11-oxygenated androgens are elevated in PCOS and respond strongly to the pill but not to lifestyle changes \u2014 a finding that could reshape how doctors track treatment progress in women with the condition."
+          "headline": "Your PCOS Hormone Tests Might Be Missing Something Important",
+          "hook": "Birth control pills dramatically outperformed both metformin and lifestyle changes at reducing a type of androgen that standard PCOS panels routinely miss.",
+          "pitch_angle": "A new analysis found that so-called 11-oxygenated androgens\u2014produced by the adrenal glands, not just the ovaries\u2014are elevated in many women with PCOS but go undetected by routine testosterone tests. The findings suggest that the choice of treatment matters more than doctors may have realized for this overlooked hormonal driver."
         },
         {
-          "publication_type": "Prevention / Health.com",
-          "headline": "If You Have PCOS, There May Be a Hidden Androgen Your Doctor Isn't Testing For",
-          "hook": "New research found that women with PCOS have elevated levels of a lesser-known group of androgens \u2014 and lifestyle changes alone won't bring them down.",
-          "pitch_angle": "A secondary analysis of three clinical trials found that 11-oxygenated androgens \u2014 produced by the adrenal glands, not just the ovaries \u2014 are significantly higher in PCOS patients, and that oral contraceptives are currently the most effective way to suppress them, with metformin offering only modest benefit."
+          "publication_type": "Well+Good / The Cut",
+          "headline": "Why Your PCOS Hormone Panel May Not Tell the Whole Story",
+          "hook": "Some women with PCOS show 'normal' testosterone levels yet still carry a significant androgen burden that only specialized testing can catch.",
+          "pitch_angle": "Research suggests the standard hormone workup for PCOS may miss adrenal-derived androgens that behave differently from classic ovarian testosterone\u2014and that respond dramatically better to birth control pills than to the lifestyle changes women are often told to try first. It raises real questions about how PCOS is currently diagnosed and managed."
         }
       ],
-      "run_date": "2026-12-21",
+      "run_date": "2026-12-22",
       "category": "Endocrinology & Metabolism",
       "chunk": "2/2",
       "status": "new"
     },
     {
       "pmid": "43219793",
-      "headline": "Nine new psychiatric drugs are coming for schizophrenia and bipolar disorder \u2014 here's what the science says about how they work in the body",
+      "headline": "Nine newer drugs for schizophrenia and bipolar I disorder work very differently in the body \u2014 and dosing is far from one-size-fits-all",
       "journal": "Expert Opinion on Drug Metabolism & Toxicology",
       "pubdate": "2026 Dec 21",
       "doi": "10.1080/17425255.2026.2783847",
       "groundbreaking": "Relevant women's health finding",
       "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a comprehensive pharmacokinetic review of nine recently approved or late-stage investigational drugs for schizophrenia and bipolar I disorder, including lumateperone, xanomeline-trospium, and ulotaront. The review examined absorption, metabolism, elimination, and drug-drug interaction profiles, noting significant variability across the drugs with implications for dosing in specific populations. Authors flagged that further studies are needed on pharmacogenetics and exposure-response relationships to support individualized treatment.",
-      "why_it_matters": "Women metabolize many psychiatric drugs differently than men due to hormonal and body-composition differences, and schizophrenia and bipolar disorder affect women distinctly across the lifespan \u2014 making pharmacokinetic clarity on these emerging treatments especially relevant.",
-      "caveats": "no sex-disaggregated data, review article (not primary research), no original study population",
+      "summary": "Researchers conducted a comprehensive pharmacokinetic review of nine recently approved or late-stage investigational drugs for schizophrenia and bipolar I disorder, including lumateperone, xanomeline-trospium, and ulotaront, drawing on PubMed, Web of Science, SCOPUS, and Google Scholar. The review found that these drugs show highly heterogeneous absorption, distribution, metabolism, and elimination profiles, with significant implications for dosing, tolerability, drug-drug interactions, and use in specific patient populations. The authors call for more pharmacokinetic studies incorporating pharmacogenetics and therapeutic drug monitoring to optimize individualized treatment.",
+      "why_it_matters": "Women are diagnosed with bipolar disorder and schizophrenia at similar rates to men but metabolize many psychiatric medications differently, making individualized dosing guidance especially important for this population.",
+      "caveats": "observational design, no sex-disaggregated data, secondary analysis",
       "fact_check_note": "",
       "relevance_score": 4,
-      "relevance_score_reason": "Clinically relevant psychiatric drug review but no female-specific analysis; review design.",
+      "relevance_score_reason": "Clinically relevant psychiatric drug review but no female-specific analysis and no human trial data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com / General health",
+          "headline": "New Bipolar and Schizophrenia Drugs Don't Work the Same Way in Everyone's Body \u2014 Here's Why That Matters",
+          "hook": "A new review of nine cutting-edge psychiatric drugs finds their effects vary widely from person to person \u2014 and experts say personalized dosing is urgently needed.",
+          "pitch_angle": "As newer treatments for schizophrenia and bipolar I disorder reach patients, a pharmacology review highlights that no two people process these medications the same way, with drug interactions and individual biology playing major roles. For women, who are known to metabolize many psychiatric drugs differently than men, this call for personalized approaches has particular resonance \u2014 even though the review did not analyze sex differences directly."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43223778",
+      "headline": "One IV drug cut nausea in half for bariatric surgery patients compared to standard care",
+      "journal": "Surgery for Obesity and Related Diseases",
+      "pubdate": "2026 Dec 21",
+      "doi": "10.1016/j.soard.2026.11.021",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers retrospectively reviewed 275 patients with obesity who underwent bariatric surgery at a single academic center, comparing those who received preoperative fosaprepitant 150 mg with those who did not. Patients given fosaprepitant had significantly lower rates of postoperative nausea (17.7% vs. 40.0%), vomiting (0.8% vs. 9.3%), and rescue antiemetic use (25.8% vs. 44.0%). No significant difference in hospital length of stay was observed between groups.",
+      "why_it_matters": "Because women undergo bariatric surgery at higher rates than men and are known to be at greater baseline risk for postoperative nausea and vomiting, a drug that cuts nausea rates by more than half could meaningfully improve surgical recovery for this population.",
+      "caveats": "observational design, single-center, retrospective review, no sex-disaggregated data, short follow-up",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Relevant to women undergoing bariatric surgery, but no sex-disaggregated data and observational design.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention / Good Housekeeping",
+          "headline": "A Single IV Drug Before Weight-Loss Surgery Could Cut Your Nausea Risk in Half",
+          "hook": "A pre-surgical dose of a drug called fosaprepitant slashed post-bariatric-surgery nausea rates from 40% down to under 18% in a new study.",
+          "pitch_angle": "Post-operative nausea is one of the most common and distressing complications after bariatric surgery\u2014and women, who make up the majority of patients, are especially prone to it. This research suggests that adding one drug to the pre-surgery routine could dramatically reduce that risk, though larger prospective trials are needed to confirm the findings."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43216290",
+      "headline": "A widely used apathy scale captures distinct dimensions of motivation loss in early schizophrenia",
+      "journal": "Schizophrenia Research",
+      "pubdate": "2026 Dec 19",
+      "doi": "10.1016/j.schres.2026.12.015",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers examined the psychometric properties of the Apathy Evaluation Scale\u2013Clinician version (AES-C) in 177 Chinese patients with first-episode schizophrenia spectrum disorders, with a subset of 77 completing a six-day experience sampling assessment of real-world negative symptoms. An exploratory graph analysis revealed a five-factor structure for apathy, including task completion, motivation, and social apathy. The 'task completion' factor was independently associated with daily-life anhedonia, avolition, and reduced social functioning.",
+      "why_it_matters": "Better measurement of apathy's specific dimensions in early schizophrenia could improve treatment targeting for women, who may present differently than men but are rarely analyzed separately in this research.",
+      "caveats": "single-center, observational design, no sex-disaggregated data, narrow geographic population (Hong Kong Chinese patients)",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Clinically relevant schizophrenia tool validation; no sex-disaggregated data; specialist audience.",
+      "pitch_angles": [
+        {
+          "publication_type": "General health",
+          "headline": "Apathy in Schizophrenia Is More Complex Than Doctors Realized \u2014 And a Better Scale Could Help",
+          "hook": "A new analysis finds that 'apathy' in early schizophrenia isn't one thing \u2014 it's five distinct dimensions that predict real-world functioning differently.",
+          "pitch_angle": "Researchers validated a richer, five-part structure for measuring motivation loss in first-episode schizophrenia, finding that difficulty completing tasks was most strongly tied to social withdrawal in daily life. The finding matters for precision treatment, though the study didn't analyze whether apathy presents differently in women versus men."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Psychiatry",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43207381",
+      "headline": "In the Brazilian Amazon, higher maternal education links to healthier iron levels in toddlers \u2014 but also higher childhood obesity risk",
+      "journal": "The British Journal of Nutrition",
+      "pubdate": "2026 Dec 18",
+      "doi": "10.1017/S0007114526110083",
+      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers analyzed data from 854 mother-child dyads in a Brazilian Amazon birth cohort, using latent profile analysis to identify distinct malnutrition patterns at 24 months. Three profiles emerged: one marked by child iron deficiency and elevated maternal BMI, one largely healthy reference group, and one with high maternal and child BMI. Counterintuitively, higher maternal education was associated with lower odds of iron deficiency in children but higher odds of overweight, suggesting a 'double burden' dynamic tied to socioeconomic transition.",
+      "why_it_matters": "The finding that higher maternal education links to both better micronutrient status and greater overweight risk in young children illustrates how nutrition transitions in low-resource settings create complex, coexisting health challenges for mothers and their children.",
+      "caveats": "observational design, single-region (Brazilian Amazon \u2014 findings may not generalize globally), self-reported outcomes (feeding practices), short follow-up (24 months)",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Maternal and child nutrition focus; large cohort; regionally specific, counterintuitive finding.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention",
+          "headline": "More Education, Better Nutrition \u2014 Except When It Isn't: The Surprising Double Burden Facing Moms and Babies",
+          "hook": "A study of nearly 900 mother-child pairs found that more-educated moms were less likely to have iron-deficient toddlers \u2014 but more likely to have overweight ones.",
+          "pitch_angle": "Research from the Brazilian Amazon shows that as maternal education rises, one nutritional risk falls while another climbs, reflecting a global pattern of nutrition transition. The finding highlights how 'healthy eating' progress can be uneven and raises questions about what mothers everywhere are being told about infant feeding."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43207371",
+      "headline": "Obsessive thinking patterns may be a hidden driver of depression's severity in first-time patients",
+      "journal": "CNS Spectrums",
+      "pubdate": "2026 Dec 18",
+      "doi": "10.1017/S1092852926101394",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a cross-sectional study examining whether 'obsessional dissociation' \u2014 a pattern linking intrusive thoughts with dissociative experiences \u2014 is associated with depression severity, anxiety, obsessions, and insomnia in previously untreated first-episode major depressive disorder. The abstract does not specify sample size, age range, or sex breakdown of participants. Obsessional dissociation was found to be associated with these co-occurring symptoms, suggesting it may represent a distinct clinical feature in early, untreated depression.",
+      "why_it_matters": "Understanding obsessive thought patterns as a component of first-episode depression could help women and their clinicians recognize undertreated symptom clusters earlier.",
+      "caveats": "observational design, cross-sectional design, no sex-disaggregated data, sample size not confirmed in abstract, single-center likely",
+      "fact_check_note": "Abstract does not report sample size, participant demographics, or sex breakdown \u2014 these could not be verified.",
+      "relevance_score": 4,
+      "relevance_score_reason": "Depression highly relevant to women but no sex-disaggregated data and limited abstract detail.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention",
+          "headline": "Your Depression May Have a Hidden Obsessive Side \u2014 And Doctors Are Just Starting to Understand It",
+          "hook": "New research suggests that intrusive, obsessive thinking may be quietly amplifying depression severity in people experiencing it for the very first time.",
+          "pitch_angle": "A new study found that obsessional thought patterns are linked to worse depression, more anxiety, and poorer sleep in first-episode, untreated depression. This matters because those symptoms are often treated separately \u2014 recognizing their connection could change how early depression is managed."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Psychiatry",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43211735",
+      "headline": "Delivering vitamin B2 directly to the colon shifts gut bacteria in ways standard supplements can't, trial finds",
+      "journal": "The American Journal of Clinical Nutrition",
+      "pubdate": "2026 Dec 18",
+      "doi": "10.1016/j.ajcnut.2026.101685",
+      "groundbreaking": "First-in-class human study / Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a 12-week double-blind, randomized, placebo-controlled trial, 348 healthy older adults aged 50\u201370 received colon-targeted vitamin B2 at three doses (1.4, 10, or 75 mg/day) or placebo. Colon-targeted delivery significantly altered gut microbial composition at the higher doses, including increases in Allochristensenella and Lachnospiraceae-associated taxa, and transiently boosted fecal butyrate at the highest dose. No meaningful differences in inflammation, oxidative stress, or GI symptoms were observed between groups.",
+      "why_it_matters": "For women in midlife and beyond \u2014 when gut health and inflammation become increasingly relevant concerns \u2014 this suggests that how and where a nutrient is delivered in the body may matter as much as whether you take it at all.",
+      "caveats": "industry funding [dsm-firmenich], healthy older adults only (not generalizable to younger or clinical populations), short follow-up, no sex-disaggregated data",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Clean RCT, N=348, novel delivery mechanism, but industry-funded and no female-specific analysis.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good",
+          "headline": "The Vitamin B2 Upgrade That Could Actually Change Your Gut Microbiome",
+          "hook": "A new clinical trial found that a colon-targeted form of vitamin B2 significantly shifted gut bacteria composition in ways that standard riboflavin supplements \u2014 absorbed too early in the digestive tract \u2014 simply can't.",
+          "pitch_angle": "Researchers engineered a supplement to deliver riboflavin directly to the colon, where it meaningfully altered the microbiome and temporarily boosted butyrate, a short-chain fatty acid linked to gut health. The finding raises an intriguing question for the supplement-savvy wellness audience: is delivery format the missing ingredient in microbiome support?"
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43211196",
+      "headline": "Probiotics may reduce disability scores in multiple sclerosis patients, meta-analysis finds",
+      "journal": "Nutrition Reviews",
+      "pubdate": "2026 Dec 18",
+      "doi": "10.1093/nutrit/nuag138",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a systematic review and dose-response meta-analysis of randomized controlled trials examining probiotic or synbiotic supplementation in patients with multiple sclerosis. The analysis found a statistically significant reduction in disability scores (EDSS) following supplementation (WMD: -1.853), though improvements in general mental health scores (GHQ) were not significant. MS affects women at roughly three times the rate of men, making this gut-microbiome angle particularly relevant to a female audience.",
+      "why_it_matters": "Since MS disproportionately affects women, early evidence suggesting probiotics may help reduce disability levels could open a new conversation about gut health as an adjunct support strategy.",
+      "caveats": "no sex-disaggregated data, single-region study population (Iran-based authors, potential sample overlap), short follow-up in constituent trials, secondary analysis",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Women-relevant condition, clean RCT meta-analysis design, but no sex-disaggregated data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention",
+          "headline": "Could a Daily Probiotic Help Ease MS Symptoms? New Research Says Maybe",
+          "hook": "A new meta-analysis found that probiotic and synbiotic supplements were associated with significantly lower disability scores in people with multiple sclerosis \u2014 a disease that strikes women far more often than men.",
+          "pitch_angle": "Researchers pooled data from multiple RCTs and found measurable reductions in MS-related disability after probiotic supplementation. Because MS affects three times as many women as men, this gut-health angle offers a timely, lifestyle-accessible hook for readers managing or concerned about autoimmune disease."
+        },
+        {
+          "publication_type": "Well+Good",
+          "headline": "The MS-Gut Connection: Why Researchers Are Looking at Probiotics as a Support Tool",
+          "hook": "New meta-analysis data suggest the gut microbiome may play a meaningful role in multiple sclerosis \u2014 and that probiotics could help reduce disability in people living with the condition.",
+          "pitch_angle": "With MS disproportionately impacting women, findings linking probiotic supplementation to lower disability scores add weight to the gut-brain-immune axis conversation already familiar to wellness audiences. The study also points to dose and duration questions still to be answered, keeping the story forward-looking."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43212693",
+      "headline": "An experimental pill for fragile X syndrome passes its first human safety test \u2014 but the phase 2 trial is in males only",
+      "journal": "Journal of Psychopharmacology (Oxford, England)",
+      "pubdate": "2026 Dec 18",
+      "doi": "10.1177/02698811261512293",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers evaluated MRM-3379, an investigational oral PDE4D inhibitor for fragile X syndrome (FXS), first in animal models (including Fmr1 knockout mice) and then in a phase 1 trial of healthy adults receiving single and repeated daily doses of 1\u201315 mg. Animal studies showed improved cognition and restoration of behavioral phenotypes; in healthy adults, the drug was well tolerated with mostly mild adverse events including nausea, vomiting, dizziness, and headache. A phase 2 study is ongoing exclusively in males with FXS.",
+      "why_it_matters": "Fragile X syndrome affects females as well as males, and early evidence of a tolerable new treatment raises important questions about whether women and girls with FXS will be included in future trials.",
+      "caveats": "no sex-disaggregated data, animal or cell study (preclinical component), small sample (N<100 in human phase), industry funding [Mirum Pharmaceuticals, Inc.], short follow-up, phase 2 trial limited to males",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "First-in-human rare disease trial; phase 2 male-only enrollment raises women's health equity concern.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com",
+          "headline": "A Promising New Drug for Fragile X Syndrome Just Cleared Its First Safety Hurdle \u2014 But Girls Are Being Left Out of the Next Trial",
+          "hook": "An experimental pill for fragile X syndrome was well tolerated in its first human test, but the follow-up efficacy trial will only enroll males.",
+          "pitch_angle": "MRM-3379 showed encouraging safety and cognitive effects in animal models and healthy adults, yet the ongoing phase 2 trial excludes females \u2014 a troubling pattern in a condition that also affects women and girls. The story opens a window onto the persistent problem of women being underrepresented in clinical trials for neurological conditions."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Psychiatry",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43216425",
+      "headline": "Most first-episode psychosis patients still aren't getting clozapine quickly \u2014 even when they need it most",
+      "journal": "Psychiatry Research",
+      "pubdate": "2026 Dec 18",
+      "doi": "10.1016/j.psychres.2026.117725",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This naturalistic cohort study followed 501 individuals with first-episode psychosis (FEP) treated within a public mental health service in Italy over two years, examining patterns of clozapine use at three time points. The proportion of patients receiving clozapine rose from 5.2% at baseline to 8.9% at two years; those on clozapine had higher rates of hospitalization, more schizophrenia-spectrum diagnoses, and longer duration of untreated psychosis. The authors caution that the observational, descriptive design does not allow conclusions about clozapine's comparative effectiveness.",
+      "why_it_matters": "Women with first-episode psychosis may be particularly affected by delayed access to effective medication, as psychosis presentation and treatment response can differ by sex.",
+      "caveats": "observational design, single-center, no sex-disaggregated data, descriptive comparison only, Italian population may limit generalizability",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Clinically relevant psychosis finding but no sex-disaggregated data and observational design.",
+      "pitch_angles": [
+        {
+          "publication_type": "General health",
+          "headline": "The Most Powerful Antipsychotic Is Being Underused in New Psychosis Cases \u2014 Here's What That Means",
+          "hook": "A real-world Italian study found that fewer than 1 in 10 first-episode psychosis patients received clozapine even after two years of care, despite it being the gold-standard treatment for the most severe cases.",
+          "pitch_angle": "Clozapine is considered the most effective medication for treatment-resistant psychosis, yet new data suggest its use remains rare and delayed in first-episode patients. For women \u2014 whose psychosis often presents differently and later than men's \u2014 treatment delays can compound long-term outcomes."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Psychiatry",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43210748",
+      "headline": "IVF culture conditions may shape a baby's health long after birth, review finds",
+      "journal": "Biology of Reproduction",
+      "pubdate": "2026 Dec 18",
+      "doi": "10.1093/biolre/ioag285",
+      "groundbreaking": "Relevant women's health finding / Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers reviewed evidence across mice, cattle, pigs, and humans on how the artificial environment used to grow embryos during IVF differs from the natural reproductive tract. The review found that embryos can reach the blastocyst stage despite significant metabolic and molecular disruptions \u2014 meaning looking normal under a microscope does not guarantee biological health. Animal studies show these culture conditions can influence placental development and postnatal physiology, and human studies link culture-medium composition to birth weight and childhood growth, though evidence for adult health effects remains limited.",
+      "why_it_matters": "For women undergoing IVF, early evidence suggests the lab environment used to grow embryos may have lasting effects on their child's growth and development.",
+      "caveats": "review article (not original research), animal study data included, limited long-term human outcome data",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "IVF/reproductive health topic fit; review not original data limits score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good",
+          "headline": "Your IVF Lab's Culture Medium Could Influence Your Baby's Birth Weight \u2014 Here's What Researchers Are Finding",
+          "hook": "The fluid used to grow embryos during IVF may do more than keep them alive \u2014 early evidence suggests it could shape a child's growth.",
+          "pitch_angle": "A new review found that IVF culture conditions can alter embryo metabolism and gene expression in ways that influence birth weight and childhood growth. The finding is a wake-up call that 'normal-looking' embryos aren't necessarily biologically identical to naturally conceived ones."
+        },
+        {
+          "publication_type": "Prevention",
+          "headline": "IVF Labs Are Rethinking the Fluid That Grows Embryos \u2014 And It Could Matter for Your Child's Health",
+          "hook": "New research suggests the lab environment for IVF embryos may leave a biological fingerprint that persists into childhood.",
+          "pitch_angle": "A comprehensive review found that IVF culture media \u2014 the nutrient solution embryos develop in \u2014 is associated with differences in birth weight and early childhood growth in human studies. Experts are now calling for more physiologically informed lab conditions and long-term tracking of IVF-conceived children."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Womens Health & Reproduction",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43207350",
+      "headline": "Beetroot juice plus vitamin C improved blood vessel function in older women with obesity \u2014 but didn't budge blood pressure",
+      "journal": "The British Journal of Nutrition",
+      "pubdate": "2026 Dec 18",
+      "doi": "10.1017/S0007114526109763",
+      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a randomized, double-blind, placebo-controlled crossover trial, 15 participants (13 women, 2 men; mean age ~55; mean BMI ~34) completed three 3-day interventions: beetroot juice plus vitamin C, beetroot juice alone, or a control. The combination of dietary nitrate and vitamin C significantly improved flow-mediated vasodilation \u2014 a measure of endothelial (blood vessel) function \u2014 compared to control, while beetroot juice alone did not. Notably, neither intervention reduced resting blood pressure, countering a common expectation.",
+      "why_it_matters": "For middle-aged women with overweight or obesity \u2014 a group at elevated cardiovascular risk \u2014 early evidence suggests that combining dietary nitrate with vitamin C may improve blood vessel flexibility even when blood pressure remains unchanged, pointing to a potentially underexplored cardiovascular benefit.",
+      "caveats": "small sample (N<100), very short follow-up (3 days), no vitamin C-only condition (limits causal interpretation), majority-female but not analyzed separately by sex, single-center",
+      "fact_check_note": "The abstract explicitly notes that the absence of a vitamin C-only arm means it is unclear whether the effect is synergistic or driven by vitamin C alone \u2014 this uncertainty should be reflected in any coverage.",
+      "relevance_score": 6,
+      "relevance_score_reason": "Majority-female sample; cardiovascular relevance; counterintuitive BP finding; very small N and 3-day follow-up limit score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention",
+          "headline": "Beetroot Juice and Vitamin C Together May Boost Blood Vessel Health in Women With Obesity \u2014 Even Without Lowering Blood Pressure",
+          "hook": "Combining beetroot juice with vitamin C improved a key marker of cardiovascular health in mostly middle-aged women with obesity \u2014 even though blood pressure didn't change.",
+          "pitch_angle": "A small but carefully designed crossover trial found that the two-supplement combo improved how well blood vessels dilate, a sign of better vascular health, in a group that's at heightened heart risk. The finding is preliminary and limited by its tiny size and three-day duration, but it raises intriguing questions about nutrient synergy for women's heart health."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43223011",
+      "headline": "Many Young People With First-Episode Psychosis May Actually Have ADHD or Autism Traits \u2014 Not Pure Psychosis",
+      "journal": "Psychiatry Research",
+      "pubdate": "2026 Dec 18",
+      "doi": "10.1016/j.psychres.2026.117721",
+      "groundbreaking": "First-in-class human study / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a cross-sectional latent profile analysis of 200 young people aged 15\u201325 receiving treatment at Australian early psychosis services, using standardized measures of psychosis symptoms, ADHD traits, and autistic traits. Four distinct subgroups emerged: about 37% showed primarily executive-attentional difficulties resembling ADHD rather than classic psychotic symptoms, while only 15% showed broad symptom burden across all domains. The findings suggest that a substantial proportion of young people diagnosed with first-episode psychosis may have ADHD or autistic trait profiles that could be misidentified as or overlap with psychosis.",
+      "why_it_matters": "For young women \u2014 who are frequently underdiagnosed with both ADHD and autism \u2014 this research suggests that a psychosis diagnosis in adolescence or young adulthood may sometimes mask or co-occur with neurodevelopmental conditions that require different support.",
+      "caveats": "observational design, cross-sectional, single-country (Australia), small sample (N=200), no sex-disaggregated data",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Human study, clinically relevant; no sex-disaggregated data limits women's health framing.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good",
+          "headline": "Could 'First-Episode Psychosis' Actually Be Undiagnosed ADHD or Autism in Young Women?",
+          "hook": "A new study found that more than a third of young people diagnosed with first-episode psychosis showed profiles that looked far more like ADHD than classic psychosis.",
+          "pitch_angle": "Researchers identified four distinct subgroups in young people newly diagnosed with psychosis, with the largest group showing attention and executive-function difficulties rather than psychotic symptoms \u2014 raising questions about whether neurodevelopmental conditions are being missed or misread, particularly in young women who are already underdiagnosed with ADHD and autism."
+        },
+        {
+          "publication_type": "The Cut",
+          "headline": "The Psychosis Diagnosis That Might Actually Be Something Else",
+          "hook": "New research suggests a large share of young people entering psychosis treatment may have ADHD or autistic traits that have gone unrecognized \u2014 not straightforward psychosis.",
+          "pitch_angle": "A study of 200 young Australians in early psychosis care found four clinically distinct profiles, with the most common resembling ADHD rather than psychosis \u2014 a finding with particular implications for young women, who historically face the longest diagnostic delays for neurodevelopmental conditions."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Psychiatry",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43206171",
+      "headline": "A simple wearable glucose sensor may predict who responds best to a popular diabetes drug",
+      "journal": "Diabetes, Obesity and Metabolism",
+      "pubdate": "2026 Dec 17",
+      "doi": "10.1111/dom.71686",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers developed a new method using continuous glucose monitoring (CGM) data to estimate the renal threshold for glucose (RTG) \u2014 the blood sugar level at which the kidneys begin spilling glucose into urine \u2014 in 7,993 patients with Type 2 diabetes in Shanghai, China. The integral-based method used 24-hour CGM profiles alongside kidney function measurements to calculate RTG, then validated a simplified version using estimated (rather than measured) kidney function. RTG was found to be strongly correlated with a specific CGM metric (time above 250 mg/dL), and a machine learning model was developed to allow easier clinical use.",
+      "why_it_matters": "Understanding an individual's RTG could help clinicians predict how well a widely prescribed class of diabetes medications (SGLT2 inhibitors) will work for them \u2014 a step toward more personalized diabetes management for the millions of women living with Type 2 diabetes.",
+      "caveats": "single-center, no sex-disaggregated data, narrow to single region (Shanghai, China) with limited generalizability to non-Asian populations",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Diabetes management topic, large N, but no sex-disaggregated data and single-region sample.",
       "pitch_angles": [
         {
           "publication_type": "Prevention / Health.com",
-          "headline": "Nine New Drugs for Bipolar Disorder and Schizophrenia Are in the Pipeline \u2014 What Women Should Know",
-          "hook": "A new review maps how nine emerging psychiatric drugs behave in the body \u2014 but experts say dosing guidelines still largely ignore how women process these medications differently.",
-          "pitch_angle": "Women with schizophrenia or bipolar I disorder often respond to psychiatric drugs differently due to hormonal fluctuations, yet few drug trials break down pharmacokinetic data by sex. This review of nine new treatments highlights the gap \u2014 and why personalized dosing approaches are urgently needed."
+          "headline": "Your Continuous Glucose Monitor Could Soon Predict Whether Your Diabetes Medication Will Work",
+          "hook": "A new method using CGM data may reveal why the same diabetes drug works dramatically better for some people than others.",
+          "pitch_angle": "Researchers found that data from wearable glucose monitors can estimate a kidney-based threshold that predicts response to SGLT2 inhibitors, one of the most commonly prescribed diabetes drug classes. The finding suggests personalized diabetes treatment may one day rely on data women are already collecting with their CGM devices."
         }
       ],
-      "run_date": "2026-12-21",
+      "run_date": "2026-12-22",
       "category": "Endocrinology & Metabolism",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43202888",
+      "headline": "First-trimester anomaly scans are shifting when pregnancy terminations happen \u2014 but not whether they do",
+      "journal": "Prenatal Diagnosis",
+      "pubdate": "2026 Dec 17",
+      "doi": "10.1002/pd.70334",
+      "groundbreaking": "Relevant women's health finding / First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a retrospective cohort study at Amsterdam UMC comparing 4,361 pregnant women referred for advanced ultrasound before and after the introduction of a first-trimester anomaly scan (FTAS) program (July 2020\u2013November 2022). Overall median gestational age at referral did not change significantly, but the proportion of terminations occurring before 20 weeks rose from 6.1% to 19.9%, while terminations at or after 20 weeks fell from 50.9% to 37.5%. Earlier detection was most pronounced for facial, spinal, cardiac, and limb anomalies.",
+      "why_it_matters": "Earlier detection of fetal anomalies through first-trimester scanning gives pregnant women more time and options when making difficult pregnancy decisions, potentially reducing the need for later terminations.",
+      "caveats": "retrospective design, single-center (Netherlands), findings may reflect Dutch healthcare context",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Reproductive health finding with real-world impact; single-center retrospective limits score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com",
+          "headline": "Earlier Prenatal Scans Are Changing the Timeline of Difficult Pregnancy Decisions",
+          "hook": "A new study found that adding a first-trimester anomaly scan dramatically shifted terminations to earlier in pregnancy \u2014 without changing overall rates.",
+          "pitch_angle": "When a Dutch hospital introduced first-trimester anomaly scanning, the share of pregnancy terminations occurring before 20 weeks tripled \u2014 giving families more time to process diagnoses and make decisions with more options available. The findings suggest that expanding early fetal scanning programs could have profound implications for reproductive autonomy."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Womens Health & Reproduction",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43205648",
+      "headline": "Surgeons master minimally invasive nipple-sparing mastectomy faster than expected \u2014 with a catch",
+      "journal": "Journal of Gynecology Obstetrics and Human Reproduction",
+      "pubdate": "2026 Dec 17",
+      "doi": "10.1016/j.jogoh.2026.103356",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers at a single French hospital tracked the first 43 endoscopic nipple-sparing mastectomies (E-NSM) with immediate implant reconstruction performed by one surgeon on 20 women between 2018 and 2024. Using cumulative sum analysis, surgical competency was reached after the 17th procedure, though efficiency measured by tissue-removal rate plateaued after just the 5th. The major complication rate at one month was 18%, with a 9% minor complication rate.",
+      "why_it_matters": "For women at high genetic risk of breast cancer, this suggests a less invasive, more accessible alternative to robotic mastectomy may have a faster learning curve than previously assumed \u2014 though complication rates warrant monitoring.",
+      "caveats": "small sample (N<100), single-center, observational design, short follow-up, secondary analysis",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Women-specific surgical procedure; small sample and single-center limit generalizability.",
+      "pitch_angles": [
+        {
+          "publication_type": "Women's Health Magazine / Health.com",
+          "headline": "A Less Invasive Mastectomy Option Is Getting Easier for Surgeons to Learn \u2014 Here's What That Means for Patients",
+          "hook": "A minimally invasive nipple-sparing mastectomy technique may have a surprisingly short learning curve, potentially making it more widely available to women who choose preventive surgery.",
+          "pitch_angle": "French surgeons reached competency in an endoscopic nipple-sparing mastectomy after as few as 17 procedures, suggesting this less scarring alternative to robotic surgery could become more broadly accessible. For women with BRCA mutations weighing their options, this early data is worth watching \u2014 though the 18% major complication rate means it's still early days."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Womens Health & Reproduction",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43217829",
+      "headline": "Feeling Misunderstood \u2014 Not Just Lonely \u2014 May Be the Real Driver of Depression in College Freshmen",
+      "journal": "Psychiatry Research",
+      "pubdate": "2026 Dec 17",
+      "doi": "10.1016/j.psychres.2026.117715",
+      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers surveyed 6,406 first-year university students in Chongqing, China, using validated scales for loneliness, depressive symptoms, and interpersonal sensitivity, then applied network and mediation analyses to map how these constructs interact. The strongest connection in the network was between feeling inferior and negative self-evaluation, while feeling misunderstood or unsympathized with emerged as the most central node linking loneliness to depression. Interpersonal sensitivity partially mediated the loneliness\u2013depression relationship, suggesting it may be a key psychological mechanism \u2014 not just a symptom \u2014 in this transition period.",
+      "why_it_matters": "College-age women report disproportionately high rates of loneliness and depression, and understanding that the feeling of being misunderstood \u2014 not simply social isolation \u2014 may be a critical link could inform more targeted mental health support during the first-year transition.",
+      "caveats": "observational design, cross-sectional, single-center, self-reported outcomes, single-country (China), no sex-disaggregated data",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Large sample, clear wellness hook; no sex-disaggregated data, single-country context.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good",
+          "headline": "Loneliness Isn't the Whole Story: Why Feeling Misunderstood May Be What's Really Making College Students Depressed",
+          "hook": "A study of more than 6,000 college freshmen found that the feeling of being misunderstood \u2014 not just being alone \u2014 was the strongest single link between loneliness and depression.",
+          "pitch_angle": "Network analysis revealed that interpersonal sensitivity, especially the sense that others don't sympathize with you, partially explains why lonely college students develop depressive symptoms \u2014 a finding that shifts the conversation from social contact to emotional attunement and may point toward new ways to support first-year students struggling with their mental health."
+        },
+        {
+          "publication_type": "Prevention",
+          "headline": "New Research Pinpoints the Exact Feeling That Turns College Loneliness Into Depression",
+          "hook": "It's not just being alone \u2014 feeling like nobody gets you may be the emotional tipping point that links loneliness to depression in young adults.",
+          "pitch_angle": "A large study of first-year college students found that interpersonal sensitivity \u2014 particularly feeling misunderstood or unsympathized with \u2014 mediates the well-known link between loneliness and depressive symptoms, suggesting that interventions focused on emotional validation rather than just social connection could be more effective for this age group."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Psychiatry",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43202490",
+      "headline": "Five years of gender-affirming hormones reshape kidney markers in opposite directions for trans men and trans women \u2014 but no one developed kidney disease",
+      "journal": "Clinical Endocrinology",
+      "pubdate": "2026 Dec 17",
+      "doi": "10.1111/cen.70247",
+      "groundbreaking": "First-in-class human study / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers at the University of Bologna followed 165 hormone-na\u00efve transgender and gender-nonconforming adults for five years after beginning gender-affirming hormone therapy (GAHT), tracking kidney function markers, blood pressure, uric acid, lean mass, and metabolic biomarkers throughout. In transmasculine individuals (assigned female at birth), serum creatinine rose and estimated kidney filtration rate fell alongside gains in lean mass, while blood pressure increased modestly; in transfeminine individuals (assigned male at birth), the opposite pattern emerged \u2014 creatinine fell, kidney filtration improved, and lean mass declined. No participant developed acute kidney injury or incident kidney disease over five years, and the type of anti-androgen used was associated with differences in blood pressure and uric acid levels.",
+      "why_it_matters": "As more transgender adults initiate long-term hormone therapy, this five-year longitudinal data suggests kidney function markers shift in predictable, sex-steroid-driven directions \u2014 information that could guide how clinicians interpret routine lab results and monitor cardiometabolic health in trans patients over time.",
+      "caveats": "single-center, observational design, no control group, predominantly young adult sample",
+      "fact_check_note": "",
+      "relevance_score": 8,
+      "relevance_score_reason": "Longitudinal human cohort, reproductive/endocrine health, counterintuitive sex-steroid-specific kidney findings, strong women's health hook.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / The Cut",
+          "headline": "Five Years of Gender-Affirming Hormones Change Kidney Lab Values \u2014 But in Very Different Ways Depending on Which Hormones You Take",
+          "hook": "New five-year data shows that testosterone and estrogen therapy each shift kidney markers in opposite directions \u2014 a finding that could change how doctors interpret routine bloodwork for trans patients.",
+          "pitch_angle": "A longitudinal Italian study found that trans men on testosterone showed rising creatinine and falling kidney filtration rates (mirroring the typical male pattern), while trans women on estrogen showed the reverse \u2014 with no one developing actual kidney disease. The findings suggest that standard lab reference ranges, most of which are sex-based, may need to be interpreted differently for transgender patients on long-term hormone therapy."
+        },
+        {
+          "publication_type": "Prevention / Health.com",
+          "headline": "Gender-Affirming Hormones Appear Safe for Kidneys Over Five Years, But They Do Change Lab Results in Important Ways",
+          "hook": "A reassuring new study found no kidney disease after five years of hormone therapy \u2014 but it did reveal that testosterone and estrogen each shift kidney markers in ways that could confuse standard blood tests.",
+          "pitch_angle": "Researchers tracked kidney health in 165 transgender adults over five years and found no cases of kidney injury, but documented predictable, hormone-driven shifts in creatinine and filtration rate that mirror biological sex differences. For trans patients and their doctors, understanding these shifts may be key to avoiding misinterpretation of routine health screenings."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43200570",
+      "headline": "A new oral psychedelic produces mild effects without cognitive impairment in first human trial",
+      "journal": "Journal of Psychopharmacology (Oxford, England)",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1177/02698811261510977",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a first-in-human, randomized, double-blind, placebo-controlled single-ascending-dose trial of MSD-001 (5-MeO-MiPT), an oral tryptamine psychedelic, in 47 healthy adults stratified by a drug-metabolizing genetic variant (CYP2D6 phenotype). Doses from 0.5 to 10 mg were tested, with pharmacodynamic effects most evident at 6\u201310 mg. The compound was found to be safe and well tolerated, producing mild visual effects and positive affect without detectable cognitive or psychomotor impairment.",
+      "why_it_matters": "Early evidence suggests this new class of psychedelic may offer a milder, shorter-lasting effect profile that could be relevant to future mental health treatment research for women.",
+      "caveats": "small sample (N<100), no sex-disaggregated data, single-center, short follow-up, industry funding [Mindstate Design Labs, Inc.]",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "First-in-human psychedelic trial; no female-specific data; limited women's health hook.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good",
+          "headline": "A New Psychedelic Compound Just Passed Its First Human Safety Test \u2014 Here's What That Means",
+          "hook": "A novel oral psychedelic produced mild, time-limited effects with no cognitive impairment in its very first human trial.",
+          "pitch_angle": "Researchers tested a new tryptamine psychedelic on 47 healthy adults and found it safe and well tolerated at low doses, adding to the growing pipeline of psychedelic-assisted mental health therapies. While the study didn't break down results by sex, the broader psychedelic therapy conversation is increasingly relevant to women seeking alternatives for anxiety and depression."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Psychiatry",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43216423",
+      "headline": "In depressed kids, a 'psychoticism' personality trait predicts hostility and paranoia \u2014 not just sadness",
+      "journal": "Psychiatry Research",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1016/j.psychres.2026.117711",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers in China conducted a cross-sectional study of 441 treatment-naive first-episode depressed outpatients aged 8\u201316 years, assessing personality using the Eysenck Personality Questionnaire Psychoticism (P) scale alongside depression and symptom measures. Psychoticism scores were significantly elevated above population norms, and the P dimension was most strongly and independently associated with hostility, paranoid ideation, and psychotic-type symptoms \u2014 not depression severity alone. The P \u00d7 sex interaction was non-significant, suggesting this externalizing pattern was similar across boys and girls in this sample.",
+      "why_it_matters": "Recognizing that depressed girls may present with hostility and paranoia rather than sadness alone could help parents, teachers, and clinicians avoid missing or misdiagnosing depression in adolescent females.",
+      "caveats": "observational design, cross-sectional design, single-center, self-reported outcomes, Chinese clinical population may limit generalizability",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Human data, female-inclusive youth sample, adolescent mental health hook; cross-sectional limits causality.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good",
+          "headline": "Depressed Teen Girls Aren't Always Sad \u2014 Sometimes They're Angry and Paranoid, New Research Suggests",
+          "hook": "A new study found that in depressed children and adolescents, a personality trait linked to hostility and paranoia is a stronger signal of depression than sadness \u2014 and it shows up equally in girls and boys.",
+          "pitch_angle": "Research on 441 depressed kids aged 8\u201316 found that an 'externalizing' personality pattern \u2014 marked by hostility and paranoid thinking \u2014 is independently associated with depression beyond its severity. For girls especially, this challenges the stereotype that depression always looks like withdrawal or crying, and could mean many are going unrecognized."
+        },
+        {
+          "publication_type": "Good Housekeeping",
+          "headline": "Is Your Daughter's Anger Actually Depression? What New Research Says About Teen Girls' Mental Health",
+          "hook": "New research suggests depression in kids can look a lot more like hostility and suspicion than sadness \u2014 a finding that could change how parents spot warning signs.",
+          "pitch_angle": "A study of 441 first-episode depressed youth found that a personality trait associated with hostility and paranoid thinking was more closely linked to depression than low mood alone. Parents and caregivers who know to watch for anger and distrust \u2014 not just tears \u2014 may be better positioned to get their kids help earlier."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Psychiatry",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43216364",
+      "headline": "A routine first-trimester blood protein may flag glucose problems and larger babies in PCOS pregnancies",
+      "journal": "Placenta",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1016/j.placenta.2026.12.013",
+      "groundbreaking": "Relevant women's health finding / First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a prospective cohort of 659 pregnant women (248 with PCOS, 411 without) in Turkey, researchers examined whether first-trimester levels of PAPP-A \u2014 a protein already measured in routine prenatal screening \u2014 could predict glucose problems and newborn size in PCOS pregnancies. Women with PCOS had significantly higher PAPP-A levels, and higher PAPP-A was independently associated with impaired glucose metabolism (OR 2.08) and large-for-gestational-age birth (OR 1.58). The association with broader adverse perinatal outcomes became non-significant once excessive fetal growth was removed from the analysis, suggesting that large baby size drove much of the risk signal.",
+      "why_it_matters": "For the roughly 1 in 10 women with PCOS, a blood marker already collected in routine first-trimester screening may one day help identify pregnancies at higher risk for gestational glucose problems and oversized babies.",
+      "caveats": "single-center (Turkey), observational design, glucose impairment not fully detailed as GDM diagnosis",
+      "fact_check_note": "",
+      "relevance_score": 8,
+      "relevance_score_reason": "PCOS + pregnancy; prospective cohort N=659; clear clinical relevance for women.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention",
+          "headline": "Women With PCOS May Get an Early Warning About Pregnancy Risks From a Routine Blood Test",
+          "hook": "A protein already measured in standard prenatal screening may predict blood sugar problems and oversized babies in women with PCOS \u2014 before any symptoms appear.",
+          "pitch_angle": "A new study of 659 pregnant women found that higher first-trimester PAPP-A levels were associated with impaired glucose metabolism and large-for-gestational-age babies specifically in PCOS pregnancies. Because PAPP-A is already part of routine first-trimester screening, the finding suggests a potential low-cost way to flag higher-risk pregnancies early \u2014 though experts say more research is needed before it changes clinical practice."
+        },
+        {
+          "publication_type": "Well+Good",
+          "headline": "If You Have PCOS and Are Pregnant, This Routine First-Trimester Test May Tell You More Than You Think",
+          "hook": "Research suggests a standard prenatal blood marker measured as early as 11 weeks may signal future metabolic risks for pregnant women with PCOS.",
+          "pitch_angle": "A prospective cohort study found that PAPP-A \u2014 measured in millions of pregnancies as part of Down syndrome screening \u2014 was elevated in PCOS pregnancies and linked to higher odds of glucose problems and bigger-than-expected babies. For women with PCOS navigating pregnancy, it's another reason why early, proactive monitoring matters."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Womens Health & Reproduction",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43216467",
+      "headline": "An eye ultrasound test hyped for early preeclampsia detection doesn't hold up under scrutiny",
+      "journal": "European Journal of Obstetrics, Gynecology, and Reproductive Biology",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1016/j.ejogrb.2026.115623",
+      "groundbreaking": "Counterintuitive finding / Overturns prior research",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a systematic review of studies using ophthalmic artery Doppler ultrasound in the first and second trimesters to predict late-onset preeclampsia (at or after 34 weeks), searching five databases through August 2026. Only three prospective cohorts involving 1,784 pregnant women qualified, and just one cohort of 440 women provided direct accuracy data for late-onset preeclampsia specifically. The only direct estimate found \u2014 for a first-trimester blood-flow measurement \u2014 showed an AUC of 0.53 (essentially no better than chance) and adding it to existing screening models actually reduced sensitivity from 50% to 36%.",
+      "why_it_matters": "Late-onset preeclampsia is the more common and often less-predicted form of this dangerous pregnancy complication, and this review suggests a promising-sounding eye ultrasound tool adds no meaningful predictive value with current evidence.",
+      "caveats": "observational design, small sample (N<100 for direct-evidence cohort), short follow-up, secondary analysis, very low GRADE certainty of evidence",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Counterintuitive finding in pregnant women; directly relevant reproductive health topic with clinical implications.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com / Well+Good",
+          "headline": "Doctors Hoped This Pregnancy Eye Scan Could Predict Preeclampsia Early \u2014 New Evidence Says It Can't",
+          "hook": "A non-invasive ultrasound of the eye's blood vessels was hoped to flag late-onset preeclampsia before it strikes \u2014 but the most rigorous review to date finds it performs no better than chance alone.",
+          "pitch_angle": "Late-onset preeclampsia \u2014 the form that develops after 34 weeks \u2014 is notoriously hard to predict, so researchers were excited about ophthalmic artery Doppler as a new screening tool. But a systematic review of the best available evidence found the test adds nothing to existing screening, a sobering reminder that promising diagnostic ideas need rigorous human data before they reach clinical practice."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Womens Health & Reproduction",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43197267",
+      "headline": "A rare, 'silent' pituitary tumor may secretly produce a bone hormone \u2014 and that could explain why it acts so aggressively",
+      "journal": "Pituitary",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1007/s11102-026-01810-6",
+      "groundbreaking": "Counterintuitive finding / First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers at Huashan Hospital in Shanghai studied 155 patients with silent corticotroph adenomas (SCAs) \u2014 a type of pituitary tumor that doesn't cause obvious cortisol-excess symptoms but often behaves aggressively \u2014 to investigate whether these tumors produce parathyroid hormone (PTH), a hormone normally associated with calcium and bone regulation. Using RNA sequencing, patient-derived tumor cultures, and a surgical cohort of 250 patients across six pituitary adenoma subtypes, they found that PTH transcripts were enriched specifically in SCA tumor cells, and that SCA cultures released higher PTH concentrations than other subtypes. Both tumor PTH expression and preoperative blood PTH levels were associated with higher proliferation markers, larger tumor size, bone invasion, and incomplete surgical removal.",
+      "why_it_matters": "Silent corticotroph adenomas disproportionately affect women and are notoriously difficult to fully remove surgically; if elevated PTH levels in the blood can flag which tumors will be most invasive, it may offer clinicians an accessible pre-surgical warning sign.",
+      "caveats": "single-center, retrospective design, small subsample with elevated serum PTH (n=9 of 155), no sex-disaggregated analysis reported",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Counterintuitive finding, women-relevant condition, human cohort, but retrospective and no sex-disaggregated data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Health.com",
+          "headline": "A 'Silent' Brain Tumor That Mostly Affects Women May Be Betraying Itself Through an Unexpected Blood Test",
+          "hook": "A type of pituitary tumor that causes no obvious symptoms may be quietly producing a hormone your doctor already tests for \u2014 and high levels could signal serious trouble ahead.",
+          "pitch_angle": "New research finds that silent corticotroph adenomas \u2014 pituitary tumors that disproportionately affect women \u2014 may secrete parathyroid hormone (PTH), a marker routinely checked in standard bloodwork. Higher PTH was linked to more invasive, harder-to-remove tumors, raising the possibility that an ordinary blood test could one day help catch aggressive cases earlier."
+        },
+        {
+          "publication_type": "Prevention",
+          "headline": "Could a Routine Blood Test Predict the Most Dangerous Kind of Pituitary Tumor?",
+          "hook": "Doctors may already have a clue hiding in standard lab results about which pituitary tumors will behave most aggressively.",
+          "pitch_angle": "Researchers found that silent pituitary tumors \u2014 which often go undiagnosed because they don't cause the hallmark symptoms of cortisol excess \u2014 appear to secrete parathyroid hormone, and higher PTH levels were associated with larger, more invasive tumors and incomplete surgery. For women, who are more likely to develop these tumors, the finding could eventually translate into better pre-surgical planning."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43205275",
+      "headline": "Scientists identify a protein that may mark active placental damage in early-onset preeclampsia",
+      "journal": "Placenta",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1016/j.placenta.2026.12.015",
+      "groundbreaking": "First-in-class human study / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Oxford University researchers examined a structural protein called COLXVIIA1 \u2014 previously unstudied in pregnancy \u2014 in placental tissue and blood from women with early-onset preeclampsia (EOPE) and normotensive controls, using immunohistochemistry, immunoblotting, and paired blood samples. COLXVIIA1 was found exclusively in placental trophoblast cells, and in EOPE it accumulated specifically at sites of active injury including perivillous fibrin deposits, suggesting it reflects ongoing placental damage rather than general dysfunction. Circulating COLXVIIA1 levels were elevated in women with EOPE, and the protein was associated with trophoblast-derived small extracellular vesicles, pointing toward a potential role as a blood-based biomarker of active placental injury.",
+      "why_it_matters": "Early-onset preeclampsia is one of the most dangerous pregnancy complications, and a blood biomarker that reflects active placental damage \u2014 not just downstream effects \u2014 could eventually improve how quickly and accurately it is identified.",
+      "caveats": "small sample (N<100 likely based on truncated abstract), single-center (Oxford), early-stage biomarker research, mechanistic study",
+      "fact_check_note": "Abstract was truncated; sample sizes for circulating biomarker analysis could not be fully verified. Caveats reflect this uncertainty.",
+      "relevance_score": 7,
+      "relevance_score_reason": "Preeclampsia biomarker; first-in-class human tissue/blood study; truncated abstract limits verification.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com",
+          "headline": "Researchers Found a Protein That Could One Day Signal Dangerous Pregnancy Complications in a Blood Test",
+          "hook": "A newly characterized protein found only in placental cells appears in the bloodstream during early-onset preeclampsia \u2014 and may point to active damage happening in real time.",
+          "pitch_angle": "Oxford researchers found that COLXVIIA1, a collagen protein never before studied in pregnancy, accumulates at sites of placental injury in early-onset preeclampsia and shows up at elevated levels in maternal blood. Early-onset preeclampsia can develop as early as 20 weeks and carries serious risks for both mother and baby, making better biomarkers a critical unmet need."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Womens Health & Reproduction",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43187795",
+      "headline": "Brain scans reveal distinct reward-circuit differences between two types of depression \u2014 even before any treatment begins",
+      "journal": "European Archives of Psychiatry and Clinical Neuroscience",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1007/s00406-026-02457-x",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers used resting-state fMRI to compare reward-network functional connectivity in 31 patients with melancholic major depressive disorder (MDD), 28 with non-melancholic MDD, and 32 healthy controls \u2014 all first-episode, drug-na\u00efve patients recruited in China. Melancholic MDD showed decreased connectivity between the left prefrontal cortex and left striatum, and increased connectivity between the right prefrontal cortex and right temporal cortex, compared to non-melancholic MDD. ROC analyses found these connectivity patterns discriminated the two subtypes with approximately 74\u201378% accuracy.",
+      "why_it_matters": "Because women are diagnosed with depression at nearly twice the rate of men, identifying biological markers that distinguish depression subtypes could eventually help women receive more targeted, effective treatment.",
+      "caveats": "small sample (N<100), single-center, observational design, no sex-disaggregated data, narrow geographic population (China), short follow-up",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Neuroimaging depression subtype finding; women's health relevance indirect; small single-center sample.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention",
+          "headline": "Your Brain Scans Could One Day Tell Doctors Which Type of Depression You Have",
+          "hook": "A new study found that two subtypes of depression look distinctly different in brain scans \u2014 even before a patient takes a single medication.",
+          "pitch_angle": "Researchers identified specific reward-circuit differences in the brains of people with melancholic versus non-melancholic depression, raising the possibility of more precise, personalized treatment down the road. While the study didn't examine sex differences, women \u2014 who are disproportionately affected by depression \u2014 stand to benefit most from tools that can distinguish between subtypes early."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Psychiatry",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43189223",
+      "headline": "Adults with intellectual disabilities say they feel shut out of their own cancer care",
+      "journal": "Journal of Intellectual & Developmental Disability",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.3109/13668250.2026.2762416",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted a scoping review and thematic synthesis of published literature reporting first-person accounts from adults with intellectual disabilities and cancer, following PRISMA-ScR guidance and searching four major databases. Twelve studies met inclusion criteria, capturing the perspectives of 24 people. Three themes emerged: wanting to be meaningfully included in care, supported to express authentic feelings, and provided tailored medical and social support.",
+      "why_it_matters": "Women with intellectual disabilities face compounded health inequities, and this review highlights their own voices calling for more inclusive and personalized cancer survivorship care.",
+      "caveats": "small sample (N<100), observational design, self-reported outcomes, no sex-disaggregated data",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Equity-relevant finding but very small evidence base; no sex-disaggregated data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Health.com",
+          "headline": "Cancer Patients with Intellectual Disabilities Say Doctors Don't Include Them in Their Own Care",
+          "hook": "Adults with intellectual disabilities who survived cancer say they were left out of conversations about their own treatment \u2014 and they want that to change.",
+          "pitch_angle": "A new review synthesizing first-person accounts found that cancer survivors with intellectual disabilities consistently felt excluded from medical decisions and unsupported in expressing their feelings, raising urgent questions about health equity for a vulnerable population that includes many women."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Psychiatry",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43191352",
+      "headline": "Skipping the pre-abortion ultrasound appears just as safe \u2014 and gets patients treated faster",
+      "journal": "Acta Obstetricia et Gynecologica Scandinavica",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1111/aogs.70402",
+      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers compared outcomes for 1,439 women seeking first-trimester medical abortion at Helsinki University Central Hospital, contrasting a traditional cohort receiving routine pre-abortion ultrasonography (n=699, 2024) with a cohort screened via interview-only using the RCOG decision aid (n=740, 2025). The interview-only group had a higher rate of complete abortion (95.0% vs. 88.8%) and fewer overall complications (5.0% vs. 11.2%), though ongoing pregnancy rates were slightly higher (1.4% vs. 0.3%). Rates of serious adverse events including ectopic pregnancy and emergency surgery did not differ significantly between groups, and interview-only patients received care earlier (mean gestational age 44 vs. 53 days).",
+      "why_it_matters": "This suggests that for carefully screened patients, skipping routine ultrasound before a medication abortion may be safe and could meaningfully reduce delays in accessing care.",
+      "caveats": "observational design, single-center, retrospective data, non-US/Nordic healthcare context, slight increase in ongoing pregnancy rate in interview-only group",
+      "fact_check_note": "",
+      "relevance_score": 8,
+      "relevance_score_reason": "Reproductive health, all-female sample N>100, counterintuitive finding, clean comparative cohort design.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Health.com",
+          "headline": "You Might Not Need an Ultrasound Before a Medication Abortion \u2014 New Research Explains Why",
+          "hook": "A new study found that skipping the pre-abortion ultrasound and using an interview-based screening tool was just as safe \u2014 and got patients into treatment nearly two weeks earlier.",
+          "pitch_angle": "Researchers in Finland found that women screened by interview alone before medication abortion had fewer complications and earlier access to care than those who received routine ultrasound first. For readers navigating abortion access, this research suggests that streamlined protocols could reduce barriers without compromising safety."
+        },
+        {
+          "publication_type": "The Cut",
+          "headline": "New Research Backs Skipping the Mandatory Ultrasound Before Medication Abortion",
+          "hook": "In a country where abortion is freely accessible, researchers found that dropping the routine pre-abortion ultrasound didn't increase serious risks \u2014 and actually got patients care faster.",
+          "pitch_angle": "The study from Helsinki challenges a longstanding clinical norm, finding that an interview-based screening model produced better overall outcomes than routine ultrasonography, with no significant difference in serious adverse events. At a moment when abortion access and policy are under intense scrutiny, the finding raises pointed questions about which pre-abortion requirements are medically necessary and which create delay."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Womens Health & Reproduction",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43189087",
+      "headline": "A rare ovarian tumor that mimics other conditions is still being misread \u2014 and the consequences fall hardest on postmenopausal women",
+      "journal": "International Journal of Gynaecology and Obstetrics",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1002/ijgo.71539",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers at a tertiary care hospital in central India retrospectively reviewed eight cases of ovarian granulosa cell tumor (GCT) treated between 2021 and 2023, encompassing postmenopausal, perimenopausal, and younger patients. Four of the six adult GCT cases occurred in postmenopausal women and presented with postmenopausal bleeding and abdominal symptoms; all four also showed endometrial hyperplasia without atypia. The study found that tumor stage is the key prognostic factor and that endometrial biopsy is essential to rule out concurrent endometrial cancer.",
+      "why_it_matters": "Because granulosa cell tumors can produce estrogen and cause postmenopausal bleeding, women and clinicians may mistake the symptoms for other conditions, underscoring the importance of complete diagnostic workup including endometrial sampling.",
+      "caveats": "small sample (N<100), single-center, observational design, retrospective design",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Women-specific cancer, postmenopausal population; very small case series limits weight.",
+      "pitch_angles": [
+        {
+          "publication_type": "Prevention / Good Housekeeping",
+          "headline": "Postmenopausal Bleeding Isn't Always What Doctors First Suspect \u2014 This Rare Ovarian Tumor Is Easy to Miss",
+          "hook": "A rare hormone-producing ovarian tumor can cause postmenopausal bleeding and be mistaken for other conditions, and a new case review highlights why a full diagnostic workup matters.",
+          "pitch_angle": "Ovarian granulosa cell tumors produce estrogen and often show up as postmenopausal bleeding \u2014 but four out of four postmenopausal cases in this study also had endometrial hyperplasia, raising the stakes for catching concurrent issues. Experts say endometrial biopsy should be part of the diagnostic picture whenever this tumor is suspected."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Womens Health & Reproduction",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43194316",
+      "headline": "Low-wage food service workers face near-impossible barriers to breastfeeding at work, study finds",
+      "journal": "Journal of Human Lactation",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1177/08903344261505865",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers conducted in-depth virtual interviews with 12 breastfeeding mothers (mean age 27; 75% White, 17% Black) working low-wage food service jobs in northern Ohio to identify workplace barriers to pumping breast milk. Four key barrier categories emerged: structural demands of food service work, unsupportive workplace cultures, absent or weak lactation policies, and inadequate physical spaces for pumping. The study found that the unique time pressures and environments of food service jobs create compounding obstacles that existing breastfeeding support policies \u2014 largely designed around office workers \u2014 fail to address.",
+      "why_it_matters": "Low-wage food service workers face a stacked deck of structural, cultural, and physical barriers that make sustaining breastfeeding after returning to work extremely difficult, widening health inequities for mothers and infants.",
+      "caveats": "small sample (N<100), qualitative design, single-region (northern Ohio), self-reported outcomes, majority White sample limits generalizability",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "Strong women's health equity angle; very small qualitative sample limits score.",
+      "pitch_angles": [
+        {
+          "publication_type": "Good Housekeeping",
+          "headline": "Why Breastfeeding Is Nearly Impossible for Millions of Working Moms in Food Service",
+          "hook": "For mothers working in restaurants and food service, pumping breast milk at work isn't just inconvenient \u2014 the barriers are often insurmountable.",
+          "pitch_angle": "A new qualitative study found that low-wage food service workers face a unique combination of barriers \u2014 no break time, no private space, unsupportive managers, and weak legal protections \u2014 that most breastfeeding resources simply don't address. Experts say existing workplace lactation policies were built around desk jobs, leaving an entire workforce behind."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Womens Health & Reproduction",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43190843",
+      "headline": "Blood amino acid patterns overlap too much across childhood brain disorders to be useful as standalone diagnostic markers, study finds",
+      "journal": "Metabolic Brain Disease",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1007/s11011-026-02050-0",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers in Kerala, India, retrospectively analyzed plasma amino acid profiles from 303 children aged 2\u201317 years referred to a tertiary neurology center with diagnoses spanning autism spectrum disorder, epilepsy, global developmental delay, and other childhood-onset neurological conditions. The study found elevated taurine and decreased GABA levels most consistently in children with ASD, epilepsy syndromes, and global developmental delay, while children with global developmental delay also showed altered glycine, alanine, and arginine levels. However, multivariate analyses found substantial overlap in amino acid profiles across all diagnostic categories, leading researchers to conclude that plasma amino acids cannot serve as independent diagnostic biomarkers for these conditions.",
+      "why_it_matters": "For parents and clinicians navigating diagnostic workups for children with developmental and neurological conditions, this finding suggests that plasma amino acid panels alone are unlikely to reliably distinguish between disorders \u2014 underscoring the need for integrated diagnostic approaches.",
+      "caveats": "retrospective design, single-center, incomplete patient documentation, no sex-disaggregated data, narrow to single region (Kerala, India), observational design, self-reported outcomes",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Pediatric neurological focus, retrospective single-center, no sex-disaggregated data, limited women's health hook.",
+      "pitch_angles": [
+        {
+          "publication_type": "General health / Health.com",
+          "headline": "A Popular Diagnostic Test for Kids With Autism and Epilepsy May Not Be as Informative as Doctors Hoped",
+          "hook": "Blood amino acid tests are widely used in workups for childhood neurological conditions \u2014 but a new study suggests the patterns they reveal aren't specific enough to tell disorders apart.",
+          "pitch_angle": "Researchers found that while children with autism, epilepsy, and developmental delay do show amino acid differences \u2014 particularly in taurine and GABA \u2014 the patterns overlap too heavily across conditions to be diagnostically useful on their own. The finding is a reminder that for families seeking answers, no single biomarker test is likely to replace a comprehensive clinical evaluation."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Endocrinology & Metabolism",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43190363",
+      "headline": "A summer training program is successfully funneling medical students into addiction medicine careers in underserved rural states",
+      "journal": "Substance Use & Addiction Journal",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1177/29767342261511660",
+      "groundbreaking": "Relevant women's health finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers evaluated the first five years (2020\u20132024) of the Medical Student Addiction Research (MedStAR) program, which trains first-year medical students across five rural-heavy western U.S. states in addiction medicine research and clinical mentorship. The program enrolled 38 students across five cohorts; 89% presented at national or international conferences and 86% reported increased interest in pursuing an addiction medicine fellowship. The evaluation suggests the program is building a pipeline of addiction medicine physician-scientists in regions facing significant provider shortages.",
+      "why_it_matters": "Expanding addiction medicine expertise in rural areas could improve access to care for women in underserved communities, where substance use disorders are rising and specialists are scarce.",
+      "caveats": "small sample (N<100), self-reported outcomes, single-program evaluation, no sex-disaggregated data, no long-term career outcome data",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Workforce/pipeline study; no female-specific data; limited direct women's health relevance.",
+      "pitch_angles": [
+        {
+          "publication_type": "General health",
+          "headline": "Rural America Has a Dangerous Shortage of Addiction Doctors \u2014 This Training Program Is Trying to Fix It",
+          "hook": "A novel summer research program is turning first-year medical students into future addiction medicine specialists \u2014 and it's working, according to a new five-year evaluation.",
+          "pitch_angle": "With rural communities facing a critical shortage of addiction medicine providers, a University of Washington program trained 38 medical students across five western states, with 86% reporting increased interest in the specialty. For women in rural areas \u2014 who face distinct barriers to addiction care \u2014 expanding this pipeline could be life-changing."
+        }
+      ],
+      "run_date": "2026-12-22",
+      "category": "Psychiatry",
       "chunk": "2/2",
       "status": "new"
     },
@@ -145,294 +1042,6 @@
       "status": "new"
     },
     {
-      "pmid": "43207381",
-      "headline": "In the Brazilian Amazon, higher maternal education is linked to better child iron levels \u2014 but also higher rates of childhood overweight",
-      "journal": "British Journal of Nutrition",
-      "pubdate": "2026 Dec 18",
-      "doi": "10.1017/S0007114526110083",
-      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers used latent profile analysis on a population-based birth cohort of 854 mother-child pairs in the Brazilian Amazon, tracking nutritional indicators at 24 months. They identified three distinct malnutrition profiles, including one marked by child iron deficiency alongside elevated maternal BMI, and another by high maternal and child BMI. Higher maternal education was associated with lower odds of iron deficiency in children but higher odds of overweight, while pre-pregnancy BMI and bottle-feeding at 12 months were key predictors of child overweight.",
-      "why_it_matters": "These findings suggest that nutrition interventions for mothers in low-resource settings may need to address both undernutrition and overweight simultaneously rather than treating them as separate problems.",
-      "caveats": "observational design, single-center, narrow to Brazilian Amazon low-resource population, self-reported outcomes possible, short follow-up (24 months)",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Maternal/child nutrition focus, but highly region-specific and low generalizability to US readership.",
-      "pitch_angles": [
-        {
-          "publication_type": "Prevention",
-          "headline": "Why More Education Doesn't Always Mean Better Nutrition for Kids",
-          "hook": "A new study found that more-educated mothers in the Amazon were less likely to have iron-deficient children \u2014 but more likely to have overweight ones.",
-          "pitch_angle": "Researchers found that the double burden of malnutrition \u2014 micronutrient deficiency alongside overweight \u2014 coexists in the same communities, and maternal education cuts both ways. The finding highlights how public health nutrition advice may need to evolve beyond simple 'eat more' or 'eat less' messaging."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Nutritional Sciences",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43207371",
-      "headline": "A hidden link between obsessive thinking and dissociation may be driving untreated first-episode depression",
-      "journal": "CNS Spectrums",
-      "pubdate": "2026 Dec 18",
-      "doi": "10.1017/S1092852926101394",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a cross-sectional study examining associations between obsessional dissociation and symptoms of depression, anxiety, obsessions, and insomnia in previously untreated patients experiencing their first episode of major depressive disorder. The study population, sample size, age range, and sex breakdown are not reported in the available abstract. Results suggested that obsessional dissociation was meaningfully associated with depression, anxiety, obsessive symptoms, and insomnia in this first-episode, treatment-naive group.",
-      "why_it_matters": "Because women are diagnosed with major depressive disorder at roughly twice the rate of men, understanding symptom patterns in first-episode, untreated cases could inform earlier and more targeted mental health support for women.",
-      "caveats": "observational design, single-center, cross-sectional, no sex-disaggregated data, sample size not reported in abstract, self-reported outcomes likely",
-      "fact_check_note": "Abstract provides no sample size, participant demographics, or sex breakdown; summary reflects only what is confirmable from available text.",
-      "relevance_score": 4,
-      "relevance_score_reason": "Depression is highly relevant to women but absent sex-disaggregated data and missing N reduce score.",
-      "pitch_angles": [
-        {
-          "publication_type": "Health.com / General health",
-          "headline": "Your Depression Might Come With an Unexpected Layer \u2014 Here's What Researchers Are Calling 'Obsessional Dissociation'",
-          "hook": "A new study suggests that people experiencing depression for the first time \u2014 before any treatment \u2014 may also be grappling with a little-discussed pattern of obsessive, dissociative thinking.",
-          "pitch_angle": "Researchers found that obsessional dissociation was associated with depression, anxiety, intrusive thoughts, and sleep problems in first-episode, untreated patients. The finding raises questions about whether this symptom cluster goes unrecognized \u2014 and undertreated \u2014 in women who are newly diagnosed with depression."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Psychiatry",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43211735",
-      "headline": "A Vitamin You Already Take Could Reshape Your Gut \u2014 If It Actually Reaches Your Colon",
-      "journal": "The American Journal of Clinical Nutrition",
-      "pubdate": "2026 Dec 18",
-      "doi": "10.1016/j.ajcnut.2026.101685",
-      "groundbreaking": "Counterintuitive finding / First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a 12-week double-blind RCT in 348 healthy older adults (ages 50\u201370) to test whether a specially formulated colon-targeted vitamin B2 (riboflavin) supplement could modulate gut microbial composition. Participants received one of three doses (1.4, 10, or 75 mg/day) of colon-targeted B2 or placebo. The 10 and 75 mg doses significantly shifted microbial communities \u2014 including consistent increases in Allochristensenella taxa and enrichment of beneficial Lachnospiraceae \u2014 and the 75 mg dose transiently raised fecal butyrate, a short-chain fatty acid linked to gut health, though no clinical or inflammatory markers differed between groups.",
-      "why_it_matters": "For women in midlife who rely on B-vitamin supplements, this study suggests that how a supplement is delivered \u2014 not just whether you take it \u2014 may determine whether it actually benefits your gut microbiome.",
-      "caveats": "industry funding [dsm-firmenich], no sex-disaggregated data, short follow-up, healthy adults only (findings may not generalize to other populations), primary clinical endpoints showed no between-group differences",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Clean RCT design, gut-health hook, but no female-specific analysis and industry-funded.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good",
-          "headline": "Your Vitamin B2 Supplement Might Be Missing Your Gut Entirely \u2014 Here's the Fix",
-          "hook": "A new clinical trial found that standard riboflavin supplements are absorbed too early in your digestive tract to reach the bacteria that need them most.",
-          "pitch_angle": "Researchers found that a colon-targeted form of vitamin B2 meaningfully shifted gut bacteria in adults over 50 in ways a regular supplement can't \u2014 raising questions about whether supplement delivery format matters as much as the ingredient itself. For wellness-focused women already stacking their supplement routines, this is a timely reminder that bioavailability isn't just marketing language."
-        },
-        {
-          "publication_type": "Prevention",
-          "headline": "Could a New Form of Vitamin B2 Be the Gut Health Upgrade You've Been Missing?",
-          "hook": "A 12-week clinical trial suggests the secret to a healthier gut microbiome might lie not in which supplements you take, but in whether they ever reach your colon.",
-          "pitch_angle": "In a rigorous placebo-controlled trial, colon-targeted riboflavin boosted beneficial gut bacteria and temporarily increased butyrate \u2014 a compound associated with gut lining health \u2014 in healthy adults aged 50\u201370. The finding could reshape how nutrition scientists think about micronutrient supplementation for gut health in midlife and beyond."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Nutritional Sciences",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43211196",
-      "headline": "Probiotics May Slow Disability Progression in Multiple Sclerosis, New Meta-Analysis Finds",
-      "journal": "Nutrition Reviews",
-      "pubdate": "2026 Dec 18",
-      "doi": "10.1093/nutrit/nuag138",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a systematic review and dose-response meta-analysis of randomized controlled trials examining probiotic or synbiotic supplementation in patients with multiple sclerosis, searching PubMed, Scopus, and Web of Science through February 2025. The analysis found a statistically significant reduction in Expanded Disability Status Scale (EDSS) scores following probiotic or synbiotic supplementation (WMD: \u22121.853; 95% CI: \u22121.939, \u22121.767; P < .001), suggesting a potential slowing of disability progression. Mental health outcomes (General Health Questionnaire scores) did not reach statistical significance, and dose-response analysis showed a linear but non-significant relationship, indicating the optimal dose and duration remain unclear.",
-      "why_it_matters": "Because MS affects nearly three times as many women as men, findings suggesting that accessible probiotic supplements could serve as adjunctive therapy to slow disability are particularly significant for women living with this condition.",
-      "caveats": "observational design for some included trials, no sex-disaggregated data, single-region authorship (Iran), heterogeneity across included trials likely, dose-response relationship non-significant, further RCTs needed, secondary analysis",
-      "fact_check_note": "The abstract does not report results for depression (Beck Depression Inventory) or oxidative stress markers (MDA, TAC) in the conclusions section despite listing them as extracted outcomes \u2014 the conclusion focuses only on EDSS and GHQ. Writers should note that full inflammatory and oxidative stress findings are not summarized in the available abstract.",
-      "relevance_score": 7,
-      "relevance_score_reason": "Women-predominant condition, meaningful disability finding, RCT-based meta-analysis, but no sex-disaggregated data.",
-      "pitch_angles": [
-        {
-          "publication_type": "Prevention",
-          "headline": "Could Probiotics Help Slow MS Disability? A New Review of Clinical Trials Says Maybe",
-          "hook": "A meta-analysis of randomized trials found that people with multiple sclerosis who took probiotics or synbiotics showed significantly lower disability scores compared to those on placebo.",
-          "pitch_angle": "MS is far more common in women than men, making any evidence of a low-risk, accessible adjunctive therapy especially relevant \u2014 and this analysis of multiple RCTs found a notable reduction in a standard disability measure after probiotic supplementation. While the findings are early and optimal dosing is still unknown, the gut-brain-immune connection in MS is an emerging area researchers say warrants urgent further study."
-        },
-        {
-          "publication_type": "Well+Good",
-          "headline": "The Gut-MS Connection Is Real \u2014 And Probiotics Might Be Part of the Answer",
-          "hook": "A new meta-analysis of clinical trials found that probiotic and synbiotic supplements were associated with meaningfully lower disability scores in people living with multiple sclerosis.",
-          "pitch_angle": "With MS disproportionately affecting women, the idea that supporting gut microbiome health could have neurological implications is gaining serious scientific traction \u2014 and this rigorous review of randomized trials offers the most robust evidence yet. Experts caution that ideal dosing is still being worked out, but the findings add to a growing body of research linking the microbiome to autoimmune disease management."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Nutritional Sciences",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43212693",
-      "headline": "An experimental pill for fragile X syndrome shows early safety signals in adults \u2014 and may enter Phase 2 trials in males only",
-      "journal": "Journal of Psychopharmacology",
-      "pubdate": "2026 Dec 18",
-      "doi": "10.1177/02698811261512293",
-      "groundbreaking": "First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "MRM-3379, an oral PDE4D inhibitor developed for fragile X syndrome (FXS), was tested in animal models and in a Phase 1 safety trial in healthy adults receiving single and repeated daily doses of 1\u201315 mg. In Fmr1 knockout mice modeling FXS, the drug improved hyperactivity, social behavior, and nesting; in healthy humans, it was well tolerated with mostly mild adverse events including nausea, dizziness, and headache. The ongoing Phase 2 trial will enroll males with FXS only, reflecting the predominantly male prevalence of the condition.",
-      "why_it_matters": "Fragile X syndrome is the most common inherited cause of intellectual disability and autism, and while it predominantly affects males, female carriers experience their own range of health consequences \u2014 yet this trial pipeline focuses exclusively on males.",
-      "caveats": "no sex-disaggregated data from Phase 1, animal model component, Phase 2 restricted to males (females with FXS excluded from next-stage research), industry funding [Mirum Pharmaceuticals]",
-      "fact_check_note": "",
-      "relevance_score": 4,
-      "relevance_score_reason": "Phase 2 excludes females; limited women's health applicability; animal-to-human bridge study.",
-      "pitch_angles": [
-        {
-          "publication_type": "General health",
-          "headline": "A new fragile X drug is heading to Phase 2 trials \u2014 but only men will be tested",
-          "hook": "An experimental treatment for fragile X syndrome cleared its first human safety hurdle, but the upcoming Phase 2 trial will enroll males only \u2014 leaving questions about women carriers unanswered.",
-          "pitch_angle": "MRM-3379 showed promise in animal models and was well tolerated in healthy adults, moving it closer to clinical testing in patients with FXS. Because FXS predominantly affects males, women who carry the genetic mutation \u2014 and face their own health risks including premature ovarian insufficiency \u2014 are not part of the next research phase."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Psychiatry",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43216425",
-      "headline": "Clozapine use creeps up in first-episode psychosis patients over two years \u2014 but sex differences go unexplored",
-      "journal": "Psychiatry Research",
-      "pubdate": "2026 Dec 18",
-      "doi": "10.1016/j.psychres.2026.117725",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Italian researchers followed 501 people with first-episode psychosis (FEP) treated within a public mental health service over two years, tracking clozapine prescribing patterns at baseline, one year, and two years. The proportion receiving clozapine rose from 5.2% at baseline to 8.9% at two years, with clozapine-treated patients consistently showing higher hospitalization rates, higher antipsychotic doses, and more frequent schizophrenia-spectrum diagnoses. The study was observational and descriptive, and the authors caution against interpreting results as evidence of comparative effectiveness.",
-      "why_it_matters": "Understanding real-world clozapine prescribing patterns matters for women with early psychosis, who may experience different illness trajectories and medication tolerability than men.",
-      "caveats": "observational design, single-center, no sex-disaggregated data",
-      "fact_check_note": "",
-      "relevance_score": 4,
-      "relevance_score_reason": "Clinically relevant psychiatry study; no female-specific analysis limits women's health applicability.",
-      "pitch_angles": [
-        {
-          "publication_type": "General health",
-          "headline": "A Powerful Antipsychotic Is Being Used More Often in Early Psychosis \u2014 Here's What We Know",
-          "hook": "Clozapine prescriptions among people experiencing their first episode of psychosis nearly doubled over two years in a real-world Italian study.",
-          "pitch_angle": "New real-world data suggest clozapine \u2014 typically reserved for treatment-resistant cases \u2014 is increasingly being prescribed earlier in the course of psychosis, particularly for patients with more severe illness histories. The study doesn't break down findings by sex, a gap that matters since women with psychosis often present differently and respond to medications differently than men."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Psychiatry",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43210748",
-      "headline": "IVF culture conditions may shape a baby's health long after birth, review finds",
-      "journal": "Biology of Reproduction",
-      "pubdate": "2026 Dec 18",
-      "doi": "10.1093/biolre/ioag285",
-      "groundbreaking": "Relevant women's health finding / Counterintuitive finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers reviewed evidence across mice, cattle, pigs, and humans on how laboratory culture conditions during IVF's preimplantation stage compare to the natural reproductive-tract environment. The review examined nutrients, oxygen levels, pH, proteins, growth factors, and other variables in culture media. Key finding: embryos can reach the blastocyst stage despite significant metabolic and molecular disruptions, and culture-medium composition has been associated with differences in birth weight and childhood growth in humans, though evidence for adult health effects remains limited.",
-      "why_it_matters": "For the millions of women who have undergone or are considering IVF, this suggests the laboratory environment their embryos develop in may have lasting effects on their child's growth and health.",
-      "caveats": "review article, animal and human evidence mixed, limited human long-term data, no sex-disaggregated data",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Strong reproductive health relevance, IVF population; review design and mixed animal/human evidence limit score.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good",
-          "headline": "The IVF Petri Dish Your Embryo Grew In Could Affect Your Baby's Health for Years",
-          "hook": "The lab environment where IVF embryos develop in their first days may influence a child's birth weight and growth \u2014 and scientists say current culture systems are still far from perfect.",
-          "pitch_angle": "A major review finds that the nutrients and conditions in IVF culture media differ meaningfully from the natural reproductive tract, and those differences may leave a biological imprint. With IVF now used by hundreds of thousands of families each year, the science of optimizing that 'first environment' has become an urgent frontier."
-        },
-        {
-          "publication_type": "Prevention",
-          "headline": "New Research Raises Questions About How IVF Lab Conditions Shape a Baby's Future Health",
-          "hook": "A sweeping review of animal and human research suggests the solution your IVF embryo floats in before implantation may matter more than previously thought.",
-          "pitch_angle": "Scientists have long focused on whether an IVF embryo looks healthy under a microscope, but this review argues that appearance isn't enough \u2014 the culture media itself may program metabolism and growth outcomes in children, pointing to an overlooked variable for families and fertility clinics."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Womens Health & Reproduction",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43206171",
-      "headline": "A smartwatch-style glucose monitor could predict which diabetes drug will work for you",
-      "journal": "Diabetes, Obesity and Metabolism",
-      "pubdate": "2026 Dec 17",
-      "doi": "10.1111/dom.71686",
-      "groundbreaking": "First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers developed a new method using continuous glucose monitoring (CGM) data to estimate the renal threshold for glucose (RTG) \u2014 the blood sugar level at which the kidneys start spilling glucose into urine \u2014 in 7,993 patients with Type 2 diabetes in China. The method uses a mathematical integration of 24-hour CGM readings alongside kidney filtration rates to identify each patient's individual RTG. The approach could help predict how well SGLT2 inhibitor medications (a popular class of diabetes drugs) will work for a given patient.",
-      "why_it_matters": "For the millions of women managing Type 2 diabetes, a simple CGM-based tool that predicts medication response could help personalize treatment without additional invasive testing.",
-      "caveats": "single-center, observational design, no sex-disaggregated data, study population limited to China (Shanghai)",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Diabetes management relevance offset by no sex-disaggregated data and single-region sample.",
-      "pitch_angles": [
-        {
-          "publication_type": "Prevention / Health.com",
-          "headline": "Your Continuous Glucose Monitor Could Soon Tell You Which Diabetes Drug Will Actually Work for You",
-          "hook": "A new algorithm using CGM data may predict how well a leading class of diabetes medication works \u2014 before you even try it.",
-          "pitch_angle": "Researchers found that readings from a continuous glucose monitor can estimate a key kidney metric that determines how effective SGLT2 inhibitor drugs will be, potentially saving women months of trial-and-error with medications."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Endocrinology & Metabolism",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43202888",
-      "headline": "Adding a first-trimester anatomy scan shifts pregnancy terminations to earlier, safer gestational ages",
-      "journal": "Prenatal Diagnosis",
-      "pubdate": "2026 Dec 17",
-      "doi": "10.1002/pd.70334",
-      "groundbreaking": "Relevant women's health finding / First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a retrospective cohort study at Amsterdam UMC, comparing referral patterns among 4,361 pregnant women before and after implementation of a First Trimester Anomaly Scan (FTAS) between July 2020 and November 2022. The FTAS did not change the overall median gestational age at referral but did shift when anomalies were detected, enabling earlier identification of cardiac, spinal, facial, and limb anomalies. Terminations of pregnancy occurring at or after 20 weeks decreased from 50.9% to 37.5%, while those occurring at 16\u201320 weeks increased from 6.1% to 19.9%.",
-      "why_it_matters": "Earlier detection of fetal anomalies gives pregnant women more time and options for decision-making, potentially reducing the medical and emotional burden of later-term pregnancy terminations.",
-      "caveats": "retrospective design, single-center, Netherlands population (may not generalize to systems without universal FTAS access)",
-      "fact_check_note": "",
-      "relevance_score": 7,
-      "relevance_score_reason": "Direct reproductive health relevance; clean cohort design; single-center retrospective limits generalizability.",
-      "pitch_angles": [
-        {
-          "publication_type": "Health.com",
-          "headline": "An Earlier Prenatal Scan Is Changing When and How Families Learn About Fetal Anomalies",
-          "hook": "A new study found that adding a first-trimester anatomy scan to routine pregnancy care shifted a significant share of terminations to earlier, less complicated gestational ages.",
-          "pitch_angle": "When a Dutch hospital introduced a detailed anatomy scan in the first trimester, it didn't speed up referrals overall \u2014 but it did move the window for terminations earlier, which research suggests is both medically safer and emotionally less traumatic for families. The findings add fuel to calls for broader first-trimester screening in the US."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Womens Health & Reproduction",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43205648",
-      "headline": "Scarless mastectomy technique reaches surgical competency faster than expected, small study suggests",
-      "journal": "Journal of Gynecology Obstetrics and Human Reproduction",
-      "pubdate": "2026 Dec 17",
-      "doi": "10.1016/j.jogoh.2026.103356",
-      "groundbreaking": "First-in-class human study / Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "In a single-center retrospective study at a French university hospital, researchers analyzed 43 prophylactic endoscopic nipple-sparing mastectomies with immediate prosthetic reconstruction performed on 20 women by a single surgeon between 2018 and 2024, using CUSUM analysis to map the learning curve. Surgical competency was achieved after the 17th procedure overall, though using a gland-weight-adjusted metric, competency was reached after just the 5th procedure, with operative times significantly decreasing with experience. At one-month follow-up, the major complication rate was 18% and minor complication rate was 9%.",
-      "why_it_matters": "For women at high genetic risk of breast cancer considering prophylactic mastectomy, this less invasive endoscopic approach may become more widely available as more surgeons reach competency relatively quickly.",
-      "caveats": "small sample (N<100), single-center, single surgeon, retrospective design, short follow-up",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Relevant women's health finding on breast cancer prevention surgery; limited by very small sample.",
-      "pitch_angles": [
-        {
-          "publication_type": "Women's Health Magazine / Allure",
-          "headline": "A Less Invasive Preventive Mastectomy Is Getting Easier for Surgeons to Master \u2014 Here's What That Means for You",
-          "hook": "A minimally invasive nipple-sparing mastectomy technique \u2014 with no large visible incisions \u2014 may become more widely accessible as surgeons reach proficiency after a surprisingly short learning curve.",
-          "pitch_angle": "Early data from France suggest surgeons can achieve competency in endoscopic nipple-sparing mastectomy within as few as 5 to 17 procedures, faster than similar robotic approaches and at lower cost. For women with BRCA mutations or strong family histories weighing prophylactic surgery, the expanding availability of this technique could mean better cosmetic outcomes and shorter operative times."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Womens Health & Reproduction",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
       "pmid": "43205782",
       "headline": "Dollar Stores Are Filling the Gap Where Grocery Stores Won't Go \u2014 And That's a Problem for Rural Women's Health",
       "journal": "Journal of the Academy of Nutrition and Dietetics",
@@ -463,66 +1072,6 @@
       "run_date": "2026-12-21",
       "category": "Nutritional Sciences",
       "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43217829",
-      "headline": "Feeling misunderstood \u2014 not just lonely \u2014 may be the key link to depression in college freshmen",
-      "journal": "Psychiatry Research",
-      "pubdate": "2026 Dec 17",
-      "doi": "10.1016/j.psychres.2026.117715",
-      "groundbreaking": "Counterintuitive finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers in China surveyed 6,406 first-year university students using validated scales for loneliness, depressive symptoms, and interpersonal sensitivity in a cross-sectional online study. Network and mediation analyses found that interpersonal sensitivity \u2014 particularly feeling misunderstood or unsympathized with \u2014 was the most central node linking loneliness to depressive symptoms, partially mediating that association (standardized indirect effect = 0.161). The specific experience of feeling inferior emerged as the strongest bridge between loneliness and depression symptoms.",
-      "why_it_matters": "For the many young women entering college who struggle with loneliness, this finding suggests that targeting the feeling of being misunderstood \u2014 not just social isolation itself \u2014 could be a more precise entry point for early mental health support.",
-      "caveats": "observational design, cross-sectional, self-reported outcomes, no sex-disaggregated data, single-center",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Large sample, counterintuitive finding; no sex-disaggregated data limits women-specific conclusions.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good",
-          "headline": "Loneliness Doesn't Cause Depression on Its Own \u2014 Feeling Misunderstood Is the Missing Piece",
-          "hook": "A study of over 6,000 college freshmen found that the feeling of not being understood by others is a more powerful driver of depression than loneliness alone.",
-          "pitch_angle": "New network analysis research suggests that interpersonal sensitivity \u2014 especially feeling misunderstood or unsympathized with \u2014 may be the critical bridge between loneliness and depression in first-year college students. For young women navigating the social upheaval of freshman year, this finding reframes the loneliness-depression conversation: it's not just about being alone, it's about feeling unseen."
-        },
-        {
-          "publication_type": "Prevention",
-          "headline": "Why Some Lonely College Students Get Depressed and Others Don't \u2014 New Research Has an Answer",
-          "hook": "Researchers studying 6,400+ freshmen found that feeling misunderstood \u2014 not simply being isolated \u2014 is what tips loneliness into clinical depression.",
-          "pitch_angle": "A large cross-sectional study from China found that interpersonal sensitivity, particularly the sense of being misunderstood or treated without sympathy, partially explains why loneliness leads to depression in first-year college students. The finding has practical implications for campus mental health programs targeting the high-risk transition to college life, especially for young women who report higher rates of depression and social anxiety than their male peers."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Psychiatry",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43200570",
-      "headline": "A little-known psychedelic compound produces mild, short-lived effects and clears the body in hours \u2014 first human data",
-      "journal": "Journal of Psychopharmacology",
-      "pubdate": "2026 Dec 16",
-      "doi": "10.1177/02698811261510977",
-      "groundbreaking": "First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "In a first-in-human, randomized, double-blind, placebo-controlled, single-ascending-dose trial, 47 healthy adults received oral MSD-001 (5-MeO-MiPT), a serotonergic tryptamine psychedelic, at doses of 0.5\u201310 mg. The compound was rapidly absorbed, with an elimination half-life of 2.2\u20136.0 hours; adverse events were mild and transient, and no clinically significant cardiac changes were observed. At 6\u201310 mg, participants reported mild visual effects and positive affect without measurable cognitive or psychomotor impairment, though people who metabolize the drug more slowly (CYP2D6 poor metabolizers) had higher drug exposure.",
-      "why_it_matters": "Early safety data on new psychedelic compounds are relevant to women considering psychedelic-assisted therapy, as sex differences in drug metabolism may affect dosing \u2014 though no female-specific analysis was reported here.",
-      "caveats": "small sample (N<100), no sex-disaggregated data, single-center (Leiden), industry funding [Mindstate Design Labs], healthy volunteers only \u2014 not a treatment population",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "First-in-human psychedelic data; limited women's health relevance; no sex-disaggregated analysis.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good",
-          "headline": "A new psychedelic you've never heard of just completed its first human safety trial",
-          "hook": "5-MeO-MiPT produced a mild, short-lived psychedelic effect with no serious side effects in the first controlled human study of the compound.",
-          "pitch_angle": "As psychedelic-assisted therapy expands, researchers are characterizing lesser-known compounds to understand how their effects differ \u2014 this one clears the body in hours and caused no measurable cognitive impairment. The catch: we don't yet know how it behaves differently in women, who metabolize many drugs at different rates."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Psychiatry",
-      "chunk": "1/2",
       "status": "new"
     },
     {
@@ -609,252 +1158,6 @@
       ],
       "run_date": "2026-12-21",
       "category": "Endocrinology & Metabolism",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43216423",
-      "headline": "In depressed kids and teens, a personality trait linked to hostility \u2014 not just sadness \u2014 may signal a distinct and overlooked symptom pattern",
-      "journal": "Psychiatry Research",
-      "pubdate": "2026 Dec 16",
-      "doi": "10.1016/j.psychres.2026.117711",
-      "groundbreaking": "Relevant women's health finding / First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a cross-sectional study of 441 treatment-naive, first-episode depressed outpatients aged 8\u201316 years in China, measuring personality using the Eysenck Personality Questionnaire (EPQ) alongside depression and broader symptom scales. The Psychoticism (P) personality dimension \u2014 associated with tough-mindedness and impulsivity \u2014 scored significantly above population norms in this group and correlated most strongly with hostility, paranoid ideation, and psychoticism symptoms rather than with depression severity itself. After controlling for age, sex, school grade, and depression severity, the P dimension remained independently associated with this externalizing hostility-paranoid cluster, with no significant interaction by sex.",
-      "why_it_matters": "Understanding that depressed girls may show hostility and externalizing symptoms \u2014 not only sadness \u2014 could help parents, teachers, and clinicians recognize depression in girls who don't fit the classic 'crying and withdrawal' picture.",
-      "caveats": "observational design, cross-sectional, single-center, self-reported outcomes, no sex-disaggregated data reported (sex interaction non-significant but female-specific results not broken out), study population based in China \u2014 generalizability to other populations uncertain",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Large youth sample, strong design for cross-sectional; no female-specific breakdown limits women's health relevance.",
-      "pitch_angles": [
-        {
-          "publication_type": "Prevention / Good Housekeeping",
-          "headline": "Is Your Daughter Angry, Not Sad? New Research Says That Could Still Be Depression",
-          "hook": "A study of 441 depressed kids found that a personality trait tied to hostility and irritability \u2014 not just low mood \u2014 was a defining feature of their depression.",
-          "pitch_angle": "Researchers found that depressed children and teens scored significantly higher than peers on a personality dimension linked to hostility, paranoia, and tough-mindedness, independent of how depressed they actually felt. For parents, the finding suggests that irritability, anger, and externalizing behaviors in girls may be a signal of depression that deserves clinical attention \u2014 even when sadness isn't the dominant symptom."
-        },
-        {
-          "publication_type": "Well+Good / The Cut",
-          "headline": "We Keep Telling Girls Depression Looks Like Crying. This Study Says It Can Look Like Anger Instead",
-          "hook": "New research on first-episode depressed youth found that hostility and paranoid thinking \u2014 not sadness \u2014 were most strongly linked to a key personality trait in this group.",
-          "pitch_angle": "A cross-sectional study of 441 treatment-naive depressed youth aged 8\u201316 found that an externalizing dimension \u2014 marked by hostility and paranoid ideation \u2014 was distinct from classic internalizing depression symptoms. The finding adds to growing evidence that depression in girls may routinely be misread as attitude problems or behavioral issues rather than mental health needs."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Psychiatry",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43216364",
-      "headline": "A routine first-trimester blood protein may flag glucose problems and larger babies in women with PCOS",
-      "journal": "Placenta",
-      "pubdate": "2026 Dec 16",
-      "doi": "10.1016/j.placenta.2026.12.013",
-      "groundbreaking": "Relevant women's health finding / Counterintuitive finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "In a prospective cohort study of 659 pregnant women in Ankara, Turkey (248 with PCOS, 411 without), researchers measured first-trimester PAPP-A \u2014 a protein already collected during routine aneuploidy screening \u2014 and tracked maternal glucose metabolism in the second trimester and neonatal outcomes at delivery. Women with PCOS had significantly higher PAPP-A MoM values, and higher PAPP-A was independently associated with impaired glucose metabolism and large-for-gestational-age births. The association with composite adverse perinatal outcomes became non-significant after excluding large-for-gestational-age and macrosomic births, suggesting excessive fetal growth drove most of the observed risk.",
-      "why_it_matters": "Because PAPP-A is already measured in routine first-trimester screening, these findings suggest it could serve as an early signal for metabolic risk in pregnant women with PCOS \u2014 a population already at elevated risk for gestational diabetes.",
-      "caveats": "single-center, Turkey population (findings may not generalize broadly), observational design, underlying mechanisms unclear",
-      "fact_check_note": "",
-      "relevance_score": 8,
-      "relevance_score_reason": "PCOS + pregnancy + metabolic risk; human cohort N=659; novel use of existing screening marker.",
-      "pitch_angles": [
-        {
-          "publication_type": "Prevention",
-          "headline": "A Blood Test You Already Get in Pregnancy Could Reveal Metabolic Risk for Women with PCOS",
-          "hook": "A protein measured in routine first-trimester prenatal screening may predict blood sugar problems and oversized babies in women with polycystic ovary syndrome, new research suggests.",
-          "pitch_angle": "PAPP-A is already drawn at the standard 11\u201313 week prenatal visit to screen for chromosomal conditions \u2014 but a new study found that elevated levels in women with PCOS were also linked to gestational glucose issues and larger-than-normal newborns. The finding raises the possibility that OBs could use an existing data point to identify high-risk PCOS pregnancies earlier."
-        },
-        {
-          "publication_type": "Health.com",
-          "headline": "Women with PCOS May Get an Early Warning Sign of Pregnancy Complications From a Routine Test",
-          "hook": "New research found that a first-trimester blood protein already tested in every pregnant woman was elevated in those with PCOS and associated with impaired blood sugar and bigger babies.",
-          "pitch_angle": "For the estimated 1 in 10 women with PCOS \u2014 who face higher risks of gestational diabetes and complications \u2014 this study suggests that something already in their prenatal chart could do double duty as an early metabolic flag. Experts caution that clinical use isn't established yet, but the potential for earlier, targeted monitoring is significant."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Womens Health & Reproduction",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43216467",
-      "headline": "Eye artery ultrasound scans during pregnancy show little value for predicting late-onset preeclampsia, review finds",
-      "journal": "European Journal of Obstetrics, Gynecology, and Reproductive Biology",
-      "pubdate": "2026 Dec 16",
-      "doi": "10.1016/j.ejogrb.2026.115623",
-      "groundbreaking": "Counterintuitive finding / Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a systematic review of studies evaluating ophthalmic artery Doppler ultrasound in the first and second trimesters as a predictor of late-onset preeclampsia (occurring at or after 34 weeks), searching five databases and including three prospective cohorts totaling 1,784 pregnant women. Only one cohort (N=440, 22 cases of late-onset preeclampsia) provided direct accuracy data, finding that first-trimester first diastolic peak velocity alone had an AUC of 0.53 \u2014 essentially no better than chance \u2014 and adding it to standard maternal risk factors did not meaningfully improve prediction. The review concluded that evidence for this technique is scarce, largely indirect, and of very low certainty.",
-      "why_it_matters": "Women and clinicians may be reassured that this promising-sounding eye scan has not yet demonstrated enough predictive value to justify its routine use in prenatal care for late-onset preeclampsia screening.",
-      "caveats": "small sample (N<100 for direct-evidence cohort), observational design, secondary analysis, short follow-up, heterogeneous outcomes across included studies",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Reproductive health finding in pregnant women; limited by very low certainty evidence.",
-      "pitch_angles": [
-        {
-          "publication_type": "Prevention / Health.com",
-          "headline": "That Promising Eye Scan for Pregnancy Complications? Experts Say the Evidence Isn't There Yet",
-          "hook": "A new review finds that scanning the eye's blood vessels during pregnancy to predict dangerous late-onset preeclampsia is barely better than a coin flip.",
-          "pitch_angle": "Researchers reviewed all available evidence and found the ophthalmic artery Doppler test adds little to existing risk prediction tools for late-onset preeclampsia. The finding highlights how important it is to rigorously test emerging prenatal screening tools before they enter routine care."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Womens Health & Reproduction",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43187795",
-      "headline": "Brain scans reveal distinct reward-circuit patterns that could tell two types of depression apart",
-      "journal": "European Archives of Psychiatry and Clinical Neuroscience",
-      "pubdate": "2026 Dec 15",
-      "doi": "10.1007/s00406-026-02457-x",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers used resting-state fMRI to compare reward-network functional connectivity in 31 patients with melancholic MDD, 28 with non-melancholic MDD, and 32 healthy controls \u2014 all first-episode, drug-na\u00efve patients recruited in China. Melancholic MDD showed weaker connectivity between the left prefrontal cortex and left striatum, and stronger connectivity between the right prefrontal cortex and the right temporal cortex, compared to non-melancholic MDD. These two connectivity patterns distinguished the subtypes with roughly 74\u201378% accuracy, suggesting potential imaging biomarkers for depression subtyping.",
-      "why_it_matters": "Women are diagnosed with depression at roughly twice the rate of men, and identifying brain-based subtypes could eventually improve how clinicians match treatments to individual patients.",
-      "caveats": "small sample (N<100), single-center, observational design, no sex-disaggregated data, correlations with symptom severity did not survive Bonferroni correction, Chinese patient population",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Neuroimaging depression subtyping; small sample; no female-specific analysis reported.",
-      "pitch_angles": [
-        {
-          "publication_type": "Prevention",
-          "headline": "Could a brain scan one day tell your doctor which type of depression you have?",
-          "hook": "Two subtypes of major depression show different patterns of brain connectivity \u2014 a finding that early evidence suggests could help distinguish them without relying solely on symptoms.",
-          "pitch_angle": "A new imaging study found that melancholic and non-melancholic depression look measurably different in how the brain's reward circuits communicate \u2014 which matters because the two subtypes often respond differently to treatment. While the sample was small and all patients were from China, the research adds to growing evidence that depression is biologically heterogeneous."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Psychiatry",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43189223",
-      "headline": "Adults with intellectual disabilities say cancer care leaves them confused, excluded, and emotionally unsupported",
-      "journal": "Journal of Intellectual & Developmental Disability",
-      "pubdate": "2026 Dec 15",
-      "doi": "10.3109/13668250.2026.2762416",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "A scoping review synthesized published first-person accounts from adults with intellectual disabilities who had experienced cancer, identifying 12 eligible studies reporting perspectives from just 24 individuals. Three themes emerged: wanting to be meaningfully included in care decisions, wanting space to express authentic feelings, and needing tailored medical and social support. The review, which searched databases through March 2026, found a stark scarcity of patient-voice data in this population.",
-      "why_it_matters": "Women with intellectual disabilities face compounded barriers to cancer screening and survivorship care, yet their direct experiences remain nearly invisible in the research literature.",
-      "caveats": "very small sample (N=24 total across 12 studies), scoping review (not systematic meta-analysis), self-reported outcomes, qualitative synthesis only",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Health equity angle with women's relevance; very limited primary data (N=24); qualitative synthesis.",
-      "pitch_angles": [
-        {
-          "publication_type": "Health.com",
-          "headline": "Cancer patients with intellectual disabilities say doctors aren't including them in their own care",
-          "hook": "'I didn't understand what the doctors meant' \u2014 that quote from a cancer patient with an intellectual disability captures a gap that a new research review says is widespread and largely ignored.",
-          "pitch_angle": "A scoping review found that the few adults with intellectual disabilities who have shared their cancer experiences consistently report feeling excluded from decisions, unable to express how they truly feel, and poorly supported through survivorship. For women in this population \u2014 who face added barriers to breast and cervical cancer screening \u2014 the finding underscores an urgent equity gap."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Psychiatry",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43191352",
-      "headline": "Skipping the pre-abortion ultrasound is safe for most patients \u2014 and gets them care nearly two weeks sooner",
-      "journal": "Acta Obstetricia et Gynecologica Scandinavica",
-      "pubdate": "2026 Dec 15",
-      "doi": "10.1111/aogs.70402",
-      "groundbreaking": "Counterintuitive finding / First-in-class human study / Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Finnish researchers retrospectively compared outcomes of 1,439 women seeking first-trimester medical abortion at Helsinki University Central Hospital: 699 received standard care with pre-abortion ultrasound (2024 cohort) and 740 were screened by phone and in-person interview only using the RCOG decision aid, with no ultrasound (2025 cohort). Women in the interview-only group received care an average of nine days earlier (44 vs. 53 days gestational age) and had higher complete abortion rates (95.0% vs. 88.8%) and fewer overall complications (5.0% vs. 11.2%). Serious adverse events including ectopic pregnancy did not differ significantly between groups, though two of four ectopic pregnancies in the interview-only group required emergency surgery after tubal rupture; ongoing pregnancies were slightly more common without ultrasound (1.4% vs. 0.3%).",
-      "why_it_matters": "Eliminating routine ultrasound requirements could substantially speed access to abortion care for women \u2014 a finding with direct policy relevance in both high-access and restricted-access healthcare contexts.",
-      "caveats": "observational design, single-center, retrospective, short follow-up, Finland-specific healthcare context (high access, public funding), two authors involved in national guideline development for the same practice studied",
-      "fact_check_note": "",
-      "relevance_score": 8,
-      "relevance_score_reason": "Directly relevant reproductive health finding; large female-only sample; counterintuitive; policy implications.",
-      "pitch_angles": [
-        {
-          "publication_type": "Well+Good",
-          "headline": "You Might Not Need an Ultrasound Before a Medication Abortion \u2014 Here's What New Research Found",
-          "hook": "A major Finnish hospital skipped routine pre-abortion ultrasounds for hundreds of patients \u2014 and outcomes were actually better.",
-          "pitch_angle": "Early access to abortion care is a growing concern globally; this study found that an interview-based screening model got patients care nine days sooner with fewer complications, challenging assumptions about what routine pre-abortion care must include."
-        },
-        {
-          "publication_type": "The Cut",
-          "headline": "Dropping the Mandatory Ultrasound Requirement Made Abortion Care Safer and Faster",
-          "hook": "New data from Finland suggests routine pre-abortion ultrasounds may be unnecessary \u2014 and skipping them gets patients treated almost two weeks earlier.",
-          "pitch_angle": "In an era of intensifying abortion access debates, this study offers evidence that a screening interview alone can be as safe as ultrasound-first protocols, with implications for how clinics in any country might streamline care without sacrificing safety."
-        },
-        {
-          "publication_type": "Prevention",
-          "headline": "A Phone Interview Instead of an Ultrasound? New Study Says It May Be Enough Before a Medication Abortion",
-          "hook": "Researchers found that carefully screened patients who skipped pre-abortion ultrasounds had higher complete abortion rates and fewer complications than those who had routine scans.",
-          "pitch_angle": "The finding suggests that for eligible women, interview-based screening could replace mandatory imaging \u2014 potentially reducing barriers like cost, travel, and wait times that delay early abortion care."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Womens Health & Reproduction",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43189087",
-      "headline": "Rare hormone-secreting ovarian tumors can cause unexpected bleeding in both postmenopausal and young women, case series highlights",
-      "journal": "International Journal of Gynaecology and Obstetrics",
-      "pubdate": "2026 Dec 15",
-      "doi": "10.1002/ijgo.71539",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers at a tertiary care hospital in central India conducted a retrospective review of eight granulosa cell tumor (GCT) cases treated between 2021 and 2023, encompassing six adult GCTs (four in postmenopausal women, one perimenopausal, one younger) and two juvenile GCTs. Postmenopausal bleeding was the most common presentation in older patients, while one juvenile case presented with features of virilization; all four postmenopausal cases showed endometrial simple hyperplasia without atypia. The study found that tumor stage was the most important prognostic factor and emphasized that endometrial biopsy is essential to rule out concurrent endometrial carcinoma.",
-      "why_it_matters": "Because granulosa cell tumors can present across the lifespan \u2014 from adolescence to postmenopause \u2014 and mimic other conditions, awareness of their varied presentations may help women and clinicians avoid diagnostic delays.",
-      "caveats": "small sample (N<100), single-center, retrospective design, observational design, India tertiary referral center (may not generalize broadly)",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Women-specific rare ovarian cancer; very small case series limits generalizability.",
-      "pitch_angles": [
-        {
-          "publication_type": "Prevention / Good Housekeeping",
-          "headline": "This Rare Ovarian Tumor Can Strike Women at Any Age \u2014 and It's Often Mistaken for Something Else",
-          "hook": "A rare type of hormone-producing ovarian tumor can cause postmenopausal bleeding, heavy periods, or even unexpected masculinization \u2014 and it's frequently misdiagnosed.",
-          "pitch_angle": "A new case series finds that ovarian granulosa cell tumors present very differently depending on a woman's life stage, making them easy to confuse with more common conditions like fibroids or endometrial disorders. Experts say an endometrial biopsy is essential whenever this tumor is suspected, since it can silently drive abnormal uterine cell growth at the same time."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Womens Health & Reproduction",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43194316",
-      "headline": "Low-wage food service workers face nearly every possible barrier to breastfeeding at work \u2014 and policy isn't helping",
-      "journal": "Journal of Human Lactation",
-      "pubdate": "2026 Dec 15",
-      "doi": "10.1177/08903344261505865",
-      "groundbreaking": "Relevant women's health finding",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers conducted a qualitative descriptive study using semi-structured interviews with 12 mothers (mean age 27, 75% White, 17% Black) employed in low-wage food service jobs in northern Ohio to identify barriers to breastmilk expression at work. Four barrier categories emerged: structural demands of food service work, unsupportive workplace environments, inadequate workplace lactation policies, and lack of appropriate physical spaces for pumping. Findings suggest that the intersection of fast-paced, public-facing work environments and policy gaps creates compounding obstacles that undermine breastfeeding intentions among this underrepresented group.",
-      "why_it_matters": "Most workplace breastfeeding research focuses on white-collar employees, leaving low-wage workers \u2014 who face the greatest structural barriers \u2014 largely invisible in policy conversations.",
-      "caveats": "small sample (N=12), qualitative design, self-reported outcomes, single region (northern Ohio), limited racial diversity",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Strong postpartum/maternal health relevance and equity angle; very small qualitative sample limits score.",
-      "pitch_angles": [
-        {
-          "publication_type": "Good Housekeeping",
-          "headline": "Why Breastfeeding at Work Is Nearly Impossible If You're a Food Service Employee",
-          "hook": "New research finds that mothers working low-wage food service jobs face a perfect storm of barriers to pumping at work \u2014 and existing laws are failing to protect them.",
-          "pitch_angle": "While workplace breastfeeding rights have expanded on paper, a new study reveals that fast-paced restaurant and food service environments make pumping nearly impossible in practice, from no private space to no break time. For the millions of women in hourly food service roles, federal protections aren't translating into real support."
-        },
-        {
-          "publication_type": "Well+Good",
-          "headline": "The Breastfeeding Advice You See Everywhere Ignores an Entire Group of Moms",
-          "hook": "Research on workplace breastfeeding almost exclusively looks at desk workers \u2014 but a new study shows what it's actually like to try to pump in a restaurant kitchen.",
-          "pitch_angle": "Wellness culture's breastfeeding conversation centers flexible schedules and understanding bosses, but for mothers slinging food on their feet for eight hours, that world doesn't exist. This study surfaces the invisible barriers facing low-wage workers and asks why they've been left out of the conversation entirely."
-        }
-      ],
-      "run_date": "2026-12-21",
-      "category": "Womens Health & Reproduction",
       "chunk": "1/2",
       "status": "new"
     },
